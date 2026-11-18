@@ -234,6 +234,15 @@ for (const theme of ["light", "dark"]) {
       await page.setViewportSize({ width, height: 900 });
       await page.goto("/teams/miami-football");
       const rows = page.locator('[class*=scheduleCompact] [class*=scheduleRow]');
+      await rows.first().waitFor({ state: "visible" });
+      // Exercise the three-row layout even late in the season. Like the long
+      // headline fixture above, this changes test input, not published facts.
+      await rows.evaluateAll((items) => {
+        const sample = items.at(-1);
+        for (let count = items.length; sample && count < 3; count += 1) {
+          sample.parentElement!.append(sample.cloneNode(true));
+        }
+      });
       await expect(rows).toHaveCount(3);
       for (const row of await rows.all()) {
         const date = await row.locator("time").boundingBox();
