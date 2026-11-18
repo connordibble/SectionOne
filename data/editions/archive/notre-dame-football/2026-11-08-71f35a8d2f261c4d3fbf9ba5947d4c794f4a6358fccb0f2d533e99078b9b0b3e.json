@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "teamSlug": "notre-dame-football",
+  "weekOf": "2026-11-08",
+  "publishedAt": "2026-11-12T01:43:45.518Z",
+  "issue": {
+    "season": 2026,
+    "week": 11
+  },
+  "summary": "Carry the protection standard into the next game. Keep the quarterback’s answer clear, match the defensive pressure with secure coverage and let the crowd add energy without disrupting communication.",
+  "items": [
+    {
+      "id": "nd-crowd-communication",
+      "headline": "The Miami crowd gave Notre Dame energy and a communication test",
+      "tldr": "Watch the sideline signal and the coverage handoff. A loud stadium should still leave the defense with a shared call.",
+      "outlet": "Fighting Irish Preview",
+      "tier": "local",
+      "url": "https://fightingirishpreview.com/the-sound-of-victory-how-notre-dames-crowd-fueled-the-irish/",
+      "publishedAt": "2026-11-11",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "nd-miami-victory",
+      "headline": "Notre Dame knocks off Miami, 31-24",
+      "tldr": "Carry the protected read and the defensive finish forward. A signature win does not remove the next opening-series test.",
+      "outlet": "Fighting Irish Preview",
+      "tier": "local",
+      "url": "https://fightingirishpreview.com/down-goes-no-1-here-come-the-irish/",
+      "publishedAt": "2026-11-09",
+      "grade": {
+        "impact": 5,
+        "echo": 3,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "nd-ol-semifinal",
+      "headline": "Notre Dame’s offensive line reaches the Joe Moore Award semifinals",
+      "tldr": "Watch whether the next protection check preserves a clear answer. Recognition concerns the work already done, not an automatic clean pocket.",
+      "outlet": "Notre Dame Athletics",
+      "tier": "official",
+      "url": "https://fightingirish.com/news/2026/11/11/notre-dame-named-joe-moore-award-semifinalist",
+      "publishedAt": "2026-11-11T21:42:25.000000Z",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "nd-carr-moore-camp",
+      "headline": "Carr and Moore become Walter Camp Award semifinalists",
+      "tldr": "Follow the next quarterback decision and coverage assignment. Semifinalist recognition is a candidacy, not the final award.",
+      "outlet": "Notre Dame Athletics",
+      "tier": "official",
+      "url": "https://fightingirish.com/news/2026/11/11/carr-moore-named-walter-camp-player-of-the-year-semifinalists",
+      "publishedAt": "2026-11-11T17:02:00.000000Z",
+      "grade": {
+        "impact": 3,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "nd-bc-slot",
+      "headline": "Boston College visits Notre Dame at 3:30 p.m. Eastern on NBC",
+      "tldr": "Plan for the afternoon home window. Watch the first possession for clear protection and a patient answer to the coverage.",
+      "outlet": "Boston College Athletics",
+      "tier": "official",
+      "url": "https://bceagles.com/news/2026/11/10/football-week-11-media-bc-at-notre-dame",
+      "publishedAt": "2026-11-10",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    }
+  ],
+  "editorial": {
+    "lead": {
+      "headline": "Give the next play the same care.",
+      "body": "Keep the pocket connected to the route and the defensive call connected to the sideline. The useful response to a big win is a usable opening possession, not a hurried attempt to recreate its biggest moment.",
+      "noteId": "watch-1"
+    },
+    "matchup": {
+      "thesis": "Protection that survives the next test",
+      "question": "Can Notre Dame make its next opening drive as clear as its best one?",
+      "answer": "Watch the pressure count and the receiver’s break before judging the throw. On defense, make the signal reach the whole unit and keep the help defender in position behind an aggressive rush.",
+      "citationNoteIds": [
+        "watch-1",
+        "watch-2",
+        "watch-3",
+        "watch-4"
+      ]
+    },
+    "signals": [
+      {
+        "id": "watch-1",
+        "title": "Pass protection",
+        "summary": "Keep the pocket and the route together",
+        "detail": "Watch the first pressure check and the help on the edge. The clean throw needs both the right block and an available answer.",
+        "state": "watch",
+        "prompt": "What should I watch in Notre Dame’s pass protection?",
+        "noteId": "watch-1"
+      },
+      {
+        "id": "watch-2",
+        "title": "Defensive communication",
+        "summary": "Make the call reach every assignment",
+        "detail": "Watch the sideline signal and the handoff between defenders. Crowd energy helps most when the coverage remains connected.",
+        "state": "watch",
+        "prompt": "How should I follow Notre Dame’s defensive communication?",
+        "noteId": "watch-2"
+      },
+      {
+        "id": "watch-3",
+        "title": "Coverage discipline",
+        "summary": "Respect the next passing threat",
+        "detail": "Watch the receiver’s release and the help defender’s depth. A recognition for past coverage does not replace the next sound assignment.",
+        "state": "watch",
+        "prompt": "What should I watch in Notre Dame’s coverage discipline?",
+        "noteId": "watch-3"
+      },
+      {
+        "id": "watch-4",
+        "title": "Opening rhythm",
+        "summary": "Keep the next possession ordinary",
+        "detail": "Watch the first read and the decision when a route closes. Do not let the previous celebration force a difficult throw.",
+        "state": "watch",
+        "prompt": "How should Notre Dame carry its momentum into Boston College?",
+        "noteId": "watch-4"
+      }
+    ]
+  },
+  "nextGameNote": "Watch the first protection check and the coverage help behind the defensive pass rush. A celebrated result still needs a clean opening against the next opponent.",
+  "notesDisclaimer": "Independent matchup analysis based on linked reporting. Watch points are interpretations, not confirmed outcomes.",
+  "notes": [
+    {
+      "id": "watch-1",
+      "title": "Pass protection",
+      "topics": [
+        "pass protection",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:43:45.371Z",
+      "body": "Watch the first pressure check and the help on the edge. The clean throw needs both the right block and an available answer."
+    },
+    {
+      "id": "watch-2",
+      "title": "Defensive communication",
+      "topics": [
+        "defensive communication",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:43:45.371Z",
+      "body": "Watch the sideline signal and the handoff between defenders. Crowd energy helps most when the coverage remains connected."
+    },
+    {
+      "id": "watch-3",
+      "title": "Coverage discipline",
+      "topics": [
+        "coverage discipline",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:43:45.371Z",
+      "body": "Watch the receiver’s release and the help defender’s depth. A recognition for past coverage does not replace the next sound assignment."
+    },
+    {
+      "id": "watch-4",
+      "title": "Opening rhythm",
+      "topics": [
+        "opening rhythm",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:43:45.371Z",
+      "body": "Watch the first read and the decision when a route closes. Do not let the previous celebration force a difficult throw."
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "teamSlug": "fresno-state-football",
+  "weekOf": "2026-11-08",
+  "publishedAt": "2026-11-12T01:46:11.454Z",
+  "issue": {
+    "season": 2026,
+    "week": 11
+  },
+  "summary": "Give the opening drive a workable rushing answer and a protected throw. Keep the defensive fit intact while the offense works for a useful finish; a standings path still depends on executing the next possession.",
+  "items": [
+    {
+      "id": "fresno-usu-loss",
+      "headline": "Fresno State’s late push ends in a 17-10 loss at Utah State",
+      "tldr": "Judge the response by the next usable possession. A late rally should not be the only way the offense finds its rhythm.",
+      "outlet": "Fresno State Athletics",
+      "tier": "official",
+      "url": "https://gobulldogs.com/news/2026/11/7/football-bulldogs-drop-road-test-to-aggies",
+      "publishedAt": "2026-11-07",
+      "grade": {
+        "impact": 5,
+        "echo": 2,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "fresno-txstate-slot",
+      "headline": "Fresno State’s first Texas State meeting starts at 1 p.m. Pacific on The CW",
+      "tldr": "Plan for the earlier road window in San Marcos. Watch the first rushing answer and the protection before the offense needs a rescue play.",
+      "outlet": "Fresno State Athletics",
+      "tier": "official",
+      "url": "https://gobulldogs.com/news/2026/11/9/football-fresno-state-and-texas-state-set-to-meet-for-first-time",
+      "publishedAt": "2026-11-09",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "fresno-entz-execution",
+      "headline": "Entz asks for better offensive execution after the Utah State loss",
+      "tldr": "Watch the block and the route that make the first gain available. A coach’s demand for improvement does not establish that it has arrived.",
+      "outlet": "The Fresno Bee",
+      "tier": "local",
+      "url": "https://www.fresnobee.com/sports/college/mountain-west/fresno-state/bulldogs-football/article318003829.html",
+      "publishedAt": "2026-11-09T15:40:50-08:00",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "fresno-title-path",
+      "headline": "The Bee maps a title-game path that still needs outside help",
+      "tldr": "Keep the standings scenario conditional. Winning the next possession is more useful than treating a tiebreaker path as a promised berth.",
+      "outlet": "The Fresno Bee",
+      "tier": "local",
+      "url": "https://www.fresnobee.com/sports/college/mountain-west/fresno-state/bulldogs-football/article318002207.html",
+      "publishedAt": "2026-11-09T13:58:59-08:00",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "fresno-officiating-report",
+      "headline": "The Collegian revisits the reported Oregon State play-clock error",
+      "tldr": "Keep the reported officiating mistake distinct from the result. The next useful question is whether the ordinary game operation works as intended.",
+      "outlet": "The Collegian",
+      "tier": "local",
+      "url": "https://fscollegian.com/2026/11/pac-12-admits-officiating-error-in-fresno-state-win-but-remains-publicly-silent/",
+      "publishedAt": "2026-11-03",
+      "grade": {
+        "impact": 3,
+        "echo": 1,
+        "freshness": 3
+      }
+    }
+  ],
+  "editorial": {
+    "lead": {
+      "headline": "Make the opening gain useful.",
+      "body": "Give the runner a real crease and the quarterback an available route before asking for a difficult play. A modest gain can preserve the next call; an early stall should not make the defense spend the afternoon repairing the field.",
+      "noteId": "watch-1"
+    },
+    "matchup": {
+      "thesis": "A drive that has a next answer",
+      "question": "Can Fresno State keep its opening offense from becoming a recovery job?",
+      "answer": "Watch the first combination block and the release that gives the quarterback a quick choice. Keep the next down manageable without assuming a deep shot will repair the possession.",
+      "citationNoteIds": [
+        "watch-1",
+        "watch-2",
+        "watch-3",
+        "watch-4"
+      ]
+    },
+    "signals": [
+      {
+        "id": "watch-1",
+        "title": "Offensive execution",
+        "summary": "Make the first answer usable",
+        "detail": "Watch the spacing and the decision before the pocket changes. A clear underneath route can keep a stalled play from becoming a lost possession.",
+        "state": "watch",
+        "prompt": "What should I watch in Fresno State’s offensive execution?",
+        "noteId": "watch-1"
+      },
+      {
+        "id": "watch-2",
+        "title": "Rushing offense",
+        "summary": "Give the runner a defined crease",
+        "detail": "Watch the block at the point of attack and the runner’s first cut. The ground game needs an available lane before it needs a long gain.",
+        "state": "watch",
+        "prompt": "What should I watch in Fresno State’s rushing offense?",
+        "noteId": "watch-2"
+      },
+      {
+        "id": "watch-3",
+        "title": "Line combination",
+        "summary": "Keep the protection count connected",
+        "detail": "Watch the first pressure check and the help at the edge. A changed combination still needs a shared answer to the same defensive look.",
+        "state": "watch",
+        "prompt": "How should I follow Fresno State’s offensive-line work?",
+        "noteId": "watch-3"
+      },
+      {
+        "id": "watch-4",
+        "title": "Road response",
+        "summary": "Keep the next down available",
+        "detail": "Watch the response to an early stall and the field left for the defense. The next call should follow the coverage rather than the frustration.",
+        "state": "watch",
+        "prompt": "How should Fresno State establish its road rhythm at Texas State?",
+        "noteId": "watch-4"
+      }
+    ]
+  },
+  "nextGameNote": "Watch the offensive-line combination, the first rushing crease and the answer when the pocket narrows. The next road game needs an opening plan that survives an ordinary setback.",
+  "notesDisclaimer": "Independent matchup analysis based on linked reporting. Watch points are interpretations, not confirmed outcomes.",
+  "notes": [
+    {
+      "id": "watch-1",
+      "title": "Offensive execution",
+      "topics": [
+        "offensive execution",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:46:11.306Z",
+      "body": "Watch the spacing and the decision before the pocket changes. A clear underneath route can keep a stalled play from becoming a lost possession."
+    },
+    {
+      "id": "watch-2",
+      "title": "Rushing offense",
+      "topics": [
+        "rushing offense",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:46:11.307Z",
+      "body": "Watch the block at the point of attack and the runner’s first cut. The ground game needs an available lane before it needs a long gain."
+    },
+    {
+      "id": "watch-3",
+      "title": "Line combination",
+      "topics": [
+        "line combination",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:46:11.307Z",
+      "body": "Watch the first pressure check and the help at the edge. A changed combination still needs a shared answer to the same defensive look."
+    },
+    {
+      "id": "watch-4",
+      "title": "Road response",
+      "topics": [
+        "road response",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:46:11.307Z",
+      "body": "Watch the response to an early stall and the field left for the defense. The next call should follow the coverage rather than the frustration."
+    }
+  ]
+}

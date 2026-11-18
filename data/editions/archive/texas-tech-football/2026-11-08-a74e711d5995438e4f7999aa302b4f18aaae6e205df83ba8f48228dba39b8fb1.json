@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "teamSlug": "texas-tech-football",
+  "weekOf": "2026-11-08",
+  "publishedAt": "2026-11-12T01:48:56.257Z",
+  "issue": {
+    "season": 2026,
+    "week": 11
+  },
+  "summary": "Keep the offensive answer available after halftime and the defensive coverage connected to the pressure. Check the next skill-position report before turning a productive result into an assumed rotation.",
+  "items": [
+    {
+      "id": "tech-cfp-twelve",
+      "headline": "Texas Tech rises to No. 12 in the second CFP rankings",
+      "tldr": "Keep the ranking separate from a guaranteed invitation. The next road possession still needs a clear read and a sound block.",
+      "outlet": "Texas Tech Athletics",
+      "tier": "official",
+      "url": "https://texastech.com/news/2026/11/10/football-texas-tech-rises-to-no-12-in-second-cfp-poll",
+      "publishedAt": "2026-11-10",
+      "grade": {
+        "impact": 4,
+        "echo": 2,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "tech-osu-slot",
+      "headline": "Tech’s road stretch begins at 8:30 p.m. Central on ESPN",
+      "tldr": "Plan for the late Stillwater window. Watch whether the opening possession establishes a useful answer before the pressure changes.",
+      "outlet": "Texas Tech Athletics",
+      "tier": "official",
+      "url": "https://texastech.com/news/2026/11/9/football-texas-tech-begins-critical-road-stretch-at-oklahoma-state",
+      "publishedAt": "2026-11-09",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "tech-big12-honors",
+      "headline": "Castellanos and the offensive line receive conference weekly honors",
+      "tldr": "Watch the next protected read and the block that creates it. Recognition for a productive performance should not become an assumed repeat.",
+      "outlet": "Big 12 Conference",
+      "tier": "official",
+      "url": "https://big12sports.com/news/2026/11/9/week-10-monster-energy-big-12-football-awards-announced.aspx",
+      "publishedAt": "2026-11-09",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "tech-wvu-win",
+      "headline": "Texas Tech survives West Virginia, 53-48",
+      "tldr": "Check the latest skill-position availability report before projecting the rotation. A past offensive burst does not settle the next workload.",
+      "outlet": "Texas Tech On SI",
+      "tier": "local",
+      "url": "https://www.si.com/college/texas-tech/football/5-observations-from-texas-tech-s-dramatic-victory-over-west-virginia",
+      "publishedAt": "2026-11-09T15:17:34Z",
+      "grade": {
+        "impact": 5,
+        "echo": 3,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "tech-mestemaker-test",
+      "headline": "Mestemaker’s passing threat sets the next defensive test",
+      "tldr": "Watch the release, the help coverage and the first tackle. A pressure plan has to keep the receiving answer accounted for behind it.",
+      "outlet": "Oklahoma State Athletics",
+      "tier": "official",
+      "url": "https://okstate.com/news/2026/11/10/cowboy-football-oklahoma-state-hosts-no-10-texas-tech-in-blackout-game-at-boone-pickens-stadium",
+      "publishedAt": "2026-11-10",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    }
+  ],
+  "editorial": {
+    "lead": {
+      "headline": "Make the useful drive repeatable.",
+      "body": "Give the quarterback a protected answer and keep it available when the coverage changes. On defense, make the pressure lane and the help coverage agree; a scoring response is easier to sustain when it does not have to answer an avoidable explosive play.",
+      "noteId": "watch-1"
+    },
+    "matchup": {
+      "thesis": "Connected answers on both sides",
+      "question": "Can Texas Tech keep the next road series from becoming a rescue job?",
+      "answer": "Watch the first pressure check and the route that remains when the deep answer is covered. On defense, keep the help defender connected to the release. Read the current availability report before projecting the offensive workload.",
+      "citationNoteIds": [
+        "watch-1",
+        "watch-2",
+        "watch-3",
+        "watch-4"
+      ]
+    },
+    "signals": [
+      {
+        "id": "watch-1",
+        "title": "Skill-position availability",
+        "summary": "Read the next report before setting the rotation",
+        "detail": "Watch who takes the opening work and how the offense distributes its receiving and rushing assignments. A past productive drive does not settle the next workload.",
+        "state": "watch",
+        "prompt": "How should I follow Texas Tech’s skill-position availability?",
+        "noteId": "watch-1"
+      },
+      {
+        "id": "watch-2",
+        "title": "Quarterback rhythm",
+        "summary": "Keep an answer after the first adjustment",
+        "detail": "Watch the route spacing and the protected read when the defense changes its look. A useful first half should not be the offense’s only clear plan.",
+        "state": "watch",
+        "prompt": "What should I watch in Texas Tech’s quarterback rhythm?",
+        "noteId": "watch-2"
+      },
+      {
+        "id": "watch-3",
+        "title": "Pass protection",
+        "summary": "Make the recognition show in the next block",
+        "detail": "Watch the pressure count and the help at the edge. An honored line still has to create a usable pocket on the next down.",
+        "state": "watch",
+        "prompt": "What should I watch in Texas Tech’s pass protection?",
+        "noteId": "watch-3"
+      },
+      {
+        "id": "watch-4",
+        "title": "Defensive coverage",
+        "summary": "Keep the release connected to the help",
+        "detail": "Watch the first route break and the help defender’s depth before judging the pressure. The defense needs a secure finish after the catch.",
+        "state": "watch",
+        "prompt": "How should Texas Tech approach Oklahoma State’s passing game?",
+        "noteId": "watch-4"
+      }
+    ]
+  },
+  "nextGameNote": "Watch the available skill players, the first protection check and the defensive handoff behind the pass rush. A late road window still starts with an ordinary opening series.",
+  "notesDisclaimer": "Independent matchup analysis based on linked reporting. Watch points are interpretations, not confirmed outcomes.",
+  "notes": [
+    {
+      "id": "watch-1",
+      "title": "Skill-position availability",
+      "topics": [
+        "skill-position availability",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:48:56.109Z",
+      "body": "Watch who takes the opening work and how the offense distributes its receiving and rushing assignments. A past productive drive does not settle the next workload."
+    },
+    {
+      "id": "watch-2",
+      "title": "Quarterback rhythm",
+      "topics": [
+        "quarterback rhythm",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:48:56.110Z",
+      "body": "Watch the route spacing and the protected read when the defense changes its look. A useful first half should not be the offense’s only clear plan."
+    },
+    {
+      "id": "watch-3",
+      "title": "Pass protection",
+      "topics": [
+        "pass protection",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:48:56.110Z",
+      "body": "Watch the pressure count and the help at the edge. An honored line still has to create a usable pocket on the next down."
+    },
+    {
+      "id": "watch-4",
+      "title": "Defensive coverage",
+      "topics": [
+        "defensive coverage",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:48:56.110Z",
+      "body": "Watch the first route break and the help defender’s depth before judging the pressure. The defense needs a secure finish after the catch."
+    }
+  ]
+}

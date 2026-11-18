@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "teamSlug": "boise-state-football",
+  "weekOf": "2026-11-08",
+  "publishedAt": "2026-11-12T01:28:11.428Z",
+  "issue": {
+    "season": 2026,
+    "week": 11
+  },
+  "summary": "Keep the quarterback decision tied to health and make the defense finish a full game. Explosive offense still needs tackles that survive the first contact and coverage that survives the first break.",
+  "items": [
+    {
+      "id": "bsu-madsen-condition",
+      "headline": "Danielson ties Madsen’s starting role to health",
+      "tldr": "Keep the condition attached to the coaching statement. Cutforth’s recent production does not settle the next game’s assignment.",
+      "outlet": "Boise State On SI",
+      "tier": "local",
+      "url": "https://www.si.com/college/boise-state/football/why-max-cutforth-should-remain-boise-state-starting-quarterback-against-oregon-state",
+      "publishedAt": "2026-11-10T21:00:03Z",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "bsu-second-half-defense",
+      "headline": "Boise State allows 70 second-half points across two games",
+      "tldr": "Make the first drive after halftime a separate test. Coverage spacing and secure tackles need to hold up after the offense builds a lead.",
+      "outlet": "Boise State On SI",
+      "tier": "local",
+      "url": "https://www.si.com/college/boise-state/football/boise-state-has-allowed-70-second-half-points-in-two-games-can-the-broncos-fix-it",
+      "publishedAt": "2026-11-11T16:28:09Z",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "bsu-csu-result",
+      "headline": "Boise State rolls past Colorado State, 64-38",
+      "tldr": "Carry the offensive rhythm forward without accepting the same defensive finish. A productive first half still needs a complete second one.",
+      "outlet": "Boise State Athletics",
+      "tier": "official",
+      "url": "https://broncosports.com/news/2026/11/7/football-no-20-21-25-broncos-rout-rams-on-the-road",
+      "publishedAt": "2026-11-07",
+      "grade": {
+        "impact": 5,
+        "echo": 3,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "bsu-gameday-details",
+      "headline": "College GameDay will air from DeChevrieux Field, 7–10 a.m. MT",
+      "tldr": "Plan the morning separately from the game. Use the linked campus details for entry and show logistics before heading toward the stadium.",
+      "outlet": "Boise State Athletics",
+      "tier": "official",
+      "url": "https://broncosports.com/news/2026/11/11/football-boise-state-announces-preliminary-details-for-espns-college-gameday",
+      "publishedAt": "2026-11-11",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "bsu-osu-afternoon",
+      "headline": "Oregon State’s Boise trip kicks off at 4 p.m. local time",
+      "tldr": "Keep the afternoon kickoff on the calendar after the morning show. The football test starts with the first coverage exchange and the first tackle.",
+      "outlet": "Oregon State Athletics",
+      "tier": "official",
+      "url": "https://osubeavers.com/news/2026/11/9/football-boise-state-game-preview-hear-from-shephard-dahlen-and-macintyre",
+      "publishedAt": "2026-11-09",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    }
+  ],
+  "editorial": {
+    "lead": {
+      "headline": "Finish the half after the half.",
+      "body": "A lead is useful only while the defense keeps making the next play. Watch the secondary’s spacing and the tackle at the catch point; force the passing game to earn another snap before it earns another explosive gain.",
+      "noteId": "watch-1"
+    },
+    "matchup": {
+      "thesis": "Make the passing game work in pieces",
+      "question": "Can Boise State keep the game in front of its defense?",
+      "answer": "Watch the safety depth and the first tackle after a catch. Close the underneath window without losing the receiver behind it, and make the quarterback use another down rather than turning one missed assignment into a score.",
+      "citationNoteIds": [
+        "watch-1",
+        "watch-2",
+        "watch-3",
+        "watch-4"
+      ]
+    },
+    "signals": [
+      {
+        "id": "watch-1",
+        "title": "Quarterback availability",
+        "summary": "Keep the condition attached",
+        "detail": "Watch the actual game-week announcement before assuming who starts. A coach’s preference still depends on the health condition stated with it.",
+        "state": "watch",
+        "prompt": "How should I follow Boise State’s quarterback decision?",
+        "noteId": "watch-1"
+      },
+      {
+        "id": "watch-2",
+        "title": "Explosive-pass defense",
+        "summary": "Keep the receiver in front",
+        "detail": "Watch the safety spacing and the handoff between coverage players. A short completion should stay short after the catch.",
+        "state": "watch",
+        "prompt": "What should I watch in Boise State’s pass defense?",
+        "noteId": "watch-2"
+      },
+      {
+        "id": "watch-3",
+        "title": "Second-half tackling",
+        "summary": "Finish the first contact",
+        "detail": "Watch the defender’s leverage as the receiver turns upfield. A secure tackle can keep a successful offensive half from turning into a defensive chase.",
+        "state": "watch",
+        "prompt": "Why does second-half tackling matter this week?",
+        "noteId": "watch-3"
+      },
+      {
+        "id": "watch-4",
+        "title": "Offensive continuity",
+        "summary": "Keep the next read available",
+        "detail": "Watch the protection and the receiver’s first break regardless of the passer. A useful early-down completion should keep the offense from needing a rescue play.",
+        "state": "watch",
+        "prompt": "What should remain consistent with either Boise State quarterback?",
+        "noteId": "watch-4"
+      }
+    ]
+  },
+  "nextGameNote": "Check the announced quarterback plan, then watch the defensive response after halftime. A big lead should not change the contain assignment or the leverage before a tackle.",
+  "notesDisclaimer": "Independent matchup analysis based on linked reporting. Watch points are interpretations, not confirmed outcomes.",
+  "notes": [
+    {
+      "id": "watch-1",
+      "title": "Quarterback availability",
+      "topics": [
+        "quarterback availability",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:28:11.285Z",
+      "body": "Watch the actual game-week announcement before assuming who starts. A coach’s preference still depends on the health condition stated with it."
+    },
+    {
+      "id": "watch-2",
+      "title": "Explosive-pass defense",
+      "topics": [
+        "explosive-pass defense",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:28:11.285Z",
+      "body": "Watch the safety spacing and the handoff between coverage players. A short completion should stay short after the catch."
+    },
+    {
+      "id": "watch-3",
+      "title": "Second-half tackling",
+      "topics": [
+        "second-half tackling",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:28:11.285Z",
+      "body": "Watch the defender’s leverage as the receiver turns upfield. A secure tackle can keep a successful offensive half from turning into a defensive chase."
+    },
+    {
+      "id": "watch-4",
+      "title": "Offensive continuity",
+      "topics": [
+        "offensive continuity",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:28:11.285Z",
+      "body": "Watch the protection and the receiver’s first break regardless of the passer. A useful early-down completion should keep the offense from needing a rescue play."
+    }
+  ]
+}

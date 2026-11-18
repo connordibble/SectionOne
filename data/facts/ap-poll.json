@@ -1,13 +1,13 @@
 {
   "season": 2026,
-  "week": 11,
-  "weekLabel": "Week 11",
-  "capturedAt": "2026-11-12T00:45:53.659Z",
+  "week": 12,
+  "weekLabel": "Week 12",
+  "capturedAt": "2026-11-17T23:43:29.315Z",
   "polls": [
     {
       "id": "ap",
       "name": "AP Top 25",
-      "releasedAt": "2026-11-08",
+      "releasedAt": "2026-11-16",
       "sourceUrl": "https://www.ncaa.com/rankings/football/fbs/associated-press",
       "ranks": [
         {
@@ -48,11 +48,11 @@
         },
         {
           "rank": 10,
-          "team": "Texas Tech"
+          "team": "Wake Forest"
         },
         {
           "rank": 11,
-          "team": "Wake Forest"
+          "team": "Texas Tech"
         },
         {
           "rank": 12,
@@ -60,55 +60,55 @@
         },
         {
           "rank": 13,
-          "team": "Kentucky"
-        },
-        {
-          "rank": 14,
-          "team": "Houston"
-        },
-        {
-          "rank": 15,
-          "team": "USC"
-        },
-        {
-          "rank": 16,
           "team": "Iowa"
         },
         {
-          "rank": 17,
-          "team": "Boise State"
-        },
-        {
-          "rank": 18,
+          "rank": 14,
           "team": "Oregon"
         },
         {
-          "rank": 19,
-          "team": "Ole Miss"
+          "rank": 15,
+          "team": "Boise State"
         },
         {
-          "rank": 20,
-          "team": "South Carolina"
-        },
-        {
-          "rank": 21,
+          "rank": 16,
           "team": "Ohio State"
         },
         {
-          "rank": 22,
+          "rank": 17,
+          "team": "Kentucky"
+        },
+        {
+          "rank": 18,
+          "team": "USC"
+        },
+        {
+          "rank": 19,
           "team": "Arizona"
         },
         {
+          "rank": 20,
+          "team": "Houston"
+        },
+        {
+          "rank": 21,
+          "team": "Louisville"
+        },
+        {
+          "rank": 22,
+          "team": "Liberty"
+        },
+        {
           "rank": 23,
-          "team": "New Mexico"
+          "team": "Florida"
         },
         {
           "rank": 24,
-          "team": "LSU"
+          "team": "Memphis"
         },
         {
           "rank": 25,
-          "team": "SMU"
+          "team": "Ole Miss"
         }
       ]
     }
@@ -117,8 +117,8 @@
   "provenance": {
     "provider": "espn",
     "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/rankings",
-    "retrievedAt": "2026-11-12T00:45:53.659Z",
+    "retrievedAt": "2026-11-17T23:43:29.315Z",
     "verifiedUrl": "https://www.ncaa.com/rankings/football/fbs/associated-press",
-    "throughDate": "2026-11-07"
+    "throughDate": "2026-11-14"
   }
 }

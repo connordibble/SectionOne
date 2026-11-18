@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "teamSlug": "michigan-football",
+  "weekOf": "2026-11-08",
+  "publishedAt": "2026-11-12T01:51:55.262Z",
+  "issue": {
+    "season": 2026,
+    "week": 11
+  },
+  "summary": "Give the new play caller a manageable down. Protection, ball security and a dependable rushing answer should come before a search for an entirely new offense.",
+  "items": [
+    {
+      "id": "mi-harding-calls",
+      "headline": "Harding takes over Michigan’s offense for the remaining regular season",
+      "tldr": "Judge the handoff by cleaner decisions and a workable run-pass pairing. A new voice still needs the protection and the quarterback to agree.",
+      "outlet": "The Michigan Daily",
+      "tier": "local",
+      "url": "https://www.michigandaily.com/sports/football/jim-harding-to-serve-as-offensive-coordinator-for-remainder-of-season/",
+      "publishedAt": "2026-11-10T05:19:05+00:00",
+      "grade": {
+        "impact": 5,
+        "echo": 3,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "mi-marshall-suspended",
+      "headline": "Nate Marshall remains indefinitely suspended",
+      "tldr": "Check the available edge rotation and the next team update. The report does not establish a return date or a permanent departure.",
+      "outlet": "Maize n Brew",
+      "tier": "local",
+      "url": "https://www.maizenbrew.com/football/127900/michigan-football-edge-rusher-nate-marshall-suspension-lewis-powell-kyle-whittingham-2026-season",
+      "publishedAt": "2026-11-11T21:00:00+00:00",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "mi-msu-result",
+      "headline": "Michigan falls to Michigan State, 15-6",
+      "tldr": "Protect the next possession before asking for more explosive offense. Make each completion survive contact and each down begin with a clear decision.",
+      "outlet": "Michigan Athletics",
+      "tier": "official",
+      "url": "https://mgoblue.com/news/2026/11/7/football-u-m-offense-struggles-as-wolverines-drop-bunyan-trophy-to-msu",
+      "publishedAt": "2026-11-07",
+      "grade": {
+        "impact": 5,
+        "echo": 3,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "mi-oregon-slot",
+      "headline": "Michigan’s Oregon trip is set for 12:30 p.m. PT on FS1",
+      "tldr": "Account for the time-zone change when planning Saturday. The afternoon window still asks for a disciplined opening series on the road.",
+      "outlet": "Michigan Athletics",
+      "tier": "official",
+      "url": "https://mgoblue.com/news/2026/11/9/football-michigan-monday-wolverines-to-head-west-for-b1g-matchup-at-oregon",
+      "publishedAt": "2026-11-09",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "mi-berry-focus",
+      "headline": "Berry sets his sights on the final stretch",
+      "tldr": "Watch the coverage, the nickel pressure and the tackle after the catch. Individual execution still gives the secondary something concrete to build on.",
+      "outlet": "The Michigan Daily",
+      "tier": "local",
+      "url": "https://www.michigandaily.com/sports/football/zeke-berry-looking-to-shine-in-final-three-games-with-michigan/",
+      "publishedAt": "2026-11-11T04:10:48+00:00",
+      "grade": {
+        "impact": 3,
+        "echo": 1,
+        "freshness": 5
+      }
+    }
+  ],
+  "editorial": {
+    "lead": {
+      "headline": "Make the next call playable.",
+      "body": "Start with the snap, the block and the first read. A coordinator change cannot rescue a possession after a giveaway or a missed protection; judge the adjustment by whether the quarterback has a clear answer.",
+      "noteId": "watch-1"
+    },
+    "matchup": {
+      "thesis": "A clean possession before a new identity",
+      "question": "What can Michigan change quickly enough for Oregon?",
+      "answer": "Watch the formation and the run-pass pairing rather than expecting a new playbook. Give the quarterback a defined read, protect it and make the defense tackle a completed play. Keep the edge assignment sound when the ball changes hands.",
+      "citationNoteIds": [
+        "watch-1",
+        "watch-2",
+        "watch-3",
+        "watch-4"
+      ]
+    },
+    "signals": [
+      {
+        "id": "watch-1",
+        "title": "Play-calling transition",
+        "summary": "Make the adjustment visible",
+        "detail": "Watch the opening formations and how the run and quick pass fit together. Look for a repeatable answer rather than novelty on every snap.",
+        "state": "watch",
+        "prompt": "What should I watch as Michigan changes play callers?",
+        "noteId": "watch-1"
+      },
+      {
+        "id": "watch-2",
+        "title": "Ball security",
+        "summary": "Finish the possession with the ball",
+        "detail": "Track the quarterback’s first read and the receiver’s cover-up after the catch. A contested shot needs a better reason than frustration with the previous drive.",
+        "state": "watch",
+        "prompt": "How can Michigan stop giving possessions away?",
+        "noteId": "watch-2"
+      },
+      {
+        "id": "watch-3",
+        "title": "Edge rotation",
+        "summary": "Check who takes the snaps",
+        "detail": "Watch the defensive-end rotation and who keeps contain. Use the latest team update to settle availability; do not infer a player’s return from a quiet practice week.",
+        "state": "watch",
+        "prompt": "What should I watch in Michigan’s edge rotation?",
+        "noteId": "watch-3"
+      },
+      {
+        "id": "watch-4",
+        "title": "Secondary leverage",
+        "summary": "Compete through the break",
+        "detail": "Watch the corner’s leverage before the snap and the tackle after the catch. A coverage win needs to survive the receiver’s first change of direction.",
+        "state": "watch",
+        "prompt": "What should I watch in Michigan’s secondary against Oregon?",
+        "noteId": "watch-4"
+      }
+    ]
+  },
+  "nextGameNote": "Look for a smaller set of calls executed cleanly. Watch the edge rotation and the secondary’s leverage, then judge the offense by the downs it creates for itself.",
+  "notesDisclaimer": "Independent matchup analysis based on linked reporting. Watch points are interpretations, not confirmed outcomes.",
+  "notes": [
+    {
+      "id": "watch-1",
+      "title": "Play-calling transition",
+      "topics": [
+        "play-calling transition",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:51:55.114Z",
+      "body": "Watch the opening formations and how the run and quick pass fit together. Look for a repeatable answer rather than novelty on every snap."
+    },
+    {
+      "id": "watch-2",
+      "title": "Ball security",
+      "topics": [
+        "ball security",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:51:55.114Z",
+      "body": "Track the quarterback’s first read and the receiver’s cover-up after the catch. A contested shot needs a better reason than frustration with the previous drive."
+    },
+    {
+      "id": "watch-3",
+      "title": "Edge rotation",
+      "topics": [
+        "edge rotation",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:51:55.114Z",
+      "body": "Watch the defensive-end rotation and who keeps contain. Use the latest team update to settle availability; do not infer a player’s return from a quiet practice week."
+    },
+    {
+      "id": "watch-4",
+      "title": "Secondary leverage",
+      "topics": [
+        "secondary leverage",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:51:55.114Z",
+      "body": "Watch the corner’s leverage before the snap and the tackle after the catch. A coverage win needs to survive the receiver’s first change of direction."
+    }
+  ]
+}

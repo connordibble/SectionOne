@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "teamSlug": "texas-football",
+  "weekOf": "2026-11-08",
+  "publishedAt": "2026-11-12T01:53:01.576Z",
+  "issue": {
+    "season": 2026,
+    "week": 11
+  },
+  "summary": "Give Manning answers before the pocket closes. Pair the backfield passing game with cleaner pre-snap execution and a plan for the interior rotation.",
+  "items": [
+    {
+      "id": "tx-offense-adjustment",
+      "headline": "Sarkisian says Texas had to change its offensive plan",
+      "tldr": "Keep the running backs involved as receivers. The outlet throw should be part of the protection plan, not a rescue after it breaks.",
+      "outlet": "Burnt Orange Nation",
+      "tier": "local",
+      "url": "https://www.burntorangenation.com/texas-longhorns-football/107050/steve-sarkisian-offense-misculation-texas-longhorns",
+      "publishedAt": "2026-11-10T18:26:26+00:00",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "tx-flags-missouri",
+      "headline": "Texas draws seven penalties for 65 yards at Missouri",
+      "tldr": "A clean formation and an on-time snap matter before the matchup gets tactical. Stop making the offense recover yards it has already earned.",
+      "outlet": "Burnt Orange Nation",
+      "tier": "local",
+      "url": "https://www.burntorangenation.com/texas-longhorns-football/106977/texas-longhorns-missouri-tigers-penalty-tracker",
+      "publishedAt": "2026-11-10T12:23:00+00:00",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "tx-lsu-protection",
+      "headline": "LSU leads the country in sack percentage, On SI reports",
+      "tldr": "Watch the first pass set and the quick answer behind it. Make the pressure package defend a receiver instead of giving it a free run at the quarterback.",
+      "outlet": "Texas Longhorns On SI",
+      "tier": "national",
+      "url": "https://www.si.com/college/texas/football/lsu-pass-rush-could-be-the-biggest-threat-to-arch-manning-hot-streak",
+      "publishedAt": "2026-11-11T17:00:00Z",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "tx-missouri-finish",
+      "headline": "Texas closes out Missouri, 34-20",
+      "tldr": "Carry the late-game composure forward. Finish a possession when the game is still level rather than needing the defense to create another chance.",
+      "outlet": "Texas Athletics",
+      "tier": "official",
+      "url": "https://texaslonghorns.com/news/2026/11/7/no-10-11-7-football-secures-34-20-victory-at-no-19-19-18-missouri",
+      "publishedAt": "2026-11-07",
+      "grade": {
+        "impact": 5,
+        "echo": 3,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "tx-kanu-report",
+      "headline": "Horns247 reports Kanu is expected to play through a biceps injury",
+      "tldr": "Check the next official availability report and the interior snap rotation. A reported intention to play does not establish his workload or final game status.",
+      "outlet": "Horns247 via Texas Longhorns On SI",
+      "tier": "national",
+      "url": "https://www.si.com/college/texas/football/texas-longhorns-hero-kanu-set-to-play-through-painful-injury-for-rest-of-season",
+      "publishedAt": "2026-11-10T22:53:21Z",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    }
+  ],
+  "editorial": {
+    "lead": {
+      "headline": "Give Manning an outlet.",
+      "body": "Build a throw that survives pressure before chasing the deep shot. Screens and checkdowns can make an aggressive front defend the full width of the field; clean pre-snap work keeps that answer available.",
+      "noteId": "watch-1"
+    },
+    "matchup": {
+      "thesis": "Make the extra pass rusher leave someone open",
+      "question": "Can the backs punish LSU’s pressure?",
+      "answer": "Watch where the running back releases and whether Manning can get the ball out before the edge closes. A useful outlet should turn pressure into a manageable gain. Avoid the flags that make every protection call harder.",
+      "citationNoteIds": [
+        "watch-1",
+        "watch-2",
+        "watch-3",
+        "watch-4"
+      ]
+    },
+    "signals": [
+      {
+        "id": "watch-1",
+        "title": "Backfield receiving",
+        "summary": "Give the blitz a cost",
+        "detail": "Watch the back’s release, the quarterback’s outlet and the first block outside. Judge the screen by whether it gets the offense into a playable next down.",
+        "state": "watch",
+        "prompt": "How can backfield receiving help against LSU?",
+        "noteId": "watch-1"
+      },
+      {
+        "id": "watch-2",
+        "title": "Pass protection",
+        "summary": "Protect the first decision",
+        "detail": "Watch the tackle’s initial set and the help available inside. A quick answer should support the protection instead of asking it to hold indefinitely.",
+        "state": "watch",
+        "prompt": "What should I watch in Texas’s pass protection?",
+        "noteId": "watch-2"
+      },
+      {
+        "id": "watch-3",
+        "title": "Pre-snap discipline",
+        "summary": "Keep the full playbook available",
+        "detail": "Check the formation and the snap before judging the play call. Avoid giving away a down or erasing a gain with a preventable flag.",
+        "state": "watch",
+        "prompt": "Why does pre-snap discipline matter against LSU?",
+        "noteId": "watch-3"
+      },
+      {
+        "id": "watch-4",
+        "title": "Interior rotation",
+        "summary": "Track the workload before the label",
+        "detail": "Watch who takes the interior snaps and whether the front can keep its leverage late. Treat a reported plan to play as something to check again before kickoff.",
+        "state": "watch",
+        "prompt": "What should I watch in the interior defensive rotation?",
+        "noteId": "watch-4"
+      }
+    ]
+  },
+  "nextGameNote": "Use the backs as receiving outlets, protect the first read and make LSU earn its pressure. Watch the interior rotation without treating a reported injury plan as a final availability ruling.",
+  "notesDisclaimer": "Independent matchup analysis based on linked reporting. Watch points are interpretations, not confirmed outcomes.",
+  "notes": [
+    {
+      "id": "watch-1",
+      "title": "Backfield receiving",
+      "topics": [
+        "backfield receiving",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T00:59:53.558320+00:00",
+      "body": "Watch the back’s release, the quarterback’s outlet and the first block outside. Judge the screen by whether it gets the offense into a playable next down."
+    },
+    {
+      "id": "watch-2",
+      "title": "Pass protection",
+      "topics": [
+        "pass protection",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T00:59:53.558320+00:00",
+      "body": "Watch the tackle’s initial set and the help available inside. A quick answer should support the protection instead of asking it to hold indefinitely."
+    },
+    {
+      "id": "watch-3",
+      "title": "Pre-snap discipline",
+      "topics": [
+        "pre-snap discipline",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T00:59:53.558320+00:00",
+      "body": "Check the formation and the snap before judging the play call. Avoid giving away a down or erasing a gain with a preventable flag."
+    },
+    {
+      "id": "watch-4",
+      "title": "Interior rotation",
+      "topics": [
+        "interior rotation",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T00:59:53.558320+00:00",
+      "body": "Watch who takes the interior snaps and whether the front can keep its leverage late. Treat a reported plan to play as something to check again before kickoff."
+    }
+  ]
+}

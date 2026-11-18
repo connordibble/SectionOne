@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "teamSlug": "app-state-football",
+  "weekOf": "2026-11-08",
+  "publishedAt": "2026-11-12T01:46:12.557Z",
+  "issue": {
+    "season": 2026,
+    "week": 11
+  },
+  "summary": "Make the protection hold long enough for the receiving answer to matter. Keep the first rushing fit secure on defense, and check the next line update before assuming who can handle the opening workload.",
+  "items": [
+    {
+      "id": "app-georgia-state-loss",
+      "headline": "Georgia State pulls away from App State, 39-23",
+      "tldr": "Watch the next protection check and the first defensive fit. The response needs an ordinary down that does not require a recovery play.",
+      "outlet": "App State Athletics",
+      "tier": "official",
+      "url": "https://appstatesports.com/news/2026/11/7/football-panthers-pull-away-from-mountaineers-in-sun-belt-east-showdown.aspx",
+      "publishedAt": "2026-11-07",
+      "grade": {
+        "impact": 5,
+        "echo": 2,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "app-lofton-breakout",
+      "headline": "Lofton posts App State’s first 100-yard receiving game of the season",
+      "tldr": "Watch the release and the time available for the throw. A productive receiving day still needs the next protected answer.",
+      "outlet": "App State Athletics",
+      "tier": "official",
+      "url": "https://appstatesports.com/news/2026/11/7/football-postgame-notes-from-app-state-vs-georgia-state.aspx",
+      "publishedAt": "2026-11-07",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "app-georgia-southern-lookback",
+      "headline": "The Georgia Southern photo report preserves the earlier road setback",
+      "tldr": "Look back at the road setting without treating it as the current matchup. The next useful comparison is the quality of the opening possession.",
+      "outlet": "High Country Sports",
+      "tier": "local",
+      "url": "https://highcountrysports.net/events/appalachian-state-at-georgia-southern/",
+      "publishedAt": "2026-11-03T12:50:37+00:00",
+      "grade": {
+        "impact": 3,
+        "echo": 1,
+        "freshness": 3
+      }
+    },
+    {
+      "id": "app-marshall-last-result",
+      "headline": "Marshall returns home after a 49-13 loss at Georgia Southern",
+      "tldr": "Watch the first rushing fit and the tackle that finishes it. A recent opponent setback does not make the next road possession easy.",
+      "outlet": "Marshall Athletics",
+      "tier": "official",
+      "url": "https://herdzone.com/news/2026/11/7/marshall-football-falls-to-georgia-southern-49-13",
+      "publishedAt": "2026-11-07",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "app-marshall-current-notes",
+      "headline": "Current Marshall notes set App State’s visit for 6 p.m. Eastern on ESPN+",
+      "tldr": "Use the current game notes for the road window. Watch the opening protection and keep the next possession manageable.",
+      "outlet": "Marshall Athletics",
+      "tier": "official",
+      "url": "https://herdzone.com/documents/2026/11/11/2026_Marshall_Football_Game_Notes_-_Game_10_-_App_State.pdf",
+      "publishedAt": "2026-11-11",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    }
+  ],
+  "editorial": {
+    "lead": {
+      "headline": "Give the route time to work.",
+      "body": "Start with a protected throw and a sound first tackle. Keep the receiver’s release connected to the pocket, then make the defensive fit close before a useful run becomes a long gain.",
+      "noteId": "watch-1"
+    },
+    "matchup": {
+      "thesis": "Protection and the first tackle",
+      "question": "Can App State make its next road opening a usable series?",
+      "answer": "Watch the line combination, the pressure count and the route that remains when the first window closes. On defense, keep the front and the linebacker fit connected before chasing a turnover.",
+      "citationNoteIds": [
+        "watch-1",
+        "watch-2",
+        "watch-3",
+        "watch-4"
+      ]
+    },
+    "signals": [
+      {
+        "id": "watch-1",
+        "title": "Offensive-line availability",
+        "summary": "Read the next update before setting the group",
+        "detail": "Watch the announced starters and the first protection check. A previous absence does not settle who can take the next workload.",
+        "state": "watch",
+        "prompt": "How should I follow App State’s offensive-line availability?",
+        "noteId": "watch-1"
+      },
+      {
+        "id": "watch-2",
+        "title": "Receiver access",
+        "summary": "Give the release a usable pocket",
+        "detail": "Watch the route’s first break and the space left after the catch. A receiving opportunity still needs protection that gives it time.",
+        "state": "watch",
+        "prompt": "What should I watch in App State’s receiver access?",
+        "noteId": "watch-2"
+      },
+      {
+        "id": "watch-3",
+        "title": "Run defense",
+        "summary": "Keep the fit ahead of the pursuit",
+        "detail": "Watch the assigned gap and the first contact after the runner commits. A sound angle should not depend on a recovery tackle downfield.",
+        "state": "watch",
+        "prompt": "What should I watch in App State’s run defense at Marshall?",
+        "noteId": "watch-3"
+      },
+      {
+        "id": "watch-4",
+        "title": "Road opening",
+        "summary": "Keep the next call available",
+        "detail": "Watch the first read and the response after a modest gain. A stalled down should not force a throw the coverage has already removed.",
+        "state": "watch",
+        "prompt": "How should App State establish its road rhythm at Marshall?",
+        "noteId": "watch-4"
+      }
+    ]
+  },
+  "nextGameNote": "Watch the available offensive-line group and the first protection check. Keep the road opening manageable rather than asking the passing game to repair every difficult down.",
+  "notesDisclaimer": "Independent matchup analysis based on linked reporting. Watch points are interpretations, not confirmed outcomes.",
+  "notes": [
+    {
+      "id": "watch-1",
+      "title": "Offensive-line availability",
+      "topics": [
+        "offensive-line availability",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:46:12.411Z",
+      "body": "Watch the announced starters and the first protection check. A previous absence does not settle who can take the next workload."
+    },
+    {
+      "id": "watch-2",
+      "title": "Receiver access",
+      "topics": [
+        "receiver access",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:46:12.412Z",
+      "body": "Watch the route’s first break and the space left after the catch. A receiving opportunity still needs protection that gives it time."
+    },
+    {
+      "id": "watch-3",
+      "title": "Run defense",
+      "topics": [
+        "run defense",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:46:12.412Z",
+      "body": "Watch the assigned gap and the first contact after the runner commits. A sound angle should not depend on a recovery tackle downfield."
+    },
+    {
+      "id": "watch-4",
+      "title": "Road opening",
+      "topics": [
+        "road opening",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:46:12.412Z",
+      "body": "Watch the first read and the response after a modest gain. A stalled down should not force a throw the coverage has already removed."
+    }
+  ]
+}

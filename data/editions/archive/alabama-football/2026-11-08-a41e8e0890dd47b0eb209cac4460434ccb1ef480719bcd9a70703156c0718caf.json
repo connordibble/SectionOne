@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "teamSlug": "alabama-football",
+  "weekOf": "2026-11-08",
+  "publishedAt": "2026-11-12T01:57:15.865Z",
+  "issue": {
+    "season": 2026,
+    "week": 11
+  },
+  "summary": "Let the next availability report settle the quarterback plan. Watch the tight-end blocking assignment and the protection around it, then keep the defense’s finish tied to the next critical down.",
+  "items": [
+    {
+      "id": "bama-russell-update",
+      "headline": "DeBoer called Russell day to day in Monday’s injury update",
+      "tldr": "Check the next report and the announced workload. A coach’s expectation of an effort to play is different from clearance.",
+      "outlet": "BamaCentral",
+      "tier": "local",
+      "url": "https://www.si.com/college/alabama/football/how-alabama-is-approaching-keelon-russells-injury-heading-into-vanderbilt-game-",
+      "publishedAt": "2026-11-09T17:45:08Z",
+      "grade": {
+        "impact": 5,
+        "echo": 2,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "bama-ford-season",
+      "headline": "Ford’s season-ending knee injury changes the tight-end work",
+      "tldr": "Watch the blocking assignment and the next receiving release. A larger role still has to cover the ordinary inline job.",
+      "outlet": "BamaCentral",
+      "tier": "local",
+      "url": "https://www.si.com/college/alabama/football/which-alabama-tight-ends-must-step-up-after-josh-ford-season-ending-injury",
+      "publishedAt": "2026-11-09T20:00:01Z",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "bama-cfp-third",
+      "headline": "Alabama rises to No. 3 in the second CFP rankings",
+      "tldr": "Keep the ranking separate from a secured invitation. The next game still needs sound protection and a clean defensive finish.",
+      "outlet": "College Football Playoff",
+      "tier": "official",
+      "url": "https://collegefootballplayoff.com/news/2026/11/10/rankings",
+      "publishedAt": "2026-11-10",
+      "grade": {
+        "impact": 4,
+        "echo": 2,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "bama-lsu-win",
+      "headline": "Alabama leaves Tiger Stadium with a 31-13 win",
+      "tldr": "Watch the next conversion defense rather than assuming another stop. A past finish gives the unit a standard to carry forward.",
+      "outlet": "Shreveport-Bossier Journal",
+      "tier": "local",
+      "url": "https://shreveportbossierjournal.com/2026/11/09/tigers-lack-finishing-touches-in-demoralizing-fourth-quarter-flameout/",
+      "publishedAt": "2026-11-09T11:24:03+00:00",
+      "grade": {
+        "impact": 5,
+        "echo": 3,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "bama-vandy-window",
+      "headline": "Vanderbilt hosts Alabama at 11:45 a.m. Central on SEC Network",
+      "tldr": "Plan for the early Nashville window. Check the latest personnel report before settling on an expected offensive workload.",
+      "outlet": "Vanderbilt Athletics",
+      "tier": "official",
+      "url": "https://vucommodores.com/news/2026/11/2/kickoff-against-tide-announced",
+      "publishedAt": "2026-11-02T18:00:00.000000Z",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 3
+      }
+    }
+  ],
+  "editorial": {
+    "lead": {
+      "headline": "Build the plan around the available work.",
+      "body": "Give the quarterback a clear answer without assuming how much movement will be available. Keep the tight end’s blocking and receiving responsibilities legible, and make the defense finish the down it has earned.",
+      "noteId": "watch-1"
+    },
+    "matchup": {
+      "thesis": "Assignments before assumptions",
+      "question": "Can Alabama keep the protection and the receiving answer connected?",
+      "answer": "Watch the tight end’s alignment and the first protection check. A change in personnel should not make the quarterback discover a missing answer after the snap. Wait for the current availability report before projecting the workload.",
+      "citationNoteIds": [
+        "watch-1",
+        "watch-2",
+        "watch-3",
+        "watch-4"
+      ]
+    },
+    "signals": [
+      {
+        "id": "watch-1",
+        "title": "Quarterback availability",
+        "summary": "Read the next report first",
+        "detail": "Watch the announced plan and the opening movement. An earlier coach update should not become an assumed clearance or a promised workload.",
+        "state": "watch",
+        "prompt": "What should I watch in Alabama’s quarterback availability?",
+        "noteId": "watch-1"
+      },
+      {
+        "id": "watch-2",
+        "title": "Tight-end assignments",
+        "summary": "Keep the blocking job clear",
+        "detail": "Watch the inline alignment and the release after the protection check. Extra receiving work should not leave a needed block unaccounted for.",
+        "state": "watch",
+        "prompt": "How should I follow Alabama’s tight-end rotation?",
+        "noteId": "watch-2"
+      },
+      {
+        "id": "watch-3",
+        "title": "Right-tackle protection",
+        "summary": "Give the first answer time",
+        "detail": "Watch the pressure count and the help assigned to the edge. Keep an accessible route available when the pocket narrows.",
+        "state": "watch",
+        "prompt": "What should I watch in Alabama’s pass protection?",
+        "noteId": "watch-3"
+      },
+      {
+        "id": "watch-4",
+        "title": "Critical-down defense",
+        "summary": "Finish before leaving the field",
+        "detail": "Watch the coverage at the marker and the first tackle after a short completion. A good early down still needs a clean finish.",
+        "state": "watch",
+        "prompt": "What should I watch on Alabama’s critical defensive downs?",
+        "noteId": "watch-4"
+      }
+    ]
+  },
+  "nextGameNote": "Check the latest quarterback update before assuming a full workload. Watch which tight end takes the blocking job and how the offense keeps the first read accessible.",
+  "notesDisclaimer": "Independent matchup analysis based on linked reporting. Watch points are interpretations, not confirmed outcomes.",
+  "notes": [
+    {
+      "id": "watch-1",
+      "title": "Quarterback availability",
+      "topics": [
+        "quarterback availability",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:41:33.261Z",
+      "body": "Watch the announced plan and the opening movement. An earlier coach update should not become an assumed clearance or a promised workload."
+    },
+    {
+      "id": "watch-2",
+      "title": "Tight-end assignments",
+      "topics": [
+        "tight-end assignments",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:41:33.261Z",
+      "body": "Watch the inline alignment and the release after the protection check. Extra receiving work should not leave a needed block unaccounted for."
+    },
+    {
+      "id": "watch-3",
+      "title": "Right-tackle protection",
+      "topics": [
+        "right-tackle protection",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:56:37.876Z",
+      "body": "Watch the pressure count and the help assigned to the edge. Keep an accessible route available when the pocket narrows."
+    },
+    {
+      "id": "watch-4",
+      "title": "Critical-down defense",
+      "topics": [
+        "critical-down defense",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:41:33.261Z",
+      "body": "Watch the coverage at the marker and the first tackle after a short completion. A good early down still needs a clean finish."
+    }
+  ]
+}

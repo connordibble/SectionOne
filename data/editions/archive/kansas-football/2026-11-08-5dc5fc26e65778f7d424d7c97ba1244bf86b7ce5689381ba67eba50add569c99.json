@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "teamSlug": "kansas-football",
+  "weekOf": "2026-11-08",
+  "publishedAt": "2026-11-12T01:57:15.864Z",
+  "issue": {
+    "season": 2026,
+    "week": 11
+  },
+  "summary": "Start the offense before the game becomes a rescue mission. Match that urgency with disciplined run fits and a closing defensive possession that survives the final snap.",
+  "items": [
+    {
+      "id": "ku-starting-rhythm",
+      "headline": "Leipold says a narrower plan helped Marshall find rhythm",
+      "tldr": "Judge the opening script by clean reads and sustainable gains. The second-half answer should be available before the score forces a comeback.",
+      "outlet": "KU Sports",
+      "tier": "local",
+      "url": "https://www2.kusports.com/sports/college/football/2026/nov/07/slow-offensive-starts-continue-to-prove-costly-for-kansas-football-in-loss-to-ucf/",
+      "publishedAt": "2026-11-07",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "ku-recruiting-change",
+      "headline": "Kansas flips Northcutt from Syracuse",
+      "tldr": "Keep the recruiting move separate from this week’s depth chart. The defensive-back pipeline matters beyond the current matchup.",
+      "outlet": "KU Sports",
+      "tier": "local",
+      "url": "https://www2.kusports.com/sports/college/football/2026/nov/07/ku-flips-cornerback-northcutt-for-2027-class/",
+      "publishedAt": "2026-11-07",
+      "grade": {
+        "impact": 3,
+        "echo": 1,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "ku-ucf-finish",
+      "headline": "UCF’s last-second touchdown erases Kansas’s comeback",
+      "tldr": "The final possession deserves as much attention as the rally. Make the opponent use the clock and complete a contested throw.",
+      "outlet": "University Daily Kansan",
+      "tier": "local",
+      "url": "https://www.kansan.com/sports/heartbreak-hawks-kansas-football-falls-to-ucf-on-last-second-touchdown/article_a8497910-3882-4ba9-8b3d-26f890cf0d32.html",
+      "publishedAt": "2026-11-08T14:00:00Z",
+      "grade": {
+        "impact": 5,
+        "echo": 3,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "ku-wvu-run",
+      "headline": "West Virginia brings the Big 12’s leading rushing offense",
+      "tldr": "Watch the quarterback keeper and the handoff as one connected problem. Gap discipline matters before a defender can chase a tackle for loss.",
+      "outlet": "Kansas Athletics",
+      "tier": "official",
+      "url": "https://kuathletics.com/news/2026/11/9/football-jayhawks-head-to-morgantown-to-take-on-mountaineers",
+      "publishedAt": "2026-11-09",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "ku-wvu-kickoff",
+      "headline": "Kansas–West Virginia is set for 4:30 p.m. CT on ESPNU",
+      "tldr": "Plan the afternoon around the confirmed television slot. Use the schedule for the venue and the rest of the remaining games.",
+      "outlet": "Kansas Athletics",
+      "tier": "official",
+      "url": "https://kuathletics.com/news/2026/11/8/football-kansas-at-west-virginia-set-for-4-30-pm-kickoff-on-espnu",
+      "publishedAt": "2026-11-08",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    }
+  ],
+  "editorial": {
+    "lead": {
+      "headline": "Find the rhythm early.",
+      "body": "A comeback should be an emergency tool. Build the first possessions around a clear read and a useful early-down gain; on defense, stay sound against the quarterback run before chasing a backfield play.",
+      "noteId": "watch-1"
+    },
+    "matchup": {
+      "thesis": "Make the opening drives usable",
+      "question": "Can Kansas get ahead of the down in Morgantown?",
+      "answer": "Watch the pace, the first read and the ball security before judging the explosive plays. On the other side, keep an assigned defender for the quarterback and make the handoff run through a controlled gap.",
+      "citationNoteIds": [
+        "watch-1",
+        "watch-2",
+        "watch-3",
+        "watch-4"
+      ]
+    },
+    "signals": [
+      {
+        "id": "watch-1",
+        "title": "Opening possessions",
+        "summary": "Play the first half on purpose",
+        "detail": "Watch whether the first read produces a decisive throw or a settled scramble. A modest gain is useful when it keeps the offense from spending the afternoon recovering.",
+        "state": "watch",
+        "prompt": "How can Kansas avoid another slow offensive start?",
+        "noteId": "watch-1"
+      },
+      {
+        "id": "watch-2",
+        "title": "Quarterback run fits",
+        "summary": "Account for the keeper",
+        "detail": "Watch the edge defender and the linebacker behind him. Make the quarterback give the ball away without opening the running back’s lane.",
+        "state": "watch",
+        "prompt": "What should Kansas watch against West Virginia’s quarterback run game?",
+        "noteId": "watch-2"
+      },
+      {
+        "id": "watch-3",
+        "title": "Closing defense",
+        "summary": "Finish after the lead changes",
+        "detail": "Track the sideline, the middle of the field and the clock together. A late lead still needs tackles in bounds and coverage that survives the final throw.",
+        "state": "watch",
+        "prompt": "What does a complete closing possession require?",
+        "noteId": "watch-3"
+      },
+      {
+        "id": "watch-4",
+        "title": "Backfield workload and ball security",
+        "summary": "Keep the next possession available",
+        "detail": "Watch which runner handles the opening carries and the protection work around the quarterback. Keep the exchange secure through contact, and judge the workload by whether the next carry remains useful.",
+        "state": "watch",
+        "prompt": "How should Kansas pair tempo with ball security?",
+        "noteId": "watch-4"
+      }
+    ]
+  },
+  "nextGameNote": "Watch the quarterback’s keep option as closely as the handoff. Give the offense an opening script it can execute immediately, then protect a lead all the way to the whistle.",
+  "notesDisclaimer": "Independent matchup analysis based on linked reporting. Watch points are interpretations, not confirmed outcomes.",
+  "notes": [
+    {
+      "id": "watch-1",
+      "title": "Opening possessions",
+      "topics": [
+        "opening possessions",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:05:28.882Z",
+      "body": "Watch whether the first read produces a decisive throw or a settled scramble. A modest gain is useful when it keeps the offense from spending the afternoon recovering."
+    },
+    {
+      "id": "watch-2",
+      "title": "Quarterback run fits",
+      "topics": [
+        "quarterback run fits",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:05:28.882Z",
+      "body": "Watch the edge defender and the linebacker behind him. Make the quarterback give the ball away without opening the running back’s lane."
+    },
+    {
+      "id": "watch-3",
+      "title": "Closing defense",
+      "topics": [
+        "closing defense",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:05:28.882Z",
+      "body": "Track the sideline, the middle of the field and the clock together. A late lead still needs tackles in bounds and coverage that survives the final throw."
+    },
+    {
+      "id": "watch-4",
+      "title": "Backfield workload and ball security",
+      "topics": [
+        "backfield workload and ball security",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:56:37.374Z",
+      "body": "Watch which runner handles the opening carries and the protection work around the quarterback. Keep the exchange secure through contact, and judge the workload by whether the next carry remains useful."
+    }
+  ]
+}

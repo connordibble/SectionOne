@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "teamSlug": "georgia-football",
+  "weekOf": "2026-11-08",
+  "publishedAt": "2026-11-12T01:57:15.865Z",
+  "issue": {
+    "season": 2026,
+    "week": 11
+  },
+  "summary": "Keep the standard tied to the next assignment. Build the passing game around clean access to the receiver, keep the defensive pressure inside its lanes and let the next availability report settle personnel questions.",
+  "items": [
+    {
+      "id": "uga-cfp-first",
+      "headline": "Georgia takes No. 1 in the second CFP rankings",
+      "tldr": "Keep the committee’s verdict separate from the next possession. The standard still starts with a clean block, a clear read and a secure tackle.",
+      "outlet": "DawgNation",
+      "tier": "local",
+      "url": "https://www.dawgnation.com/football/around-the-dawghouse/college-football-playoff-rankings-week-12-georgia-moves-no-1/67A7PGMTTNAVXNMJJRTYNPRUDE/",
+      "publishedAt": "2026-11-11T02:45:04.746Z",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "uga-robinson-update",
+      "headline": "Smart offered no new Robinson detail in Monday’s injury update",
+      "tldr": "Check the next official report and the coverage rotation. An earlier update does not settle who is available for the next game.",
+      "outlet": "DawgNation",
+      "tier": "local",
+      "url": "https://www.dawgnation.com/football/kirby-smart-updates-georgia-football-injury-situation-heading-into-missouri-game/7UF5VM6XLVG77FY7BRQWREG2R4/",
+      "publishedAt": "2026-11-09T18:42:48.763Z",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "uga-taylor-emergence",
+      "headline": "Smart highlights Taylor’s growing role in the passing game",
+      "tldr": "Watch the release and the quarterback’s access to the route. A receiving threat matters when the timing survives the first pressure.",
+      "outlet": "Georgia Bulldogs On SI",
+      "tier": "national",
+      "url": "https://www.si.com/college/georgia/football/georgia-football-coach-kirby-smart-raves-about-new-superstar-talyn-taylor-01m6ytkan0vn",
+      "publishedAt": "2026-11-09T00:37:47Z",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "uga-ole-miss-result",
+      "headline": "Georgia overwhelms Ole Miss, 42-7",
+      "tldr": "Carry the execution forward without assuming another opponent will offer the same openings. Win the next ordinary down before asking for a repeat score.",
+      "outlet": "Georgia Athletics",
+      "tier": "official",
+      "url": "https://georgiadogs.com/news/2026/11/7/football-no-2-bulldogs-roll-past-no-10-rebels-42-7",
+      "publishedAt": "2026-11-07",
+      "grade": {
+        "impact": 5,
+        "echo": 3,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "uga-missouri-slot",
+      "headline": "Georgia hosts Missouri at 3:30 p.m. Saturday on ABC",
+      "tldr": "Plan for the afternoon window in Athens. Keep the game-day details distinct from the work required to establish the first drive.",
+      "outlet": "Georgia Athletics",
+      "tier": "official",
+      "url": "https://georgiadogs.com/news/2026/11/9/football-returns-home-to-host-missouri-on-saturday",
+      "publishedAt": "2026-11-09",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    }
+  ],
+  "editorial": {
+    "lead": {
+      "headline": "Keep the next down honest.",
+      "body": "Make the opening gain useful without chasing a statement play. On defense, close the pocket together and preserve the coverage behind it; on offense, give the receiver a clean release before asking for a difficult catch.",
+      "noteId": "watch-1"
+    },
+    "matchup": {
+      "thesis": "Execution before the ranking",
+      "question": "Can Georgia carry its standard into the next opening series?",
+      "answer": "Watch the first combination block and the receiver’s access off the line. When the defense attacks, make the pressure lane and the coverage handoff agree. Keep the next personnel update separate from what a past game proved.",
+      "citationNoteIds": [
+        "watch-1",
+        "watch-2",
+        "watch-3",
+        "watch-4"
+      ]
+    },
+    "signals": [
+      {
+        "id": "watch-1",
+        "title": "Receiver access",
+        "summary": "Make the release create the window",
+        "detail": "Watch the first break and where the help defender settles. A clean release should give the quarterback an answer before the pocket changes.",
+        "state": "watch",
+        "prompt": "What should I watch in Georgia’s receiver access?",
+        "noteId": "watch-1"
+      },
+      {
+        "id": "watch-2",
+        "title": "Coverage rotation",
+        "summary": "Wait for the actual availability update",
+        "detail": "Watch who takes the coverage snaps and how the assignments are handed off. A coach’s earlier update should not become an assumed clearance.",
+        "state": "watch",
+        "prompt": "How should I follow Georgia’s defensive-back rotation?",
+        "noteId": "watch-2"
+      },
+      {
+        "id": "watch-3",
+        "title": "Defensive run fits",
+        "summary": "Hold the gap before chasing pressure",
+        "detail": "Watch the assigned gap and the help behind it before the front attacks the passer. Pressure should not make the run lane or the quarterback’s escape an unclaimed assignment.",
+        "state": "watch",
+        "prompt": "What should I watch in Georgia’s defensive run fits?",
+        "noteId": "watch-3"
+      },
+      {
+        "id": "watch-4",
+        "title": "Early-down offense",
+        "summary": "Make the first gain repeatable",
+        "detail": "Watch the block at the point of attack and the runner’s choice through the crease. Keep a useful gain available before the offense asks for a deep shot.",
+        "state": "watch",
+        "prompt": "How can Georgia keep its opening offense on schedule?",
+        "noteId": "watch-4"
+      }
+    ]
+  },
+  "nextGameNote": "Watch the coverage rotation before assuming a return, then judge the front by its leverage and the first tackle. A high ranking should not change the work required on an ordinary down.",
+  "notesDisclaimer": "Independent matchup analysis based on linked reporting. Watch points are interpretations, not confirmed outcomes.",
+  "notes": [
+    {
+      "id": "watch-1",
+      "title": "Receiver access",
+      "topics": [
+        "receiver access",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:32:09.922Z",
+      "body": "Watch the first break and where the help defender settles. A clean release should give the quarterback an answer before the pocket changes."
+    },
+    {
+      "id": "watch-2",
+      "title": "Coverage rotation",
+      "topics": [
+        "coverage rotation",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:32:09.923Z",
+      "body": "Watch who takes the coverage snaps and how the assignments are handed off. A coach’s earlier update should not become an assumed clearance."
+    },
+    {
+      "id": "watch-3",
+      "title": "Defensive run fits",
+      "topics": [
+        "defensive run fits",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:56:38.380Z",
+      "body": "Watch the assigned gap and the help behind it before the front attacks the passer. Pressure should not make the run lane or the quarterback’s escape an unclaimed assignment."
+    },
+    {
+      "id": "watch-4",
+      "title": "Early-down offense",
+      "topics": [
+        "early-down offense",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:32:09.923Z",
+      "body": "Watch the block at the point of attack and the runner’s choice through the crease. Keep a useful gain available before the offense asks for a deep shot."
+    }
+  ]
+}

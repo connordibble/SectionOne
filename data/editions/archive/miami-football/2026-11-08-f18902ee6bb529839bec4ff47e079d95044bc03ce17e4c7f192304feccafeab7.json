@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "teamSlug": "miami-football",
+  "weekOf": "2026-11-08",
+  "publishedAt": "2026-11-12T01:46:08.143Z",
+  "issue": {
+    "season": 2026,
+    "week": 11
+  },
+  "summary": "Give the passing game a clean answer before the pocket closes. Follow the actual recovery updates, keep the protection connected and make the defense finish the first tackle rather than repair an early deficit.",
+  "items": [
+    {
+      "id": "miami-cfp-seven",
+      "headline": "Miami falls to No. 7 in the second CFP rankings",
+      "tldr": "Keep the committee’s verdict separate from the next possession. A ranking does not repair a protection problem or decide the next result.",
+      "outlet": "State of The U",
+      "tier": "local",
+      "url": "https://www.stateoftheu.com/miami-hurricanes-football/90012/college-football-playoff-miami-7th-in-second-rankings",
+      "publishedAt": "2026-11-11T02:50:10+00:00",
+      "grade": {
+        "impact": 4,
+        "echo": 2,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "miami-toney-timeline",
+      "headline": "Cristobal says Toney could return in about four weeks",
+      "tldr": "Treat the recovery window as a possibility, not clearance. Follow the next update and the receivers actually taking the work.",
+      "outlet": "South Florida Sun Sentinel via Yahoo",
+      "tier": "local",
+      "url": "https://sports.yahoo.com/articles/mario-cristobal-offers-encouraging-malachi-062000743.html",
+      "publishedAt": "2026-11-08T06:20:00Z",
+      "grade": {
+        "impact": 5,
+        "echo": 2,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "miami-nd-rewind",
+      "headline": "Miami turns from its 31-24 Notre Dame loss toward Duke",
+      "tldr": "Watch the first protection adjustment and the opening run fit. A patient answer matters more than a rushed attempt to erase the previous result.",
+      "outlet": "Miami Athletics",
+      "tier": "official",
+      "url": "https://miamihurricanes.com/news/2026/11/09/canes-rewind-a-look-back-at-the-game-against-notre-dame",
+      "publishedAt": "2026-11-09T18:53:55.000000Z",
+      "grade": {
+        "impact": 5,
+        "echo": 3,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "miami-vt-hold",
+      "headline": "Virginia Tech’s visit remains on a six-day television hold",
+      "tldr": "Keep that later window open while planning for the game in front of you. Check the official announcement after the weekend.",
+      "outlet": "State of The U",
+      "tier": "local",
+      "url": "https://www.stateoftheu.com/miami-hurricanes-football/90043/miami-hurricanes-vs-virginia-tech-hokies-week-12-game-placed-on-6-day-hold",
+      "publishedAt": "2026-11-10T01:03:45+00:00",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "miami-viti-service",
+      "headline": "Miami profiles Viti’s path from military service to coaching",
+      "tldr": "Read the Veterans Day feature for the background behind the coaching role. Keep the human story distinct from a prediction about Saturday’s execution.",
+      "outlet": "Miami Athletics",
+      "tier": "official",
+      "url": "https://miamihurricanes.com/news/2026/11/11/fb-mike-viti-feature-called-to-serve-called-to-coach",
+      "publishedAt": "2026-11-11T17:55:00.000000Z",
+      "grade": {
+        "impact": 3,
+        "echo": 1,
+        "freshness": 5
+      }
+    }
+  ],
+  "editorial": {
+    "lead": {
+      "headline": "Build the next answer together.",
+      "body": "Give the quarterback a usable route and enough time to reach it. Keep the receiver rotation tied to actual availability, then judge the opening by the quality of its ordinary downs rather than the size of the response it promises.",
+      "noteId": "watch-1"
+    },
+    "matchup": {
+      "thesis": "Protection and access after the setback",
+      "question": "Can Miami give its next opening drive a clear passing answer?",
+      "answer": "Watch the pressure count, the receiver’s release and the next route when the first window closes. On defense, keep the run fit intact and finish the tackle before looking for a momentum play.",
+      "citationNoteIds": [
+        "watch-1",
+        "watch-2",
+        "watch-3",
+        "watch-4"
+      ]
+    },
+    "signals": [
+      {
+        "id": "watch-1",
+        "title": "Receiver availability",
+        "summary": "Keep the recovery estimate conditional",
+        "detail": "Watch the announced rotation and the next team update. A possible recovery window should not become a date on the lineup card.",
+        "state": "watch",
+        "prompt": "How should I follow Miami’s receiver availability?",
+        "noteId": "watch-1"
+      },
+      {
+        "id": "watch-2",
+        "title": "Pass protection",
+        "summary": "Make the help reach the pressure",
+        "detail": "Watch the count before the snap and the edge help as the pocket changes. A receiving answer is useful only if the quarterback has time to find it.",
+        "state": "watch",
+        "prompt": "What should I watch in Miami’s pass protection?",
+        "noteId": "watch-2"
+      },
+      {
+        "id": "watch-3",
+        "title": "Passing access",
+        "summary": "Give the route a clean release",
+        "detail": "Watch the first break and the space available after the catch. Keep an underneath answer available when the coverage takes away the deep route.",
+        "state": "watch",
+        "prompt": "How can Miami establish its passing rhythm?",
+        "noteId": "watch-3"
+      },
+      {
+        "id": "watch-4",
+        "title": "Run-defense finish",
+        "summary": "Keep the first tackle secure",
+        "detail": "Watch the gap fit and the first contact before judging the pursuit. Do not give a useful run more yards through a missed finish.",
+        "state": "watch",
+        "prompt": "What should I watch in Miami’s run defense against Duke?",
+        "noteId": "watch-4"
+      }
+    ]
+  },
+  "nextGameNote": "Watch the receiver rotation and the first protection check. A recovery estimate is a possibility to follow, not a promised return date.",
+  "notesDisclaimer": "Independent matchup analysis based on linked reporting. Watch points are interpretations, not confirmed outcomes.",
+  "notes": [
+    {
+      "id": "watch-1",
+      "title": "Receiver availability",
+      "topics": [
+        "receiver availability",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:46:07.995Z",
+      "body": "Watch the announced rotation and the next team update. A possible recovery window should not become a date on the lineup card."
+    },
+    {
+      "id": "watch-2",
+      "title": "Pass protection",
+      "topics": [
+        "pass protection",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:46:07.996Z",
+      "body": "Watch the count before the snap and the edge help as the pocket changes. A receiving answer is useful only if the quarterback has time to find it."
+    },
+    {
+      "id": "watch-3",
+      "title": "Passing access",
+      "topics": [
+        "passing access",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:46:07.996Z",
+      "body": "Watch the first break and the space available after the catch. Keep an underneath answer available when the coverage takes away the deep route."
+    },
+    {
+      "id": "watch-4",
+      "title": "Run-defense finish",
+      "topics": [
+        "run-defense finish",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:46:07.996Z",
+      "body": "Watch the gap fit and the first contact before judging the pursuit. Do not give a useful run more yards through a missed finish."
+    }
+  ]
+}

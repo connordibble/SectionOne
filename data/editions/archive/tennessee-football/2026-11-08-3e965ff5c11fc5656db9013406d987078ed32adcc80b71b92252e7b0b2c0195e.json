@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "teamSlug": "tennessee-football",
+  "weekOf": "2026-11-08",
+  "publishedAt": "2026-11-12T01:18:23.350Z",
+  "issue": {
+    "season": 2026,
+    "week": 11
+  },
+  "summary": "Keep the ground game connected to the protection plan. Make the next defensive-end snaps disciplined ones, with the pressure lanes closing together around a mobile quarterback.",
+  "items": [
+    {
+      "id": "ut-weathersby-season",
+      "headline": "Weathersby’s injury ends his season",
+      "tldr": "Follow the next available defensive-end rotation. More snaps for the replacement group should come with clear contain responsibilities.",
+      "outlet": "Rocky Top Insider",
+      "tier": "local",
+      "url": "https://www.rockytopinsider.com/2026/11/11/eight-tennessee-football-players-are-now-ruled-out-with-season-ending-injuries/",
+      "publishedAt": "2026-11-11T15:02:58+00:00",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "ut-am-stat-matchup",
+      "headline": "Tennessee leads the SEC in rushing offense entering Texas A&M week",
+      "tldr": "Watch how the interior blocks connect to the runner’s first decision. Keep the line communication clean enough to make the ordinary carry repeatable.",
+      "outlet": "Rocky Top Insider",
+      "tier": "local",
+      "url": "https://www.rockytopinsider.com/2026/11/11/how-tennessee-and-texas-am-stack-up-in-sec-team-stats-ahead-of-the-game/",
+      "publishedAt": "2026-11-11T21:32:02+00:00",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "ut-pendleton-guards",
+      "headline": "Pendleton describes building chemistry with new guards",
+      "tldr": "Watch the front identification and the handoff between blockers. Shared calls matter when the defense moves after the snap.",
+      "outlet": "Tennessee Volunteers On SI",
+      "tier": "national",
+      "url": "https://www.si.com/college/tennessee/football/everything-tennessee-football-center-sam-pendleton-said-ahead-of-texas-a-m-matchup-01m73y4ch6vf",
+      "publishedAt": "2026-11-11T00:31:22Z",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "ut-cfp-eight",
+      "headline": "Tennessee rises to No. 8 in the CFP rankings",
+      "tldr": "Keep the committee discussion separate from Saturday’s opening series. Protecting the next possession is the part the team can control.",
+      "outlet": "Tennessee Athletics",
+      "tier": "official",
+      "url": "https://utsports.com/news/2026/11/10/vols-vault-to-8-in-nov-10-college-football-playoff-rankings",
+      "publishedAt": "2026-11-10",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "ut-kentucky-result",
+      "headline": "Tennessee puts away Kentucky, 34-6",
+      "tldr": "Carry the finish forward without assuming another game will follow the same script. Win the ordinary down before looking for the breakaway play.",
+      "outlet": "Tennessee Athletics",
+      "tier": "official",
+      "url": "https://utsports.com/news/2026/11/7/football-13-vols-score-24-unanswered-points-to-take-down-6-cats-34-6",
+      "publishedAt": "2026-11-07",
+      "grade": {
+        "impact": 5,
+        "echo": 3,
+        "freshness": 4
+      }
+    }
+  ],
+  "editorial": {
+    "lead": {
+      "headline": "Keep the pressure connected.",
+      "body": "Close the pocket without opening an escape lane. On offense, build from clear communication at the line and a dependable early-down carry; make the passing game work from a down the offense can manage.",
+      "noteId": "watch-1"
+    },
+    "matchup": {
+      "thesis": "Protect the lane on both sides of the ball",
+      "question": "Can Tennessee pair its ground game with disciplined quarterback pressure?",
+      "answer": "Watch the interior combination block before the runner reaches the crease. When the defense attacks, keep the edge outside the quarterback and let the interior pressure close the other exit.",
+      "citationNoteIds": [
+        "watch-1",
+        "watch-2",
+        "watch-3",
+        "watch-4"
+      ]
+    },
+    "signals": [
+      {
+        "id": "watch-1",
+        "title": "Defensive-end rotation",
+        "summary": "Make the added snaps sound",
+        "detail": "Watch the first step and the contain assignment of each end in the rotation. Extra playing time needs the same discipline as the starting snap.",
+        "state": "watch",
+        "prompt": "What should I watch in Tennessee’s defensive-end rotation?",
+        "noteId": "watch-1"
+      },
+      {
+        "id": "watch-2",
+        "title": "Interior communication",
+        "summary": "Agree before the snap",
+        "detail": "Watch the center and guards sort the front and pass off movement. A clear combination block should give the runner one useful decision.",
+        "state": "watch",
+        "prompt": "What should I watch in Tennessee’s interior offensive line?",
+        "noteId": "watch-2"
+      },
+      {
+        "id": "watch-3",
+        "title": "Early-down rushing",
+        "summary": "Keep the ordinary carry useful",
+        "detail": "Watch the runner’s patience through the first crease. A steady gain should leave room for the next call rather than forcing a passing-only down.",
+        "state": "watch",
+        "prompt": "How can Tennessee keep its rushing offense on schedule?",
+        "noteId": "watch-3"
+      },
+      {
+        "id": "watch-4",
+        "title": "Quarterback contain",
+        "summary": "Close the exits together",
+        "detail": "Watch whether the edge and interior pressure arrive with compatible lanes. Make the quarterback work inside the pocket before chasing a sack.",
+        "state": "watch",
+        "prompt": "How should Tennessee pressure Texas A&M’s quarterback?",
+        "noteId": "watch-4"
+      }
+    ]
+  },
+  "nextGameNote": "Watch the new communication points inside the offensive line and the contain player outside the pocket. A useful carry and a controlled pressure are better opening measures than a highlight chase.",
+  "notesDisclaimer": "Independent matchup analysis based on linked reporting. Watch points are interpretations, not confirmed outcomes.",
+  "notes": [
+    {
+      "id": "watch-1",
+      "title": "Defensive-end rotation",
+      "topics": [
+        "defensive-end rotation",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:18:23.197Z",
+      "body": "Watch the first step and the contain assignment of each end in the rotation. Extra playing time needs the same discipline as the starting snap."
+    },
+    {
+      "id": "watch-2",
+      "title": "Interior communication",
+      "topics": [
+        "interior communication",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:18:23.197Z",
+      "body": "Watch the center and guards sort the front and pass off movement. A clear combination block should give the runner one useful decision."
+    },
+    {
+      "id": "watch-3",
+      "title": "Early-down rushing",
+      "topics": [
+        "early-down rushing",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:18:23.197Z",
+      "body": "Watch the runner’s patience through the first crease. A steady gain should leave room for the next call rather than forcing a passing-only down."
+    },
+    {
+      "id": "watch-4",
+      "title": "Quarterback contain",
+      "topics": [
+        "quarterback contain",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:18:23.197Z",
+      "body": "Watch whether the edge and interior pressure arrive with compatible lanes. Make the quarterback work inside the pocket before chasing a sack."
+    }
+  ]
+}

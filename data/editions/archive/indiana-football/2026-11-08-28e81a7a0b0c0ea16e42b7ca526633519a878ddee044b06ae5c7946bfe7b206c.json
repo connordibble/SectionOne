@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "teamSlug": "indiana-football",
+  "weekOf": "2026-11-08",
+  "publishedAt": "2026-11-12T01:15:49.374Z",
+  "issue": {
+    "season": 2026,
+    "week": 11
+  },
+  "summary": "Settle the quarterback decision without asking the offense to change its standards. Protect the first read, preserve the receiver connection and make the defensive pass rush finish with its escape lanes covered.",
+  "items": [
+    {
+      "id": "iu-quarterback-choice",
+      "headline": "Cignetti leaves the USC starting-quarterback decision open",
+      "tldr": "Wait for the actual assignment. The reported decision does not establish an injury cause or promise a permanent switch.",
+      "outlet": "Indiana Daily Student",
+      "tier": "local",
+      "url": "https://www.idsnews.com/article/2026/11/indiana-football-quarterback-usc-hoover-wilson-becker-iu",
+      "publishedAt": "2026-11-10",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "iu-osunsanmi-production",
+      "headline": "Osunsanmi’s pass-rush production reaches double figures",
+      "tldr": "Watch the pass-rush plan after the first step. Speed needs to work with a controlled path to the quarterback.",
+      "outlet": "Indiana Daily Student",
+      "tier": "local",
+      "url": "https://www.idsnews.com/article/2026/11/indiana-football-tobi-osunsanmi-akpan-wichita-kansas-state-iu",
+      "publishedAt": "2026-11-10",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "iu-cfp-drop",
+      "headline": "Indiana drops to No. 9 in the second CFP rankings",
+      "tldr": "Keep the ranking discussion separate from the next snap. A clean opening possession is more useful than trying to win an argument with the committee.",
+      "outlet": "CFP via The Daily Hoosier",
+      "tier": "official",
+      "url": "https://www.thedailyhoosier.com/cfp-chair-says-iu-football-was-victim-of-having-a-bye-week-at-the-wrong-time/",
+      "publishedAt": "2026-11-10T23:20:59-05:00",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "iu-riley-preparation",
+      "headline": "Riley stresses finding wins when execution is uneven",
+      "tldr": "Expect the opponent to value ordinary drives as much as explosive plays. Make coverage and tackling hold up after the first chance at a stop.",
+      "outlet": "USC Athletics via The Daily Hoosier",
+      "tier": "official",
+      "url": "https://www.thedailyhoosier.com/heres-what-usc-coach-lincoln-riley-said-about-facing-iu-football/",
+      "publishedAt": "2026-11-11T15:50:31-05:00",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "iu-usc-slot",
+      "headline": "Indiana hosts USC Saturday at 3:30 p.m. on CBS",
+      "tldr": "Plan for the afternoon window in Bloomington. Use the schedule panel for the venue and the rest of the November slate.",
+      "outlet": "Indiana Athletics",
+      "tier": "official",
+      "url": "https://iuhoosiers.com/news/2026/11/9/football-football-gameday-usc-week-11",
+      "publishedAt": "2026-11-09",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    }
+  ],
+  "editorial": {
+    "lead": {
+      "headline": "Keep the read clear.",
+      "body": "A quarterback decision should lead to a defined first throw. Build the opening possessions around protection, separation and a useful early-down gain; keep the defense’s pressure disciplined enough to create another possession.",
+      "noteId": "watch-1"
+    },
+    "matchup": {
+      "thesis": "Execute the same standard with either quarterback",
+      "question": "How should Indiana prepare while its starter is unsettled?",
+      "answer": "Watch whether the protection and receiver route create the same decision window for either passer. On defense, close the pocket together and finish the tackle instead of giving the quarterback an exit after the first pressure.",
+      "citationNoteIds": [
+        "watch-1",
+        "watch-2",
+        "watch-3",
+        "watch-4"
+      ]
+    },
+    "signals": [
+      {
+        "id": "watch-1",
+        "title": "Quarterback decision",
+        "summary": "Wait for the actual assignment",
+        "detail": "Watch the announced starter and the opening script. Keep a coaching decision separate from speculation about health or a permanent change.",
+        "state": "watch",
+        "prompt": "How should I follow Indiana’s quarterback decision?",
+        "noteId": "watch-1"
+      },
+      {
+        "id": "watch-2",
+        "title": "Receiver timing",
+        "summary": "Make the break meet the throw",
+        "detail": "Watch the release and when the receiver turns for the ball. A clean first read should help the passer make a decision before pressure changes the play.",
+        "state": "watch",
+        "prompt": "What should I watch in Indiana’s receiver timing?",
+        "noteId": "watch-2"
+      },
+      {
+        "id": "watch-3",
+        "title": "Defensive pass rush",
+        "summary": "Finish inside the escape lanes",
+        "detail": "Watch the edges work with the interior pressure. A fast first step matters most when the quarterback still has nowhere useful to go.",
+        "state": "watch",
+        "prompt": "What should I watch in Indiana’s defensive pass rush?",
+        "noteId": "watch-3"
+      },
+      {
+        "id": "watch-4",
+        "title": "Opening possessions",
+        "summary": "Make the ordinary gain repeatable",
+        "detail": "Watch whether the first series produces usable downs and protects the ball. A clean possession can keep the offense patient while the game settles.",
+        "state": "watch",
+        "prompt": "What would a useful opening series look like against USC?",
+        "noteId": "watch-4"
+      }
+    ]
+  },
+  "nextGameNote": "Let the announced quarterback plan settle the personnel question. Watch the timing of the first throw, the receiver’s break and the pressure lane before measuring the offense by a single deep shot.",
+  "notesDisclaimer": "Independent matchup analysis based on linked reporting. Watch points are interpretations, not confirmed outcomes.",
+  "notes": [
+    {
+      "id": "watch-1",
+      "title": "Quarterback decision",
+      "topics": [
+        "quarterback decision",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:15:49.223Z",
+      "body": "Watch the announced starter and the opening script. Keep a coaching decision separate from speculation about health or a permanent change."
+    },
+    {
+      "id": "watch-2",
+      "title": "Receiver timing",
+      "topics": [
+        "receiver timing",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:15:49.224Z",
+      "body": "Watch the release and when the receiver turns for the ball. A clean first read should help the passer make a decision before pressure changes the play."
+    },
+    {
+      "id": "watch-3",
+      "title": "Defensive pass rush",
+      "topics": [
+        "defensive pass rush",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:15:49.224Z",
+      "body": "Watch the edges work with the interior pressure. A fast first step matters most when the quarterback still has nowhere useful to go."
+    },
+    {
+      "id": "watch-4",
+      "title": "Opening possessions",
+      "topics": [
+        "opening possessions",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:15:49.224Z",
+      "body": "Watch whether the first series produces usable downs and protects the ball. A clean possession can keep the offense patient while the game settles."
+    }
+  ]
+}

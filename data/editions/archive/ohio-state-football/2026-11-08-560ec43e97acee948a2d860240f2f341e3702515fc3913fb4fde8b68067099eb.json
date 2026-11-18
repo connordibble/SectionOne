@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "teamSlug": "ohio-state-football",
+  "weekOf": "2026-11-08",
+  "publishedAt": "2026-11-12T01:28:12.541Z",
+  "issue": {
+    "season": 2026,
+    "week": 11
+  },
+  "summary": "Give the quarterback a clearer down and make special teams stop changing the game in the wrong direction. Pair the passing-game answers with a defense that keeps its first tackle inside the assignment.",
+  "items": [
+    {
+      "id": "osu-fahey-choice",
+      "headline": "Day sticks with Fahey as Ohio State’s starting quarterback",
+      "tldr": "Judge the next start by a clear first read and a protected decision. The current choice does not promise the same assignment for the rest of the season.",
+      "outlet": "Eleven Warriors",
+      "tier": "local",
+      "url": "https://www.elevenwarriors.com/ohio-state-football/2026/11/165333/ryan-day-still-thinks-luke-fahey-not-tavien-st-clair-gives-ohio-state-the-best-chance-to-win-at-quarterback",
+      "publishedAt": "2026-11-10",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "osu-keys-special-teams",
+      "headline": "Rob Keys will coordinate special teams after Discher’s firing",
+      "tldr": "Watch the assignment count before the kick and the lane discipline after it. A staff change needs to show up in an ordinary exchange.",
+      "outlet": "Eleven Warriors",
+      "tier": "local",
+      "url": "https://www.elevenwarriors.com/ohio-state-football/2026/11/165328/rob-keys-will-be-ohio-state-s-special-teams-coordinator-for-rest-of-2026-season-after-robby-discher-s-firing",
+      "publishedAt": "2026-11-10",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "osu-oregon-result",
+      "headline": "Oregon beats Ohio State, 41-28",
+      "tldr": "The response needs to last beyond an early lead. Keep the next possession from becoming a repair job for an avoidable mistake.",
+      "outlet": "Ohio State Athletics",
+      "tier": "official",
+      "url": "https://ohiostatebuckeyes.com/news/2026/11/7/football-buckeyes-drop-home-contest-to-oregon",
+      "publishedAt": "2026-11-07",
+      "grade": {
+        "impact": 5,
+        "echo": 3,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "osu-smith-campaign",
+      "headline": "Ohio State launches a national-awards campaign for Smith",
+      "tldr": "Watch the release and the quarterback’s access to the primary target. Recognition does not make a difficult throw easier.",
+      "outlet": "Ohio State Athletics",
+      "tier": "official",
+      "url": "https://ohiostatebuckeyes.com/news/2026/11/11/football-ohio-state-launches-jj-4-it-all-mission-for-jeremiah-smith",
+      "publishedAt": "2026-11-11",
+      "grade": {
+        "impact": 3,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "osu-nu-preparation",
+      "headline": "Braun targets a faster Northwestern start and a special-teams fix",
+      "tldr": "Expect attention to the opening series and the field-position exchanges. Make the opponent execute the plan rather than handing it an opening.",
+      "outlet": "Inside NU",
+      "tier": "local",
+      "url": "https://www.insidenu.com/northwestern-football/74073/ohio-state-game-week-david-braun-presser-notes",
+      "publishedAt": "2026-11-10T14:53:43+00:00",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    }
+  ],
+  "editorial": {
+    "lead": {
+      "headline": "Make the routine play reliable.",
+      "body": "Start with a protected read and a coverage unit that stays in its lane. The offense needs a useful first answer; the rest of the team needs to stop making the next possession harder before it begins.",
+      "noteId": "watch-1"
+    },
+    "matchup": {
+      "thesis": "Execution before another rescue throw",
+      "question": "Can Ohio State make its ordinary downs trustworthy?",
+      "answer": "Watch the first pass set and the route that gives the quarterback a defined answer. On special teams, keep the assignment intact through the whistle. A field-position play should not become an extra offensive possession for the other side.",
+      "citationNoteIds": [
+        "watch-1",
+        "watch-2",
+        "watch-3",
+        "watch-4"
+      ]
+    },
+    "signals": [
+      {
+        "id": "watch-1",
+        "title": "Quarterback plan",
+        "summary": "Give the starter a defined answer",
+        "detail": "Watch the first read and where the ball goes when it is covered. A quick completion should lead toward a useful next down rather than merely ending the play.",
+        "state": "watch",
+        "prompt": "What should I watch in Ohio State’s quarterback plan?",
+        "noteId": "watch-1"
+      },
+      {
+        "id": "watch-2",
+        "title": "Special-teams reset",
+        "summary": "Keep the assignment through the whistle",
+        "detail": "Watch the protection count, the contain lane and the response to a changing formation. A clean exchange should preserve field position before it seeks a return.",
+        "state": "watch",
+        "prompt": "What would a cleaner special-teams game look like?",
+        "noteId": "watch-2"
+      },
+      {
+        "id": "watch-3",
+        "title": "Receiver access",
+        "summary": "Make the primary threat reachable",
+        "detail": "Watch how the formation creates a release and where the help defender lines up. Give the quarterback a way to reach the receiver before pressure forces a reset.",
+        "state": "watch",
+        "prompt": "How can Ohio State make its receivers easier to access?",
+        "noteId": "watch-3"
+      },
+      {
+        "id": "watch-4",
+        "title": "Opening rhythm",
+        "summary": "Do not give the opponent a free start",
+        "detail": "Watch the early-down tackle and the first change of formation. Make the opponent sustain the opening drive instead of finding an unassigned gap.",
+        "state": "watch",
+        "prompt": "What should I watch in Ohio State’s opening defensive series?",
+        "noteId": "watch-4"
+      }
+    ]
+  },
+  "nextGameNote": "Watch the protection, the first target and the first special-teams exchange. A clean opening sequence should create trust in the plan before the offense asks for a difficult throw.",
+  "notesDisclaimer": "Independent matchup analysis based on linked reporting. Watch points are interpretations, not confirmed outcomes.",
+  "notes": [
+    {
+      "id": "watch-1",
+      "title": "Quarterback plan",
+      "topics": [
+        "quarterback plan",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:28:12.390Z",
+      "body": "Watch the first read and where the ball goes when it is covered. A quick completion should lead toward a useful next down rather than merely ending the play."
+    },
+    {
+      "id": "watch-2",
+      "title": "Special-teams reset",
+      "topics": [
+        "special-teams reset",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:28:12.391Z",
+      "body": "Watch the protection count, the contain lane and the response to a changing formation. A clean exchange should preserve field position before it seeks a return."
+    },
+    {
+      "id": "watch-3",
+      "title": "Receiver access",
+      "topics": [
+        "receiver access",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:28:12.391Z",
+      "body": "Watch how the formation creates a release and where the help defender lines up. Give the quarterback a way to reach the receiver before pressure forces a reset."
+    },
+    {
+      "id": "watch-4",
+      "title": "Opening rhythm",
+      "topics": [
+        "opening rhythm",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:28:12.391Z",
+      "body": "Watch the early-down tackle and the first change of formation. Make the opponent sustain the opening drive instead of finding an unassigned gap."
+    }
+  ]
+}

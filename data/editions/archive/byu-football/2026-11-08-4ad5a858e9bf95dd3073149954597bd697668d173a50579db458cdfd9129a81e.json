@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "teamSlug": "byu-football",
+  "weekOf": "2026-11-08",
+  "publishedAt": "2026-11-12T01:51:54.017Z",
+  "issue": {
+    "season": 2026,
+    "week": 11
+  },
+  "summary": "Make the next read simpler and the next possession safer. Pair a defined passing answer with a better start after halftime, then make the defense’s stops count as retained possessions.",
+  "items": [
+    {
+      "id": "byu-utah-result",
+      "headline": "BYU loses the rivalry game at Utah, 28-20",
+      "tldr": "Keep the next possession available. A defensive stop needs to become an offensive chance that survives the first decision.",
+      "outlet": "BYU Athletics",
+      "tier": "official",
+      "url": "https://byucougars.com/news/2026/11/7/byu-vs-utah-110726",
+      "publishedAt": "2026-11-07T16:47:41.000000Z",
+      "grade": {
+        "impact": 5,
+        "echo": 3,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "byu-cfp-ten",
+      "headline": "BYU is No. 10 in the second CFP rankings",
+      "tldr": "Treat the ranking as context for the remaining work. The next useful measure is whether the opening series produces a clean possession.",
+      "outlet": "BYU Athletics",
+      "tier": "official",
+      "url": "https://byucougars.com/news/2026/11/10/byu-ranked-no-10-in-second-cfp-rankings",
+      "publishedAt": "2026-11-11T02:41:00.000000Z",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "byu-bachmeier-reset",
+      "headline": "Bachmeier looks to rebound after four interceptions",
+      "tldr": "Watch the defined first read and the willingness to move to the next answer. Recovery should look like a cleaner decision before it looks like a bigger throw.",
+      "outlet": "Deseret News",
+      "tier": "local",
+      "url": "https://www.deseret.com/sports/2026/11/11/byu-football-utah-bear-bachmeier-four-interceptions-career-worst-day-roderick-fesi/",
+      "publishedAt": "2026-11-11T22:45:00Z",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "byu-third-quarter",
+      "headline": "Third-quarter struggles remain a BYU focus",
+      "tldr": "Make the first drive after halftime a separate watch point. The adjustment has to survive the defense’s first response.",
+      "outlet": "Deseret News",
+      "tier": "local",
+      "url": "https://www.deseret.com/sports/2026/11/11/cougar-insiders-byu-football-needs-fixes/",
+      "publishedAt": "2026-11-11T18:55:27.258Z",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "byu-baylor-slot",
+      "headline": "BYU–Baylor is set for 1:30 p.m. MT on FOX",
+      "tldr": "Plan for the afternoon window in Provo. Keep the game-day details separate from assumptions about which offense will settle first.",
+      "outlet": "KSL Sports",
+      "tier": "local",
+      "url": "https://sports.ksl.com/ncaa/byu-football/byu-baylor-kickoff-tv-info/578848",
+      "publishedAt": "2026-11-08",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    }
+  ],
+  "editorial": {
+    "lead": {
+      "headline": "Protect the next decision.",
+      "body": "Give the quarterback a clear first answer and keep the ball away from unnecessary traffic. The opening possession after halftime deserves its own plan: a useful carry, a defined throw and a down the offense can manage.",
+      "noteId": "watch-1"
+    },
+    "matchup": {
+      "thesis": "Clarity before the recovery throw",
+      "question": "Can BYU get its quarterback and third-quarter offense reset?",
+      "answer": "Watch the receiver’s break and the quarterback’s decision before the pocket closes. Build the first series after halftime around a clean gain; make the opponent earn a stop instead of receiving a short field.",
+      "citationNoteIds": [
+        "watch-1",
+        "watch-2",
+        "watch-3",
+        "watch-4"
+      ]
+    },
+    "signals": [
+      {
+        "id": "watch-1",
+        "title": "Quarterback decisions",
+        "summary": "Take the available answer",
+        "detail": "Watch whether the first read creates a decisive throw. A covered target should lead to the next answer, not a harder attempt at the same window.",
+        "state": "watch",
+        "prompt": "What should I watch in BYU’s quarterback decisions?",
+        "noteId": "watch-1"
+      },
+      {
+        "id": "watch-2",
+        "title": "Third-quarter opening",
+        "summary": "Make the first series count",
+        "detail": "Watch the first early-down gain after halftime and the adjustment that follows it. A scripted start still needs a useful answer when the defense changes shape.",
+        "state": "watch",
+        "prompt": "How can BYU improve its third-quarter starts?",
+        "noteId": "watch-2"
+      },
+      {
+        "id": "watch-3",
+        "title": "Possession security",
+        "summary": "Let a stop remain a stop",
+        "detail": "Watch the exchange, the throw into traffic and the receiver through contact. Keep the next possession from becoming a short field for the opponent.",
+        "state": "watch",
+        "prompt": "Why is possession security central to BYU’s next game?",
+        "noteId": "watch-3"
+      },
+      {
+        "id": "watch-4",
+        "title": "Offensive balance",
+        "summary": "Keep the first read credible",
+        "detail": "Watch how the run action fits the quick passing game. A useful carry should help the quarterback make a simpler decision on the next down.",
+        "state": "watch",
+        "prompt": "How should BYU pair its run game with a clearer passing plan?",
+        "noteId": "watch-4"
+      }
+    ]
+  },
+  "nextGameNote": "Watch the first throw and the first series after the break. A quick, clean decision should come before another attempt to make one play repair the whole game.",
+  "notesDisclaimer": "Independent matchup analysis based on linked reporting. Watch points are interpretations, not confirmed outcomes.",
+  "notes": [
+    {
+      "id": "watch-1",
+      "title": "Quarterback decisions",
+      "topics": [
+        "quarterback decisions",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:51:53.869Z",
+      "body": "Watch whether the first read creates a decisive throw. A covered target should lead to the next answer, not a harder attempt at the same window."
+    },
+    {
+      "id": "watch-2",
+      "title": "Third-quarter opening",
+      "topics": [
+        "third-quarter opening",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:51:53.870Z",
+      "body": "Watch the first early-down gain after halftime and the adjustment that follows it. A scripted start still needs a useful answer when the defense changes shape."
+    },
+    {
+      "id": "watch-3",
+      "title": "Possession security",
+      "topics": [
+        "possession security",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:51:53.870Z",
+      "body": "Watch the exchange, the throw into traffic and the receiver through contact. Keep the next possession from becoming a short field for the opponent."
+    },
+    {
+      "id": "watch-4",
+      "title": "Offensive balance",
+      "topics": [
+        "offensive balance",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:51:53.870Z",
+      "body": "Watch how the run action fits the quick passing game. A useful carry should help the quarterback make a simpler decision on the next down."
+    }
+  ]
+}

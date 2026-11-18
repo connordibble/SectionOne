@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "teamSlug": "northwestern-football",
+  "weekOf": "2026-11-08",
+  "publishedAt": "2026-11-12T01:57:15.862Z",
+  "issue": {
+    "season": 2026,
+    "week": 11
+  },
+  "summary": "Give the quarterback a clean first read and stop giving the field-position game away. The defense needs sound coverage help and a tackle that finishes before the receiver turns a short catch into a long gain.",
+  "items": [
+    {
+      "id": "nu-iowa-result",
+      "headline": "Iowa hands Northwestern a 24-10 home loss",
+      "tldr": "The response starts with a usable opening possession and a clean field-position exchange. Do not wait for a late rally to establish the rhythm.",
+      "outlet": "Northwestern Athletics",
+      "tier": "official",
+      "url": "https://nusports.com/news/2026/11/07/cats-drop-conference-battle-against-no-19-iowa-24-10",
+      "publishedAt": "2026-11-08T03:52:08.000000Z",
+      "grade": {
+        "impact": 5,
+        "echo": 3,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "nu-kilbane-home",
+      "headline": "Kilbane prepares for a home-state game at Ohio Stadium",
+      "tldr": "Watch the front’s gap discipline and pursuit after the snap. The homecoming story still comes down to executing an ordinary assignment.",
+      "outlet": "Northwestern Athletics",
+      "tier": "official",
+      "url": "https://nusports.com/news/2026/11/10/michael-kilbane-prepares-for-home-state-showdown-against-ohio-state",
+      "publishedAt": "2026-11-10T23:31:41.000000Z",
+      "grade": {
+        "impact": 3,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "nu-special-teams-plan",
+      "headline": "Braun calls for a fresh look at special-teams personnel and scheme",
+      "tldr": "Watch the count before the kick and the contain lane after it. A changed plan has to survive the first live exchange.",
+      "outlet": "Inside NU",
+      "tier": "local",
+      "url": "https://www.insidenu.com/northwestern-football/74073/ohio-state-game-week-david-braun-presser-notes",
+      "publishedAt": "2026-11-10T14:53:43+00:00",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "nu-marchiol-film",
+      "headline": "Marchiol’s Iowa film gives the passing game a starting point",
+      "tldr": "Watch the quick route and the protected first read. Useful underneath completions can keep a difficult matchup from becoming a series of rescue scrambles.",
+      "outlet": "Inside NU",
+      "tier": "local",
+      "url": "https://www.insidenu.com/northwestern-football/74243/not-too-bad-nicco-charlies-film-room-week-10",
+      "publishedAt": "2026-11-11T17:52:32+00:00",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "nu-smith-coverage",
+      "headline": "Smith leads the Big Ten in receiving touchdowns entering the matchup",
+      "tldr": "Make coverage help arrive on time and finish the tackle. Respecting the primary threat should not leave the next receiver unaccounted for.",
+      "outlet": "Ohio State Athletics",
+      "tier": "official",
+      "url": "https://ohiostatebuckeyes.com/news/2026/11/11/football-ohio-state-launches-jj-4-it-all-mission-for-jeremiah-smith",
+      "publishedAt": "2026-11-11",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    }
+  ],
+  "editorial": {
+    "lead": {
+      "headline": "Keep the opening manageable.",
+      "body": "Start with a protected throw and a sound first tackle. Do not make the offense spend the afternoon recovering a down or the defense recovering field position; the ordinary exchange has to work before the aggressive call can help.",
+      "noteId": "watch-1"
+    },
+    "matchup": {
+      "thesis": "A clean answer before the pocket closes",
+      "question": "Can Northwestern keep the first series from becoming a chase?",
+      "answer": "Watch the quick route, the protection help and the quarterback’s escape decision. On defense, make the help coverage arrive with the first tackle. On special teams, keep the assignment intact when the formation changes.",
+      "citationNoteIds": [
+        "watch-1",
+        "watch-2",
+        "watch-3",
+        "watch-4"
+      ]
+    },
+    "signals": [
+      {
+        "id": "watch-1",
+        "title": "Blocking angles",
+        "summary": "Give the first read time",
+        "detail": "Watch the tackle’s angle as the edge defender approaches and the quick route opens. A protected first read needs an available throwing lane before the block becomes a recovery job.",
+        "state": "watch",
+        "prompt": "What should I watch in Northwestern’s passing rhythm?",
+        "noteId": "watch-1"
+      },
+      {
+        "id": "watch-2",
+        "title": "Special-teams execution",
+        "summary": "Keep the exchange ordinary",
+        "detail": "Watch the protection count and the contain lane through the whistle. A kick should not become an unexpected extra possession for the opponent.",
+        "state": "watch",
+        "prompt": "What needs to change on Northwestern’s special teams?",
+        "noteId": "watch-2"
+      },
+      {
+        "id": "watch-3",
+        "title": "Coverage help",
+        "summary": "Make the receiver earn the next yard",
+        "detail": "Watch the help defender’s depth and the first tackle after the catch. A well-covered release still needs a secure finish.",
+        "state": "watch",
+        "prompt": "How should Northwestern approach Ohio State’s receiving threats?",
+        "noteId": "watch-3"
+      },
+      {
+        "id": "watch-4",
+        "title": "Defensive-front discipline",
+        "summary": "Make the effort match the gap",
+        "detail": "Watch the first step, the assigned gap and the pursuit after the ball leaves the pocket. Chasing a play matters most when the front stays connected.",
+        "state": "watch",
+        "prompt": "What should I watch from Northwestern’s defensive front?",
+        "noteId": "watch-4"
+      }
+    ]
+  },
+  "nextGameNote": "Watch the announced quarterback plan and the opening protection. Pair a manageable offensive down with a special-teams exchange that leaves the next unit a fair field.",
+  "notesDisclaimer": "Independent matchup analysis based on linked reporting. Watch points are interpretations, not confirmed outcomes.",
+  "notes": [
+    {
+      "id": "watch-1",
+      "title": "Blocking angles",
+      "topics": [
+        "blocking angles",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:56:36.864Z",
+      "body": "Watch the tackle’s angle as the edge defender approaches and the quick route opens. A protected first read needs an available throwing lane before the block becomes a recovery job."
+    },
+    {
+      "id": "watch-2",
+      "title": "Special-teams execution",
+      "topics": [
+        "special-teams execution",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:32:08.791Z",
+      "body": "Watch the protection count and the contain lane through the whistle. A kick should not become an unexpected extra possession for the opponent."
+    },
+    {
+      "id": "watch-3",
+      "title": "Coverage help",
+      "topics": [
+        "coverage help",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:32:08.791Z",
+      "body": "Watch the help defender’s depth and the first tackle after the catch. A well-covered release still needs a secure finish."
+    },
+    {
+      "id": "watch-4",
+      "title": "Defensive-front discipline",
+      "topics": [
+        "defensive-front discipline",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:32:08.791Z",
+      "body": "Watch the first step, the assigned gap and the pursuit after the ball leaves the pocket. Chasing a play matters most when the front stays connected."
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "teamSlug": "lsu-football",
+  "weekOf": "2026-11-08",
+  "publishedAt": "2026-11-12T01:41:32.305Z",
+  "issue": {
+    "season": 2026,
+    "week": 11
+  },
+  "summary": "Make the drive end in something useful. Keep the conversion answer clear, protect the field-position exchange and judge the next possession by execution rather than the yardage already gained.",
+  "items": [
+    {
+      "id": "lsu-late-execution",
+      "headline": "Kiffin puts late-game execution at the center of Texas preparation",
+      "tldr": "Watch whether the next decisive down has a usable answer. Calling for a finish does not establish that the fix has arrived.",
+      "outlet": "WBRZ",
+      "tier": "local",
+      "url": "https://www.wbrz.com/news/kiffin-says-lsu-must-execute-better-late-in-games-as-tigers-prepare-for-texas",
+      "publishedAt": "2026-11-09",
+      "grade": {
+        "impact": 5,
+        "echo": 2,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "lsu-cfp-21",
+      "headline": "LSU drops to No. 21 in the second CFP rankings",
+      "tldr": "Keep the ranking separate from qualification. The next possession still needs a clean read and a finished drive.",
+      "outlet": "WBRZ",
+      "tier": "local",
+      "url": "https://www.wbrz.com/news/lsu-falls-to-no-21-in-second-week-of-college-football-playoff-rankings",
+      "publishedAt": "2026-11-10",
+      "grade": {
+        "impact": 4,
+        "echo": 2,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "lsu-fourth-downs",
+      "headline": "LSU went 0-for-4 on fourth down against Alabama",
+      "tldr": "Watch the route at the marker and the protection that gives it time. Aggression needs a conversion plan that survives contact.",
+      "outlet": "Shreveport-Bossier Journal",
+      "tier": "local",
+      "url": "https://shreveportbossierjournal.com/2026/11/09/tigers-lack-finishing-touches-in-demoralizing-fourth-quarter-flameout/",
+      "publishedAt": "2026-11-09T11:24:03+00:00",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "lsu-bama-result",
+      "headline": "Alabama beats LSU, 31-13, in Tiger Stadium",
+      "tldr": "Judge the response by the finish to the next drive. Moving the ball should lead to a useful decision when the field gets short.",
+      "outlet": "LSU Athletics",
+      "tier": "official",
+      "url": "https://lsusports.net/news/2026/11/07/football-falls-to-no-5-alabama-31-13",
+      "publishedAt": "2026-11-08T00:06:26.000000Z",
+      "grade": {
+        "impact": 5,
+        "echo": 3,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "lsu-hudson-recruit",
+      "headline": "KU Sports reports linebacker Hudson’s commitment flip to LSU",
+      "tldr": "Keep a future recruiting pledge distinct from the current rotation. The immediate game still turns on the players preparing to take the field.",
+      "outlet": "KU Sports",
+      "tier": "local",
+      "url": "https://www2.kusports.com/sports/college/football/2026/nov/07/ku-flips-cornerback-northcutt-for-2027-class/",
+      "publishedAt": "2026-11-07",
+      "grade": {
+        "impact": 3,
+        "echo": 1,
+        "freshness": 4
+      }
+    }
+  ],
+  "editorial": {
+    "lead": {
+      "headline": "Finish the possession.",
+      "body": "Start with a clear conversion answer and keep it available when the field gets short. Moving the ball is useful only if the drive survives its decisive down; give the next unit a sound field when it does not.",
+      "noteId": "watch-1"
+    },
+    "matchup": {
+      "thesis": "The last useful yard",
+      "question": "Can LSU make its next critical down look like a prepared play?",
+      "answer": "Watch the protection against pressure, the receiver’s break at the marker and the quarterback’s decision when the route is covered. Keep the kick decision separate from the emotion of the previous snap.",
+      "citationNoteIds": [
+        "watch-1",
+        "watch-2",
+        "watch-3",
+        "watch-4"
+      ]
+    },
+    "signals": [
+      {
+        "id": "watch-1",
+        "title": "Conversion plan",
+        "summary": "Find the answer at the marker",
+        "detail": "Watch whether the route reaches the line to gain before the pocket changes. A rushed throw should not be the only remaining choice.",
+        "state": "watch",
+        "prompt": "What should I watch on LSU’s critical downs?",
+        "noteId": "watch-1"
+      },
+      {
+        "id": "watch-2",
+        "title": "Finishing drives",
+        "summary": "Turn field position into a useful finish",
+        "detail": "Watch the spacing when the field gets short and the protection before a long-yardage snap. Keep the next call available.",
+        "state": "watch",
+        "prompt": "How can LSU finish its drives more reliably?",
+        "noteId": "watch-2"
+      },
+      {
+        "id": "watch-3",
+        "title": "Field-position exchange",
+        "summary": "Make the kick decision deliberate",
+        "detail": "Watch the distance, the protection and the return coverage as one exchange. Avoid making the next unit repair an avoidable field-position problem.",
+        "state": "watch",
+        "prompt": "What should I watch in LSU’s field-position decisions?",
+        "noteId": "watch-3"
+      },
+      {
+        "id": "watch-4",
+        "title": "Response to pressure",
+        "summary": "Keep the next possession separate",
+        "detail": "Watch the opening read and the response to a stalled play. The previous result should not force a throw that the coverage has already taken away.",
+        "state": "watch",
+        "prompt": "How should LSU reset before Texas?",
+        "noteId": "watch-4"
+      }
+    ]
+  },
+  "nextGameNote": "Watch the plan near the line to gain and the decision before a long kick. An aggressive choice still needs a route and protection that can finish the down.",
+  "notesDisclaimer": "Independent matchup analysis based on linked reporting. Watch points are interpretations, not confirmed outcomes.",
+  "notes": [
+    {
+      "id": "watch-1",
+      "title": "Conversion plan",
+      "topics": [
+        "conversion plan",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:41:32.161Z",
+      "body": "Watch whether the route reaches the line to gain before the pocket changes. A rushed throw should not be the only remaining choice."
+    },
+    {
+      "id": "watch-2",
+      "title": "Finishing drives",
+      "topics": [
+        "finishing drives",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:41:32.161Z",
+      "body": "Watch the spacing when the field gets short and the protection before a long-yardage snap. Keep the next call available."
+    },
+    {
+      "id": "watch-3",
+      "title": "Field-position exchange",
+      "topics": [
+        "field-position exchange",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:41:32.161Z",
+      "body": "Watch the distance, the protection and the return coverage as one exchange. Avoid making the next unit repair an avoidable field-position problem."
+    },
+    {
+      "id": "watch-4",
+      "title": "Response to pressure",
+      "topics": [
+        "response to pressure",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:41:32.161Z",
+      "body": "Watch the opening read and the response to a stalled play. The previous result should not force a throw that the coverage has already taken away."
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "teamSlug": "james-madison-football",
+  "weekOf": "2026-11-08",
+  "publishedAt": "2026-11-12T01:46:10.350Z",
+  "issue": {
+    "season": 2026,
+    "week": 11
+  },
+  "summary": "Carry the decisive possession onto the road. Give the quarterback a clear read, keep the linebacker fit connected to the front and protect the kicking exchange that can turn a stalled drive into useful points.",
+  "items": [
+    {
+      "id": "jmu-uconn-slot",
+      "headline": "James Madison visits UConn at noon Eastern on CBS Sports Network",
+      "tldr": "Plan for the early road window. Watch the opening read and the first defensive fit before judging the flow of the game.",
+      "outlet": "JMU Athletics",
+      "tier": "official",
+      "url": "https://jmusports.com/news/2026/11/10/football-dukes-travel-to-uconn-for-final-regular-season-road-trip",
+      "publishedAt": "2026-11-10",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "jmu-southern-miss-win",
+      "headline": "James Madison closes out Southern Miss, 54-23",
+      "tldr": "Carry the decisive possession forward without assuming the next opponent will allow the same openings. Keep the first answer clear.",
+      "outlet": "The Breeze",
+      "tier": "local",
+      "url": "https://www.breezejmu.org/sports/jmu-football-turns-around-second-half-struggles-downs-southern-miss-54-23/article_e60b3917-530b-4710-9e73-d871c67b62ce.html",
+      "publishedAt": "2026-11-06T13:05:00Z",
+      "grade": {
+        "impact": 5,
+        "echo": 2,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "jmu-jackson-profile",
+      "headline": "Jackson’s physical approach gives the linebacker room its watch point",
+      "tldr": "Watch the assignment before the contact. The useful follow-up to a physical reputation is a sound fit and a secure tackle.",
+      "outlet": "The Breeze",
+      "tier": "local",
+      "url": "https://www.breezejmu.org/sports/nakian-jackson-leads-jmu-football-s-defense-with-physicality/article_a77505fe-0fa6-47a6-a441-a4dc01251d45.html",
+      "publishedAt": "2026-11-05T02:00:00Z",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "jmu-suarez-award",
+      "headline": "Suarez wins the Sun Belt special-teams weekly award",
+      "tldr": "Follow the snap, hold and protection before the kick. A recognized performance still needs a clean next exchange.",
+      "outlet": "Sun Belt Conference",
+      "tier": "official",
+      "url": "https://sunbeltsports.org/news/2026/11/9/georgia-southerns-johnson-louisiana-techs-jackson-james-madisons-suarez-secure-sun-belt-football-weekly-awards.aspx",
+      "publishedAt": "2026-11-09",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "jmu-rea-courage",
+      "headline": "Rea becomes a nominee for the Orange Bowl-FWAA Courage Award",
+      "tldr": "Read the feature for the purpose behind his fundraising. The nomination recognizes a human story beyond the next punt’s result.",
+      "outlet": "JMU Athletics",
+      "tier": "official",
+      "url": "https://jmusports.com/news/2026/11/11/football-rea-nominated-for-capital-one-orange-bowl-fwaa-courage-award",
+      "publishedAt": "2026-11-11",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    }
+  ],
+  "editorial": {
+    "lead": {
+      "headline": "Keep the next series connected.",
+      "body": "Give the passing answer time to develop and the runner a clear crease before asking for a long gain. On defense, make the linebacker fit meet the front, then finish the possession with a secure field-position exchange.",
+      "noteId": "watch-1"
+    },
+    "matchup": {
+      "thesis": "A useful finish away from home",
+      "question": "Can James Madison carry its decision-making into the next road opening?",
+      "answer": "Watch the quarterback’s first read and the pressure that changes it. Judge the defense by the gap fit and the first tackle, then follow the protection and placement through the kicking exchange.",
+      "citationNoteIds": [
+        "watch-1",
+        "watch-2",
+        "watch-3",
+        "watch-4"
+      ]
+    },
+    "signals": [
+      {
+        "id": "watch-1",
+        "title": "Quarterback decisions",
+        "summary": "Keep the next read clear",
+        "detail": "Watch the route spacing and the escape decision when the first answer closes. A useful gain should preserve the next call.",
+        "state": "watch",
+        "prompt": "What should I watch in James Madison’s quarterback decisions?",
+        "noteId": "watch-1"
+      },
+      {
+        "id": "watch-2",
+        "title": "Linebacker fits",
+        "summary": "Make the contact match the assignment",
+        "detail": "Watch the gap before the pursuit and the first tackle after the runner commits. Physical play needs a sound angle to finish.",
+        "state": "watch",
+        "prompt": "What should I watch from James Madison’s linebackers?",
+        "noteId": "watch-2"
+      },
+      {
+        "id": "watch-3",
+        "title": "Kicking exchange",
+        "summary": "Protect the useful points",
+        "detail": "Watch the snap, hold and protection as one connected job. A drive that stalls still needs a deliberate finish.",
+        "state": "watch",
+        "prompt": "What should I watch in James Madison’s kicking exchange?",
+        "noteId": "watch-3"
+      },
+      {
+        "id": "watch-4",
+        "title": "Road opening",
+        "summary": "Make the first series usable",
+        "detail": "Watch the first protection check and the response after a modest gain. Keep the next possession separate from the emotion of the last result.",
+        "state": "watch",
+        "prompt": "How should James Madison establish its road rhythm at UConn?",
+        "noteId": "watch-4"
+      }
+    ]
+  },
+  "nextGameNote": "Watch the first road protection check and the tackle after the opening completion. The useful response to a strong second half is a clean next series.",
+  "notesDisclaimer": "Independent matchup analysis based on linked reporting. Watch points are interpretations, not confirmed outcomes.",
+  "notes": [
+    {
+      "id": "watch-1",
+      "title": "Quarterback decisions",
+      "topics": [
+        "quarterback decisions",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:46:10.203Z",
+      "body": "Watch the route spacing and the escape decision when the first answer closes. A useful gain should preserve the next call."
+    },
+    {
+      "id": "watch-2",
+      "title": "Linebacker fits",
+      "topics": [
+        "linebacker fits",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:46:10.204Z",
+      "body": "Watch the gap before the pursuit and the first tackle after the runner commits. Physical play needs a sound angle to finish."
+    },
+    {
+      "id": "watch-3",
+      "title": "Kicking exchange",
+      "topics": [
+        "kicking exchange",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:46:10.204Z",
+      "body": "Watch the snap, hold and protection as one connected job. A drive that stalls still needs a deliberate finish."
+    },
+    {
+      "id": "watch-4",
+      "title": "Road opening",
+      "topics": [
+        "road opening",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:46:10.204Z",
+      "body": "Watch the first protection check and the response after a modest gain. Keep the next possession separate from the emotion of the last result."
+    }
+  ]
+}

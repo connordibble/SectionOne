@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "teamSlug": "utah-state-football",
+  "weekOf": "2026-11-08",
+  "publishedAt": "2026-11-12T01:41:31.199Z",
+  "issue": {
+    "season": 2026,
+    "week": 11
+  },
+  "summary": "Take the disciplined game on the road. Protect the ball, make the underneath throw useful and keep the defensive front connected when the opponent tries to move the point of attack.",
+  "items": [
+    {
+      "id": "usu-fresno-win",
+      "headline": "Utah State holds off Fresno State, 17-10",
+      "tldr": "Keep the defensive fit and ball security together. A narrow finish makes the next ordinary possession worth protecting.",
+      "outlet": "Utah State Athletics",
+      "tier": "official",
+      "url": "https://utahstateaggies.com/news/2026/11/8/aggie-football-staves-off-fresno-state-for-17-10-victory.aspx",
+      "publishedAt": "2026-11-08",
+      "grade": {
+        "impact": 5,
+        "echo": 2,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "usu-sdsu-slot",
+      "headline": "Aggies visit San Diego State at 7:30 p.m. Mountain on USA Network",
+      "tldr": "Plan for the late road window. Watch whether the opening series keeps the offense out of a hurried recovery.",
+      "outlet": "Utah State Athletics",
+      "tier": "official",
+      "url": "https://utahstateaggies.com/news/2026/11/9/utah-state-football-takes-to-the-road-to-play-san-diego-state-on-saturday.aspx",
+      "publishedAt": "2026-11-09",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "usu-csu-complete",
+      "headline": "Colorado State win gives the turnaround its earlier reference point",
+      "tldr": "Look back at the useful throws and the quarterback’s decisions. The value of that performance is whether the same habits travel.",
+      "outlet": "Cache Valley Daily",
+      "tier": "local",
+      "url": "https://www.cachevalleydaily.com/sports/aggies-post-complete-performance-in-31-14-win-over-colorado-state/article_10d2af09-09ea-4768-821f-188f3d1aac4e.html",
+      "publishedAt": "2026-11-01T00:45:00Z",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 3
+      }
+    },
+    {
+      "id": "usu-defense-trend",
+      "headline": "The defense’s first-half standard extends beyond one win",
+      "tldr": "Watch the front’s fit before celebrating the pursuit. Keeping an offense out of rhythm starts with denying the easy gain.",
+      "outlet": "Deseret News",
+      "tier": "local",
+      "url": "https://www.deseret.com/sports/2026/11/08/utah-state-football-beats-fresno-state/",
+      "publishedAt": "2026-11-08T07:23:59.886Z",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "usu-road-priority",
+      "headline": "Hamblin makes a first road win the next priority",
+      "tldr": "Treat the road record as a challenge to execution. A secure exchange and a clear read matter before the scoreboard can answer.",
+      "outlet": "KSL Sports",
+      "tier": "local",
+      "url": "https://sports.ksl.com/ncaa/utah-state-football/week-10-identity/578870",
+      "publishedAt": "2026-11-09",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    }
+  ],
+  "editorial": {
+    "lead": {
+      "headline": "Make the formula travel.",
+      "body": "Keep the first throw clear and the first tackle secure. Build the drive through useful gains rather than asking the quarterback to rescue a long down; on defense, stay in the gap before chasing the play.",
+      "noteId": "watch-1"
+    },
+    "matchup": {
+      "thesis": "Road execution before a road result",
+      "question": "Can Utah State keep its ordinary downs clean away from home?",
+      "answer": "Watch the protection count, the quarterback’s escape decision and the handoff between the front and the linebackers. The useful test is whether a small mistake stays small enough for the next down to matter.",
+      "citationNoteIds": [
+        "watch-1",
+        "watch-2",
+        "watch-3",
+        "watch-4"
+      ]
+    },
+    "signals": [
+      {
+        "id": "watch-1",
+        "title": "Ball security",
+        "summary": "Keep the next possession available",
+        "detail": "Watch the quarterback’s decision when the first read closes. A throwaway or a modest gain can preserve the drive without inviting a turnover.",
+        "state": "watch",
+        "prompt": "What should I watch in Utah State’s ball security?",
+        "noteId": "watch-1"
+      },
+      {
+        "id": "watch-2",
+        "title": "Run defense",
+        "summary": "Keep the front connected",
+        "detail": "Watch the assigned gap and the linebacker fit behind it. A tackle near the line matters more than a pursuit angle that opens the next crease.",
+        "state": "watch",
+        "prompt": "What makes Utah State’s run defense work?",
+        "noteId": "watch-2"
+      },
+      {
+        "id": "watch-3",
+        "title": "Passing rhythm",
+        "summary": "Give the underneath route a purpose",
+        "detail": "Watch the release and the space left for the receiver after the catch. A completion should improve the next down rather than merely improve the passing line.",
+        "state": "watch",
+        "prompt": "What should I watch in Utah State’s passing rhythm?",
+        "noteId": "watch-3"
+      },
+      {
+        "id": "watch-4",
+        "title": "Road composure",
+        "summary": "Make the opening exchange usable",
+        "detail": "Watch the count before the snap and the response after a stalled play. Keep the next call available instead of turning a difficult down into a rushed decision.",
+        "state": "watch",
+        "prompt": "How should Utah State establish its road rhythm?",
+        "noteId": "watch-4"
+      }
+    ]
+  },
+  "nextGameNote": "Watch the opening road possession and the first defensive adjustment. A safe decision with the ball should give the next unit room to work.",
+  "notesDisclaimer": "Independent matchup analysis based on linked reporting. Watch points are interpretations, not confirmed outcomes.",
+  "notes": [
+    {
+      "id": "watch-1",
+      "title": "Ball security",
+      "topics": [
+        "ball security",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:41:31.051Z",
+      "body": "Watch the quarterback’s decision when the first read closes. A throwaway or a modest gain can preserve the drive without inviting a turnover."
+    },
+    {
+      "id": "watch-2",
+      "title": "Run defense",
+      "topics": [
+        "run defense",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:41:31.052Z",
+      "body": "Watch the assigned gap and the linebacker fit behind it. A tackle near the line matters more than a pursuit angle that opens the next crease."
+    },
+    {
+      "id": "watch-3",
+      "title": "Passing rhythm",
+      "topics": [
+        "passing rhythm",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:41:31.052Z",
+      "body": "Watch the release and the space left for the receiver after the catch. A completion should improve the next down rather than merely improve the passing line."
+    },
+    {
+      "id": "watch-4",
+      "title": "Road composure",
+      "topics": [
+        "road composure",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:41:31.052Z",
+      "body": "Watch the count before the snap and the response after a stalled play. Keep the next call available instead of turning a difficult down into a rushed decision."
+    }
+  ]
+}

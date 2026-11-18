@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "teamSlug": "penn-state-football",
+  "weekOf": "2026-11-08",
+  "publishedAt": "2026-11-12T01:51:56.634Z",
+  "issue": {
+    "season": 2026,
+    "week": 11
+  },
+  "summary": "Make the halftime adjustment show up on the next drive. Pair the closing-drive run game with cleaner early-down fits and a protection plan that can absorb a change at tackle.",
+  "items": [
+    {
+      "id": "psu-neal-linebacker",
+      "headline": "Lynn says Neal needs more run-fit work at linebacker",
+      "tldr": "Separate coverage ability from early-down responsibility. Watch the first step and the assigned gap before judging the position change.",
+      "outlet": "Onward State",
+      "tier": "local",
+      "url": "https://onwardstate.com/2026/11/10/penn-state-football-linebacker-marcus-neal-jr-acclimating-after-midseason-position-switch/",
+      "publishedAt": "2026-11-10T23:02:59+00:00",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "psu-howard-out",
+      "headline": "Howard is ruled out for Minnesota on Wednesday’s availability report",
+      "tldr": "Follow the receivers taking the opening work and the next protection check. A ruled-out designation does not settle the timing of a later return.",
+      "outlet": "Onward State",
+      "tier": "local",
+      "url": "https://onwardstate.com/2026/11/11/penn-state-football-wide-receiver-koby-howard-ruled-out-against-minnesota-on-wednesday-availability-report/",
+      "publishedAt": "2026-11-12T01:04:45+00:00",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "psu-third-quarter",
+      "headline": "Campbell calls Penn State’s second-half starts a real problem",
+      "tldr": "Make the first series after halftime a watch point of its own. A fast opening quarter does not settle what happens after the break.",
+      "outlet": "StateCollege.com",
+      "tier": "local",
+      "url": "https://www.statecollege.com/articles/penn-state-football/what-happens-to-penn-state-in-the-third-quarter-matt-campbell-mental-relapse/",
+      "publishedAt": "2026-11-11T18:03:25+00:00",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "psu-rutgers-time",
+      "headline": "StateCollege.com reports a 3:30 p.m. Rutgers kickoff",
+      "tldr": "Keep the home-finale plan on the calendar and check the official schedule for any later adjustment. This week’s preparation still starts with the next opponent.",
+      "outlet": "StateCollege.com",
+      "tier": "local",
+      "url": "https://www.statecollege.com/articles/penn-state-football/kickoff-time-set-for-penn-state-footballs-home-finale-vs-rutgers/",
+      "publishedAt": "2026-11-09T18:56:01+00:00",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "psu-washington-result",
+      "headline": "Penn State holds off Washington, 28-25",
+      "tldr": "Carry the closing-drive composure forward. The offense needs the same clarity before a lead becomes a last-possession problem.",
+      "outlet": "Penn State Athletics",
+      "tier": "official",
+      "url": "https://gopsusports.com/news/2026/11/07/penn-state-football-secures-28-25-road-victory-at-washington",
+      "publishedAt": "2026-11-08T00:32:49.000000Z",
+      "grade": {
+        "impact": 5,
+        "echo": 3,
+        "freshness": 4
+      }
+    }
+  ],
+  "editorial": {
+    "lead": {
+      "headline": "Start the second half again.",
+      "body": "A good closing drive should not have to repair an entire quarter. Watch the first series after halftime: the opening gain, the protection adjustment and the defense’s response to the first change in formation.",
+      "noteId": "watch-1"
+    },
+    "matchup": {
+      "thesis": "Keep the halftime plan on the field",
+      "question": "Can Penn State avoid another third-quarter stall?",
+      "answer": "Look for a clear early-down answer after the break. Pair the run with a defined throw and protect the edge of the pocket; on defense, make the coverage adjustment without losing the assigned gap.",
+      "citationNoteIds": [
+        "watch-1",
+        "watch-2",
+        "watch-3",
+        "watch-4"
+      ]
+    },
+    "signals": [
+      {
+        "id": "watch-1",
+        "title": "Third-quarter execution",
+        "summary": "Win the first series after the break",
+        "detail": "Watch whether the offense returns with a clear first read and a usable early-down gain. A halftime adjustment matters when it changes the next possession.",
+        "state": "watch",
+        "prompt": "What should I watch after halftime?",
+        "noteId": "watch-1"
+      },
+      {
+        "id": "watch-2",
+        "title": "Left-tackle continuity",
+        "summary": "Keep the protection call connected",
+        "detail": "Watch the tackle’s first set and the guard’s help inside. Judge the protection by the quarterback’s decision window rather than assuming continuity from the starting lineup.",
+        "state": "watch",
+        "prompt": "What should I watch in Penn State’s tackle rotation?",
+        "noteId": "watch-2"
+      },
+      {
+        "id": "watch-3",
+        "title": "Linebacker run fits",
+        "summary": "Match the gap to the coverage",
+        "detail": "Watch the linebacker’s first step when the formation changes. Coverage range should support a sound run fit instead of pulling the defender out of it.",
+        "state": "watch",
+        "prompt": "How should Penn State balance coverage and linebacker run fits?",
+        "noteId": "watch-3"
+      },
+      {
+        "id": "watch-4",
+        "title": "Closing run game",
+        "summary": "Keep a dependable finish available",
+        "detail": "Watch the block that opens the crease and the runner’s decision through it. A late-game carry should protect possession while still threatening a first down.",
+        "state": "watch",
+        "prompt": "What should I watch when Penn State needs to close a game?",
+        "noteId": "watch-4"
+      }
+    ]
+  },
+  "nextGameNote": "Judge the first possession after halftime as closely as the final drive. Keep the protection call clear and make the linebackers’ run fits as reliable as their coverage assignments.",
+  "notesDisclaimer": "Independent matchup analysis based on linked reporting. Watch points are interpretations, not confirmed outcomes.",
+  "notes": [
+    {
+      "id": "watch-1",
+      "title": "Third-quarter execution",
+      "topics": [
+        "third-quarter execution",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:51:56.484Z",
+      "body": "Watch whether the offense returns with a clear first read and a usable early-down gain. A halftime adjustment matters when it changes the next possession."
+    },
+    {
+      "id": "watch-2",
+      "title": "Left-tackle continuity",
+      "topics": [
+        "left-tackle continuity",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:51:56.484Z",
+      "body": "Watch the tackle’s first set and the guard’s help inside. Judge the protection by the quarterback’s decision window rather than assuming continuity from the starting lineup."
+    },
+    {
+      "id": "watch-3",
+      "title": "Linebacker run fits",
+      "topics": [
+        "linebacker run fits",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:51:56.484Z",
+      "body": "Watch the linebacker’s first step when the formation changes. Coverage range should support a sound run fit instead of pulling the defender out of it."
+    },
+    {
+      "id": "watch-4",
+      "title": "Closing run game",
+      "topics": [
+        "closing run game",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-12T01:51:56.484Z",
+      "body": "Watch the block that opens the crease and the runner’s decision through it. A late-game carry should protect possession while still threatening a first down."
+    }
+  ]
+}
