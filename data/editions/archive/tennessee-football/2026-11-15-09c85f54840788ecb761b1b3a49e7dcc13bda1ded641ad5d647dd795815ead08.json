@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "teamSlug": "tennessee-football",
+  "weekOf": "2026-11-15",
+  "publishedAt": "2026-11-18T00:34:11.208Z",
+  "issue": {
+    "season": 2026,
+    "week": 12
+  },
+  "summary": "Receiver availability changes the passing plan, while quarterback health and backfield depth remain immediate concerns. Protection and clear routes have to keep the offense functional.",
+  "items": [
+    {
+      "id": "w12-morris",
+      "headline": "Daune Morris will miss the rest of the season",
+      "tldr": "The backfield needs a clear replacement plan. Watch protection and ball security alongside the carries.",
+      "outlet": "Knoxville News Sentinel via Yahoo Sports",
+      "tier": "local",
+      "url": "https://sports.yahoo.com/articles/josh-heupel-said-tennessee-rb-000800128.html",
+      "publishedAt": "2026-11-15T00:08:00Z",
+      "grade": {
+        "impact": 5,
+        "echo": 3,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "w12-qb-projection",
+      "headline": "Chris Low leans toward George MacIntyre starting against LSU",
+      "tldr": "This is a conditional forecast, not a coach’s selection. Follow the health update and how the quarterback packages fit together.",
+      "outlet": "Rocky Top Insider",
+      "tier": "local",
+      "url": "https://www.rockytopinsider.com/2026/11/17/college-football-insider-gives-his-pick-for-who-will-start-at-quarterback-for-tennessee-vs-lsu/",
+      "publishedAt": "2026-11-17",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "w12-aggies",
+      "headline": "Tennessee defeats Texas A&M 22-7",
+      "tldr": "The defensive finish gives the offense room to work. The next game still needs a protected answer and cleaner possessions.",
+      "outlet": "Tennessee Athletics",
+      "tier": "official",
+      "url": "https://utsports.com/news/2026/11/14/football-defense-leads-8-vols-to-victory-in-aggieland",
+      "publishedAt": "2026-11-14",
+      "grade": {
+        "impact": 4,
+        "echo": 3,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "w12-lsu-home",
+      "headline": "Tennessee hosts LSU at 3:30 p.m. Eastern on ABC",
+      "tldr": "Plan for the afternoon home finale. Watch the first pressure pickup and the secondary’s route communication.",
+      "outlet": "Tennessee Athletics",
+      "tier": "official",
+      "url": "https://utsports.com/news/2026/11/17/football-9-vols-emphasize-team-growth-versatility-ahead-of-senior-day-showdown",
+      "publishedAt": "2026-11-17",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "w12-matthews",
+      "headline": "Mike Matthews is out for the rest of the season",
+      "tldr": "The available receivers need to win on time. A larger role is useful only when the route and protection give the quarterback an answer.",
+      "outlet": "Rocky Top Insider",
+      "tier": "local",
+      "url": "https://www.rockytopinsider.com/2026/11/16/josh-heupel-reacts-to-star-wide-receiver-mike-matthews-season-ending-injury-for-tennessee-football/",
+      "publishedAt": "2026-11-16T18:02:42Z",
+      "grade": {
+        "impact": 5,
+        "echo": 3,
+        "freshness": 5
+      }
+    }
+  ],
+  "editorial": {
+    "lead": {
+      "headline": "Build around the available answers",
+      "body": "Do not turn a quarterback prediction into a starter announcement. The offense needs a protected first read and a backfield plan that accounts for uncertainty, while the defense keeps finishing the coverage assignment.",
+      "noteId": "watch-1"
+    },
+    "matchup": {
+      "thesis": "Protect the passer without losing the running option",
+      "question": "What matters against LSU’s defensive front?",
+      "answer": "Make the pressure identification clear and keep a usable outlet. A quarterback run package should add a choice, not become the only answer to a collapsing pocket.",
+      "citationNoteIds": [
+        "watch-1",
+        "watch-2",
+        "watch-3",
+        "watch-4"
+      ]
+    },
+    "signals": [
+      {
+        "id": "watch-1",
+        "title": "Quarterback status",
+        "summary": "Keep projection separate from selection.",
+        "detail": "Watch the week’s health updates before treating a starter as settled. The available quarterback still needs a clear passing answer against pressure.",
+        "state": "watch",
+        "prompt": "Who is settled at quarterback?",
+        "noteId": "watch-1"
+      },
+      {
+        "id": "watch-2",
+        "title": "Backfield depth",
+        "summary": "Prepare the next runner.",
+        "detail": "The workload needs a contingency without guessing a recovery date. Watch protection and ball security alongside the carries.",
+        "state": "watch",
+        "prompt": "What matters in the running-back rotation?",
+        "noteId": "watch-2"
+      },
+      {
+        "id": "watch-3",
+        "title": "Pass protection",
+        "summary": "Give the first read time.",
+        "detail": "Identify the edge pressure and keep the checkdown available. A clean protection call should let the quarterback make a choice before escaping.",
+        "state": "watch",
+        "prompt": "What matters against LSU’s defensive front?",
+        "noteId": "watch-3"
+      },
+      {
+        "id": "watch-4",
+        "title": "Receiver replacements",
+        "summary": "Create an answer against man coverage.",
+        "detail": "Watch the available receivers win the release and finish the route on time. Extra snaps alone do not replace a dependable passing target.",
+        "state": "watch",
+        "prompt": "What changes in the receiver rotation?",
+        "noteId": "watch-4"
+      }
+    ]
+  },
+  "nextGameNote": "Plan for the afternoon home finale. Watch how the quarterback packages fit the protection and whether the defense keeps explosive targets in front.",
+  "notesDisclaimer": "Independent matchup analysis based on linked reporting. Watch points are interpretations, not confirmed outcomes.",
+  "notes": [
+    {
+      "id": "watch-1",
+      "title": "Quarterback status",
+      "topics": [
+        "quarterback status",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:34:11.062Z",
+      "body": "Watch the week’s health updates before treating a starter as settled. The available quarterback still needs a clear passing answer against pressure."
+    },
+    {
+      "id": "watch-2",
+      "title": "Backfield depth",
+      "topics": [
+        "backfield depth",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:34:11.063Z",
+      "body": "The workload needs a contingency without guessing a recovery date. Watch protection and ball security alongside the carries."
+    },
+    {
+      "id": "watch-3",
+      "title": "Pass protection",
+      "topics": [
+        "pass protection",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:34:11.063Z",
+      "body": "Identify the edge pressure and keep the checkdown available. A clean protection call should let the quarterback make a choice before escaping."
+    },
+    {
+      "id": "watch-4",
+      "title": "Receiver replacements",
+      "topics": [
+        "receiver replacements",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:34:11.063Z",
+      "body": "Watch the available receivers win the release and finish the route on time. Extra snaps alone do not replace a dependable passing target."
+    }
+  ]
+}

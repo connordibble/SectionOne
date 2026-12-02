@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "teamSlug": "ohio-state-football",
+  "weekOf": "2026-11-15",
+  "publishedAt": "2026-11-18T00:25:02.487Z",
+  "issue": {
+    "season": 2026,
+    "week": 12
+  },
+  "summary": "Offensive-line continuity is the useful place to start. Give the young quarterback repeatable answers before asking him to solve a road game with difficult throws.",
+  "items": [
+    {
+      "id": "w12-siereveld",
+      "headline": "Austin Siereveld will stay at left tackle",
+      "tldr": "The stable piece is on the left. Judge the remaining combinations by how cleanly they handle movement and pressure.",
+      "outlet": "Eleven Warriors",
+      "tier": "local",
+      "url": "https://www.elevenwarriors.com/ohio-state-football/2026/11/165520/austin-siereveld-will-remain-at-left-tackle-as-ohio-states-offensive-line-looks-to-build-momentum",
+      "publishedAt": "2026-11-17",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "w12-newkirk",
+      "headline": "Nigel Newkirk flips his 2027 commitment from Alabama to Ohio State",
+      "tldr": "This changes the future backfield class. It does not add a runner to this week’s active rotation.",
+      "outlet": "Eleven Warriors",
+      "tier": "local",
+      "url": "https://www.elevenwarriors.com/ohio-state-football-recruiting/2026/11/165475/ohio-state-adds-second-running-back-to-2027-class-flipping-four-star-nigel-newkirk-from-alabama",
+      "publishedAt": "2026-11-15",
+      "grade": {
+        "impact": 3,
+        "echo": 1,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "w12-northwestern",
+      "headline": "Ohio State defeats Northwestern 28-19",
+      "tldr": "The win gives the offense something concrete to build on. The road version still needs the same timing and protection.",
+      "outlet": "Ohio State Athletics",
+      "tier": "official",
+      "url": "https://ohiostatebuckeyes.com/news/2026/11/14/football-no-20-ohio-state-grinds-out-home-win-against-northwestern",
+      "publishedAt": "2026-11-14",
+      "grade": {
+        "impact": 4,
+        "echo": 3,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "w12-fahey",
+      "headline": "Luke Fahey throws three touchdown passes against Northwestern",
+      "tldr": "The next step is repeating the patient reads. A productive day should lead to clearer decisions when the first window closes.",
+      "outlet": "Ohio State Athletics",
+      "tier": "official",
+      "url": "https://ohiostatebuckeyes.com/news/2026/11/16/football-fahey-earns-big-ten-player-of-the-week-honors",
+      "publishedAt": "2026-11-16",
+      "grade": {
+        "impact": 4,
+        "echo": 3,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "w12-nebraska",
+      "headline": "Nebraska brings a 31-0 Rutgers win into the Ohio State game",
+      "tldr": "Prepare for a defense that can keep a game tight. The offense should value a sustained series over a forced explosive play.",
+      "outlet": "Nebraska Athletics",
+      "tier": "official",
+      "url": "https://huskers.com/news/2026/11/16/huskers-host-no-16-ohio-state-for-senior-day",
+      "publishedAt": "2026-11-16T21:43:16Z",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 4
+      }
+    }
+  ],
+  "editorial": {
+    "lead": {
+      "headline": "Settle the protection",
+      "body": "Keep the left side familiar and make the right-side decisions count. A cleaner pocket gives the quarterback room to repeat the efficient throws instead of chasing a play that is not there.",
+      "noteId": "watch-1"
+    },
+    "matchup": {
+      "thesis": "Make the road possessions repeatable",
+      "question": "What matters up front?",
+      "answer": "Identify the pressure before the snap and give the quarterback an outlet. A successful protection call should produce an on-time throw, not simply delay a scramble.",
+      "citationNoteIds": [
+        "watch-1",
+        "watch-2",
+        "watch-3",
+        "watch-4"
+      ]
+    },
+    "signals": [
+      {
+        "id": "watch-1",
+        "title": "Left-tackle continuity",
+        "summary": "Let the position settle.",
+        "detail": "Watch the footwork and communication beside the left guard. Continuity matters when it lets the offense spend less time solving its own alignment.",
+        "state": "watch",
+        "prompt": "Why does left-tackle continuity matter?",
+        "noteId": "watch-1"
+      },
+      {
+        "id": "watch-2",
+        "title": "Right-side choices",
+        "summary": "Judge the combinations by execution.",
+        "detail": "The useful test is whether adjacent blockers pass off movement without opening a lane to the passer. A lineup announcement alone will not answer that.",
+        "state": "watch",
+        "prompt": "What matters up front?",
+        "noteId": "watch-2"
+      },
+      {
+        "id": "watch-3",
+        "title": "Quarterback rhythm",
+        "summary": "Keep the short game available.",
+        "detail": "A clear first read and a checkdown can keep a road series alive. Watch the response when the defense takes away the first option.",
+        "state": "watch",
+        "prompt": "How can the passing game travel?",
+        "noteId": "watch-3"
+      },
+      {
+        "id": "watch-4",
+        "title": "Defensive discipline",
+        "summary": "Earn the next punt.",
+        "detail": "Limit the power run without losing the coverage behind it. Winning the initial fit matters only if the tackle ends the play.",
+        "state": "watch",
+        "prompt": "What should the defense carry into Nebraska?",
+        "noteId": "watch-4"
+      }
+    ]
+  },
+  "nextGameNote": "The road test should be judged by protection, patient passing and the ability to finish drives against a sound defense.",
+  "notesDisclaimer": "Independent matchup analysis based on linked reporting. Watch points are interpretations, not confirmed outcomes.",
+  "notes": [
+    {
+      "id": "watch-1",
+      "title": "Left-tackle continuity",
+      "topics": [
+        "left-tackle continuity",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:25:02.342Z",
+      "body": "Watch the footwork and communication beside the left guard. Continuity matters when it lets the offense spend less time solving its own alignment."
+    },
+    {
+      "id": "watch-2",
+      "title": "Right-side choices",
+      "topics": [
+        "right-side choices",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:25:02.342Z",
+      "body": "The useful test is whether adjacent blockers pass off movement without opening a lane to the passer. A lineup announcement alone will not answer that."
+    },
+    {
+      "id": "watch-3",
+      "title": "Quarterback rhythm",
+      "topics": [
+        "quarterback rhythm",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:25:02.342Z",
+      "body": "A clear first read and a checkdown can keep a road series alive. Watch the response when the defense takes away the first option."
+    },
+    {
+      "id": "watch-4",
+      "title": "Defensive discipline",
+      "topics": [
+        "defensive discipline",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:25:02.342Z",
+      "body": "Limit the power run without losing the coverage behind it. Winning the initial fit matters only if the tackle ends the play."
+    }
+  ]
+}

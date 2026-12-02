@@ -1,13 +1,13 @@
 {
   "season": 2026,
-  "week": 12,
-  "weekLabel": "Week 12",
-  "capturedAt": "2026-11-17T23:43:29.315Z",
+  "week": 14,
+  "weekLabel": "Week 14",
+  "capturedAt": "2026-12-01T19:16:35.142Z",
   "polls": [
     {
       "id": "ap",
       "name": "AP Top 25",
-      "releasedAt": "2026-11-16",
+      "releasedAt": "2026-11-29",
       "sourceUrl": "https://www.ncaa.com/rankings/football/fbs/associated-press",
       "ranks": [
         {
@@ -24,75 +24,75 @@
         },
         {
           "rank": 4,
-          "team": "UCLA"
-        },
-        {
-          "rank": 5,
           "team": "Miami"
         },
         {
-          "rank": 6,
-          "team": "Indiana"
-        },
-        {
-          "rank": 7,
-          "team": "Alabama"
-        },
-        {
-          "rank": 8,
+          "rank": 5,
           "team": "Texas"
         },
         {
-          "rank": 9,
+          "rank": 6,
           "team": "Tennessee"
         },
         {
-          "rank": 10,
+          "rank": 7,
           "team": "Wake Forest"
         },
         {
-          "rank": 11,
+          "rank": 8,
           "team": "Texas Tech"
         },
         {
-          "rank": 12,
+          "rank": 9,
           "team": "BYU"
         },
         {
-          "rank": 13,
+          "rank": 10,
+          "team": "Indiana"
+        },
+        {
+          "rank": 11,
           "team": "Iowa"
         },
         {
-          "rank": 14,
-          "team": "Oregon"
-        },
-        {
-          "rank": 15,
-          "team": "Boise State"
-        },
-        {
-          "rank": 16,
-          "team": "Ohio State"
-        },
-        {
-          "rank": 17,
-          "team": "Kentucky"
-        },
-        {
-          "rank": 18,
+          "rank": 12,
           "team": "USC"
         },
         {
-          "rank": 19,
+          "rank": 13,
+          "team": "Alabama"
+        },
+        {
+          "rank": 14,
           "team": "Arizona"
         },
         {
-          "rank": 20,
+          "rank": 15,
+          "team": "UCLA"
+        },
+        {
+          "rank": 16,
           "team": "Houston"
         },
         {
+          "rank": 17,
+          "team": "Oklahoma"
+        },
+        {
+          "rank": 18,
+          "team": "Florida"
+        },
+        {
+          "rank": 19,
+          "team": "Washington"
+        },
+        {
+          "rank": 20,
+          "team": "Ohio State"
+        },
+        {
           "rank": 21,
-          "team": "Louisville"
+          "team": "Oregon"
         },
         {
           "rank": 22,
@@ -100,25 +100,25 @@
         },
         {
           "rank": 23,
-          "team": "Florida"
+          "team": "Boise State"
         },
         {
           "rank": 24,
-          "team": "Memphis"
+          "team": "Ole Miss"
         },
         {
           "rank": 25,
-          "team": "Ole Miss"
+          "team": "Auburn"
         }
       ]
     }
   ],
   "pending": [],
   "provenance": {
-    "provider": "espn",
-    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/rankings",
-    "retrievedAt": "2026-11-17T23:43:29.315Z",
-    "verifiedUrl": "https://www.ncaa.com/rankings/football/fbs/associated-press",
-    "throughDate": "2026-11-14"
+    "provider": "published-table",
+    "sourceUrl": "https://www.ncaa.com/rankings/football/fbs/associated-press",
+    "retrievedAt": "2026-12-01T19:16:35.142Z",
+    "verifiedUrl": "https://collegepollarchive.com/football/ap/seasons.cfm?pollid=1128",
+    "throughDate": "2026-11-28"
   }
 }

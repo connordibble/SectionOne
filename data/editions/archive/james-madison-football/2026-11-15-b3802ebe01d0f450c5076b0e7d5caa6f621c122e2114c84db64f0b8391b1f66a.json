@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "teamSlug": "james-madison-football",
+  "weekOf": "2026-11-15",
+  "publishedAt": "2026-11-18T00:55:21.131Z",
+  "issue": {
+    "season": 2026,
+    "week": 12
+  },
+  "summary": "The break should be used to remove the errors that extend an opponent’s possession. Keep backfield availability separate from assumptions about the finale, and preserve the return game’s field-position value.",
+  "items": [
+    {
+      "id": "w12-uconn",
+      "headline": "JMU loses to UConn 46-22",
+      "tldr": "The response needs a clean stop and a useful possession. Fix the ordinary assignment before chasing a recovery play.",
+      "outlet": "The Breeze",
+      "tier": "local",
+      "url": "https://www.breezejmu.org/sports/penalties-harm-jmu-football-falling-46-22-to-uconn/article_9d9fb02b-2aa5-4075-bf2a-6ceb13a1e2a9.html",
+      "publishedAt": "2026-11-14T23:15:00Z",
+      "grade": {
+        "impact": 4,
+        "echo": 3,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "w12-discipline",
+      "headline": "Napier targets JMU’s self-inflicted penalties",
+      "tldr": "A defensive stop should survive the whistle. Watch the procedural error and the action after the play, not just the tackle.",
+      "outlet": "The Breeze",
+      "tier": "local",
+      "url": "https://www.breezejmu.org/sports/sunday-notebook-jmu-football-continues-to-hurt-itself-with-inconsistency/article_f82ca19c-7752-49ec-9505-bf3140c588d1.html",
+      "publishedAt": "2026-11-15T22:20:00Z",
+      "grade": {
+        "impact": 5,
+        "echo": 3,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "w12-title-path",
+      "headline": "JMU’s title-game path needs a win and Georgia Southern help",
+      "tldr": "The path is conditional. Focus on the next execution standard while keeping the required outside result separate from a projection.",
+      "outlet": "JMU Sports News",
+      "tier": "local",
+      "url": "https://jmusportsnews.com/2026/11/15/jmu-football-uconn-loss/",
+      "publishedAt": "2026-11-15",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "w12-scott",
+      "headline": "Michael Scott becomes a Jet Award finalist",
+      "tldr": "The return game gives the offense a field-position chance. Finalist recognition does not guarantee the award or another long return.",
+      "outlet": "JMU Athletics",
+      "tier": "official",
+      "url": "https://jmusports.com/news/2026/11/12/football-scott-becomes-jet-award-finalist",
+      "publishedAt": "2026-11-12",
+      "grade": {
+        "impact": 3,
+        "echo": 1,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "w12-finale",
+      "headline": "JMU hosts Coastal Carolina on November 28 at 2 p.m. Eastern on ESPN+",
+      "tldr": "Use the confirmed home-finale window for planning. The preparation needs cleaner protection and fewer preventable penalties.",
+      "outlet": "JMU Athletics",
+      "tier": "official",
+      "url": "https://jmusports.com/news/2026/11/16/football-regular-season-finale-set-for-2-pm-kick-on-espn",
+      "publishedAt": "2026-11-16",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    }
+  ],
+  "editorial": {
+    "lead": {
+      "headline": "Stop giving the opponent another down",
+      "body": "A defensive stop has to survive the whistle. Clean up the self-inflicted penalties, keep the protection assignment clear and make the available backfield’s work manageable.",
+      "noteId": "watch-1"
+    },
+    "matchup": {
+      "thesis": "Make the stop count and the next possession useful",
+      "question": "What matters before the finale?",
+      "answer": "Finish the tackle without extending the drive, then give the offense a clear first read. A better response starts with fewer mistakes that have nothing to do with the opponent.",
+      "citationNoteIds": [
+        "watch-1",
+        "watch-2",
+        "watch-3",
+        "watch-4"
+      ]
+    },
+    "signals": [
+      {
+        "id": "watch-1",
+        "title": "Penalty discipline",
+        "summary": "Keep the earned stop.",
+        "detail": "Watch the action after the play as closely as the tackle. A preventable foul can erase the work that forced the opponent off the field.",
+        "state": "watch",
+        "prompt": "What has to change about the penalties?",
+        "noteId": "watch-1"
+      },
+      {
+        "id": "watch-2",
+        "title": "Offensive protection",
+        "summary": "Keep the first read usable.",
+        "detail": "The blocker exchange and the quarterback’s timing need to work together. A pressured throw should not be the only available answer.",
+        "state": "watch",
+        "prompt": "What matters before the finale?",
+        "noteId": "watch-2"
+      },
+      {
+        "id": "watch-3",
+        "title": "Backfield contingency",
+        "summary": "Prepare the available runners.",
+        "detail": "Do not turn a prior absence into a guessed return date. Watch how the available backs handle protection and the first cut.",
+        "state": "watch",
+        "prompt": "What is known about the backfield?",
+        "noteId": "watch-3"
+      },
+      {
+        "id": "watch-4",
+        "title": "Return-game value",
+        "summary": "Protect the field-position chance.",
+        "detail": "Keep the return lane and ball security connected. The unit can help the offense without being asked to rescue every series.",
+        "state": "watch",
+        "prompt": "What does the return game offer?",
+        "noteId": "watch-4"
+      }
+    ]
+  },
+  "nextGameNote": "Use the time before the home finale to clean up procedural mistakes and protection. The next confirmed kickoff is the planning reference.",
+  "notesDisclaimer": "Independent matchup analysis based on linked reporting. Watch points are interpretations, not confirmed outcomes.",
+  "notes": [
+    {
+      "id": "watch-1",
+      "title": "Penalty discipline",
+      "topics": [
+        "penalty discipline",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:55:20.987Z",
+      "body": "Watch the action after the play as closely as the tackle. A preventable foul can erase the work that forced the opponent off the field."
+    },
+    {
+      "id": "watch-2",
+      "title": "Offensive protection",
+      "topics": [
+        "offensive protection",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:55:20.987Z",
+      "body": "The blocker exchange and the quarterback’s timing need to work together. A pressured throw should not be the only available answer."
+    },
+    {
+      "id": "watch-3",
+      "title": "Backfield contingency",
+      "topics": [
+        "backfield contingency",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:55:20.987Z",
+      "body": "Do not turn a prior absence into a guessed return date. Watch how the available backs handle protection and the first cut."
+    },
+    {
+      "id": "watch-4",
+      "title": "Return-game value",
+      "topics": [
+        "return-game value",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:55:20.987Z",
+      "body": "Keep the return lane and ball security connected. The unit can help the offense without being asked to rescue every series."
+    }
+  ]
+}

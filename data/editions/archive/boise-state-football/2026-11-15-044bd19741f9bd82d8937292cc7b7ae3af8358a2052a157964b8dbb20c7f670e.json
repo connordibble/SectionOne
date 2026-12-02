@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "teamSlug": "boise-state-football",
+  "weekOf": "2026-11-15",
+  "publishedAt": "2026-11-18T01:00:34.879Z",
+  "issue": {
+    "season": 2026,
+    "week": 12
+  },
+  "summary": "Defensive execution is the immediate concern even with the championship venue secured. The next opponent brings a running game that will test whether the promised changes produce cleaner fits.",
+  "items": [
+    {
+      "id": "w12-defense",
+      "headline": "Danielson confirms Boise State will make defensive changes",
+      "tldr": "The specifics remain undisclosed. Judge the next alignment and tackle without inventing a new play caller or scheme.",
+      "outlet": "Boise State On SI",
+      "tier": "local",
+      "url": "https://www.si.com/college/boise-state/football/boise-state-spencer-danielson-making-some-changes-on-defense-after-another-rough-outing-against-oregon-state",
+      "publishedAt": "2026-11-16T21:00:01Z",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "w12-title-host",
+      "headline": "Boise State secures home field for the Pac-12 championship game",
+      "tldr": "The venue is settled; the opponent is not. Keep the next regular-season preparation separate from the title-game scenarios.",
+      "outlet": "Boise State On SI",
+      "tier": "local",
+      "url": "https://www.si.com/college/boise-state/football/who-will-no-24-boise-state-face-in-pac-12-championship-game",
+      "publishedAt": "2026-11-15T15:59:10Z",
+      "grade": {
+        "impact": 4,
+        "echo": 3,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "w12-beavers",
+      "headline": "Boise State defeats Oregon State 46-41",
+      "tldr": "The offense supplied the response. The next defense still needs to reduce explosive gains and finish ordinary assignments.",
+      "outlet": "Boise State Athletics",
+      "tier": "official",
+      "url": "https://broncosports.com/news/2026/11/14/football-no-17-18-24-broncos-take-down-oregon-state",
+      "publishedAt": "2026-11-14",
+      "grade": {
+        "impact": 4,
+        "echo": 3,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "w12-jones",
+      "headline": "Rasean Jones gains 230 receiving yards against Oregon State",
+      "tldr": "The receiving option gives the passing game an answer to build around. Watch the release and the protection that gives the route time.",
+      "outlet": "Boise State Athletics",
+      "tier": "official",
+      "url": "https://broncosports.com/news/2026/11/17/football-jones-named-shaun-alexander-award-freshman-of-the-week",
+      "publishedAt": "2026-11-17",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "w12-aztecs",
+      "headline": "San Diego State’s Kinnard-Sutton tandem combines for 209 rushing yards against Utah State",
+      "tldr": "The next run-defense test is concrete. Keep the first fit and the cutback lane connected before looking for a takeaway.",
+      "outlet": "San Diego State Athletics",
+      "tier": "official",
+      "url": "https://goaztecs.com/news/2026/11/16/san-diego-state-heads-to-no-1515-boise-state-looking-for-berth-in-pac-12-championship-game",
+      "publishedAt": "2026-11-16T21:10:18Z",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    }
+  ],
+  "editorial": {
+    "lead": {
+      "headline": "Make the defensive changes visible",
+      "body": "The useful evidence will be a covered gap and a finished tackle. Keep the scoring offense working, but do not let another comeback become the plan for surviving defensive mistakes.",
+      "noteId": "watch-1"
+    },
+    "matchup": {
+      "thesis": "Stop the carry before chasing the takeaway",
+      "question": "What matters against San Diego State?",
+      "answer": "Keep the run fit connected from the front to the safety. A sound first contact should keep the next down manageable and reduce the need for a rescue play.",
+      "citationNoteIds": [
+        "watch-1",
+        "watch-2",
+        "watch-3",
+        "watch-4"
+      ]
+    },
+    "signals": [
+      {
+        "id": "watch-1",
+        "title": "Defensive changes",
+        "summary": "Judge the work on the field.",
+        "detail": "Watch alignment, communication and the tackle after contact. A promise to change is not the same as a disclosed new scheme or a completed correction.",
+        "state": "watch",
+        "prompt": "What is known about the defensive changes?",
+        "noteId": "watch-1"
+      },
+      {
+        "id": "watch-2",
+        "title": "Run-defense fits",
+        "summary": "Keep the cutback lane accounted for.",
+        "detail": "The front needs leverage and the second level needs a clear read. Do not overrun the first crease and leave the next runner a clean lane.",
+        "state": "watch",
+        "prompt": "What matters against San Diego State?",
+        "noteId": "watch-2"
+      },
+      {
+        "id": "watch-3",
+        "title": "Offensive response",
+        "summary": "Keep the scoring plan patient.",
+        "detail": "The offense should not need to chase every defensive mistake with a difficult throw. Take the available play and preserve the next series.",
+        "state": "watch",
+        "prompt": "What should the offense carry forward?",
+        "noteId": "watch-3"
+      },
+      {
+        "id": "watch-4",
+        "title": "Championship preparation",
+        "summary": "Keep the next opponent in focus.",
+        "detail": "The secured venue is useful planning information. It should not change the standard for the next regular-season tackle and coverage assignment.",
+        "state": "watch",
+        "prompt": "What is settled about the championship game?",
+        "noteId": "watch-4"
+      }
+    ]
+  },
+  "nextGameNote": "The late home window is confirmed. Watch the defensive alignment and the first tackle before judging whether the preparation has changed the result.",
+  "notesDisclaimer": "Independent matchup analysis based on linked reporting. Watch points are interpretations, not confirmed outcomes.",
+  "notes": [
+    {
+      "id": "watch-1",
+      "title": "Defensive changes",
+      "topics": [
+        "defensive changes",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T01:00:34.734Z",
+      "body": "Watch alignment, communication and the tackle after contact. A promise to change is not the same as a disclosed new scheme or a completed correction."
+    },
+    {
+      "id": "watch-2",
+      "title": "Run-defense fits",
+      "topics": [
+        "run-defense fits",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T01:00:34.734Z",
+      "body": "The front needs leverage and the second level needs a clear read. Do not overrun the first crease and leave the next runner a clean lane."
+    },
+    {
+      "id": "watch-3",
+      "title": "Offensive response",
+      "topics": [
+        "offensive response",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T01:00:34.734Z",
+      "body": "The offense should not need to chase every defensive mistake with a difficult throw. Take the available play and preserve the next series."
+    },
+    {
+      "id": "watch-4",
+      "title": "Championship preparation",
+      "topics": [
+        "championship preparation",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T01:00:34.734Z",
+      "body": "The secured venue is useful planning information. It should not change the standard for the next regular-season tackle and coverage assignment."
+    }
+  ]
+}

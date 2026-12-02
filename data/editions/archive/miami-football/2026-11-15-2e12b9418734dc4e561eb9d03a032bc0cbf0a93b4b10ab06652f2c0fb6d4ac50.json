@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "teamSlug": "miami-football",
+  "weekOf": "2026-11-15",
+  "publishedAt": "2026-11-18T00:44:06.983Z",
+  "issue": {
+    "season": 2026,
+    "week": 12
+  },
+  "summary": "Receiver availability and finished pressure lead the preparation. Preserve the offense’s answers in space, and plan separately for the campus pregame event and the night game.",
+  "items": [
+    {
+      "id": "w12-toney",
+      "headline": "Cristobal describes an aggressive recovery timeline for Malachi Toney",
+      "tldr": "Build the passing plan around available targets. A recovery estimate does not clear a receiver to return.",
+      "outlet": "State of The U",
+      "tier": "local",
+      "url": "https://www.stateoftheu.com/miami-hurricanes-football/90311/monday-musings-adaptation-is-key-miami-hurricanes-need-more-from-a-key-transfer",
+      "publishedAt": "2026-11-17T00:02:54Z",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "w12-mallory",
+      "headline": "Javian Mallory’s decisive running gives Miami an answer in space",
+      "tldr": "Watch the first cut and the block that creates it. The next useful carry is the one that keeps the offense on schedule.",
+      "outlet": "State of The U",
+      "tier": "local",
+      "url": "https://www.stateoftheu.com/miami-hurricanes-football/90240/film-review-miami-hurricanes-36-duke-blue-devils-25",
+      "publishedAt": "2026-11-15T14:10:31Z",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "w12-duke",
+      "headline": "Miami defeats Duke 36-25",
+      "tldr": "The win should preserve the useful offensive answers. The defense still needs a finished pass rush and cleaner tackles.",
+      "outlet": "Miami Athletics",
+      "tier": "official",
+      "url": "https://miamihurricanes.com/news/2026/11/14/no-7-miami-notches-crucial-acc-win-with-36-25-victory-over-duke",
+      "publishedAt": "2026-11-14T20:39:18Z",
+      "grade": {
+        "impact": 4,
+        "echo": 3,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "w12-gameday",
+      "headline": "College GameDay visits Miami’s Lakeside Patio on Saturday",
+      "tldr": "The campus event and the stadium game are separate stops. Use the event’s entry and parking details to plan the morning.",
+      "outlet": "Miami Athletics",
+      "tier": "official",
+      "url": "https://miamihurricanes.com/news/2026/11/17/miami-welcomes-back-espn-college-gameday-acc-huddle26",
+      "publishedAt": "2026-11-17T21:16:00Z",
+      "grade": {
+        "impact": 3,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "w12-vt",
+      "headline": "Miami-Virginia Tech kicks off at 7 p.m. Eastern on ESPN",
+      "tldr": "Plan for the night window. Watch the protection and whether defensive pressure ends the play rather than opening a scramble lane.",
+      "outlet": "Virginia Tech Athletics",
+      "tier": "official",
+      "url": "https://hokiesports.com/news/2026/11/16/virginia-tech-football-first-look-virginia-tech-vs-no-5-miami-2026",
+      "publishedAt": "2026-11-16",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    }
+  ],
+  "editorial": {
+    "lead": {
+      "headline": "Make the pressure count",
+      "body": "The defensive front needs to finish at the passer and reduce the burden on coverage. Offensively, keep the ball moving toward receivers and backs who can make a defender miss.",
+      "noteId": "watch-1"
+    },
+    "matchup": {
+      "thesis": "Create a clean answer in space",
+      "question": "What matters against Virginia Tech?",
+      "answer": "Keep the offense’s route spacing useful and make the defensive pressure end the play. A hurried throw and a missed tackle can still become the gain the defense meant to prevent.",
+      "citationNoteIds": [
+        "watch-1",
+        "watch-2",
+        "watch-3",
+        "watch-4"
+      ]
+    },
+    "signals": [
+      {
+        "id": "watch-1",
+        "title": "Pass-rush finish",
+        "summary": "Turn pressure into a completed defensive play.",
+        "detail": "Watch the edge discipline and the lane to the passer. Pressure that opens an escape route still leaves the secondary with work to do.",
+        "state": "watch",
+        "prompt": "What needs to improve in the pass rush?",
+        "noteId": "watch-1"
+      },
+      {
+        "id": "watch-2",
+        "title": "Offense in space",
+        "summary": "Keep the useful receiving answers available.",
+        "detail": "Build the passing plan around available targets and keep the checkdown connected to protection. A recovery timeline should not be treated as clearance.",
+        "state": "watch",
+        "prompt": "How can Miami keep the offense adaptable?",
+        "noteId": "watch-2"
+      },
+      {
+        "id": "watch-3",
+        "title": "Run-defense leverage",
+        "summary": "Finish at the first tackle opportunity.",
+        "detail": "Keep the edge and the inside pursuit connected. Good coverage cannot rescue a missed run fit every possession.",
+        "state": "watch",
+        "prompt": "What matters against Virginia Tech?",
+        "noteId": "watch-3"
+      },
+      {
+        "id": "watch-4",
+        "title": "Campus and stadium",
+        "summary": "Plan the two stops separately.",
+        "detail": "Use the campus event details for the morning and the game information for the night. Leave room in the day to move between the two settings.",
+        "state": "watch",
+        "prompt": "How should fans plan Saturday?",
+        "noteId": "watch-4"
+      }
+    ]
+  },
+  "nextGameNote": "Keep the campus pregame event separate from the stadium trip. On the field, watch pass-rush finish and the protection around the quarterback.",
+  "notesDisclaimer": "Independent matchup analysis based on linked reporting. Watch points are interpretations, not confirmed outcomes.",
+  "notes": [
+    {
+      "id": "watch-1",
+      "title": "Pass-rush finish",
+      "topics": [
+        "pass-rush finish",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:44:06.840Z",
+      "body": "Watch the edge discipline and the lane to the passer. Pressure that opens an escape route still leaves the secondary with work to do."
+    },
+    {
+      "id": "watch-2",
+      "title": "Offense in space",
+      "topics": [
+        "offense in space",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:44:06.841Z",
+      "body": "Build the passing plan around available targets and keep the checkdown connected to protection. A recovery timeline should not be treated as clearance."
+    },
+    {
+      "id": "watch-3",
+      "title": "Run-defense leverage",
+      "topics": [
+        "run-defense leverage",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:44:06.841Z",
+      "body": "Keep the edge and the inside pursuit connected. Good coverage cannot rescue a missed run fit every possession."
+    },
+    {
+      "id": "watch-4",
+      "title": "Campus and stadium",
+      "topics": [
+        "campus and stadium",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:44:06.841Z",
+      "body": "Use the campus event details for the morning and the game information for the night. Leave room in the day to move between the two settings."
+    }
+  ]
+}

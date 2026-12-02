@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "teamSlug": "byu-football",
+  "weekOf": "2026-11-15",
+  "publishedAt": "2026-11-18T00:48:00.236Z",
+  "issue": {
+    "season": 2026,
+    "week": 12
+  },
+  "summary": "The running-back contingency and the first possession after halftime deserve attention. Keep the quarterback’s decisions patient while preparing for an opponent with its own thin backfield.",
+  "items": [
+    {
+      "id": "w12-baylor",
+      "headline": "BYU defeats Baylor 28-7",
+      "tldr": "The response gives the offense a foundation. The next game still needs balance after halftime and a plan for the available backs.",
+      "outlet": "BYU Athletics",
+      "tier": "official",
+      "url": "https://byucougars.com/news/2026/11/14/byu-vs-baylor-111426",
+      "publishedAt": "2026-11-14T23:29:50Z",
+      "grade": {
+        "impact": 4,
+        "echo": 3,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "w12-kansas-window",
+      "headline": "BYU visits Kansas at 10 a.m. Mountain on ABC",
+      "tldr": "Plan for the morning road window. Watch the early backfield rotation and the first protection answer.",
+      "outlet": "BYU Athletics",
+      "tier": "official",
+      "url": "https://byucougars.com/news/2026/11/16/byu-football-game-week-2026-at-kansas",
+      "publishedAt": "2026-11-16T07:05:00Z",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "w12-moa",
+      "headline": "Sitake had no Monday update on Sione Moa",
+      "tldr": "Keep the uncertainty visible. The available backs need a clear workload without turning another player’s optimism into medical clearance.",
+      "outlet": "Deseret News",
+      "tier": "local",
+      "url": "https://www.deseret.com/sports/2026/11/16/byu-football-big-12-kalani-sitake-race-cfp-playoffs-commitee-kansas/",
+      "publishedAt": "2026-11-16T22:45:59.6Z",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "w12-halftime",
+      "headline": "BYU’s halftime reset remains an offensive concern",
+      "tldr": "The opening drive after the break should keep the offense on schedule. A fast start is not a substitute for the next clean possession.",
+      "outlet": "Deseret News",
+      "tier": "local",
+      "url": "https://www.deseret.com/sports/2026/11/15/byu-answers-questions-in-bounce-back-win-but-a-new-one-surfaces/",
+      "publishedAt": "2026-11-15",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "w12-kansas-depth",
+      "headline": "Leipold leaves Dylan Edwards’s BYU status unsettled",
+      "tldr": "Kansas still needs a ground-game plan. Watch the quarterback’s designed runs and keep the defensive fit sound.",
+      "outlet": "Kansas Jayhawks On SI",
+      "tier": "local",
+      "url": "https://www.si.com/college/kansas/football/kansas-hc-lance-leipold-updates-dylan-edwards-injury-status-before-byu-matchup",
+      "publishedAt": "2026-11-17T21:14:37Z",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    }
+  ],
+  "editorial": {
+    "lead": {
+      "headline": "Keep the offense balanced through the break",
+      "body": "The opening plan needs to survive changing personnel and halftime adjustments. Give the quarterback a useful run option and an available throw without turning an unsettled injury into a presumed return.",
+      "noteId": "watch-1"
+    },
+    "matchup": {
+      "thesis": "Make the next possession as clear as the first",
+      "question": "What matters at Kansas?",
+      "answer": "Keep the blocking assignments simple enough to repeat with the available backs. On defense, account for the quarterback’s legs without losing the receiver behind the run action.",
+      "citationNoteIds": [
+        "watch-1",
+        "watch-2",
+        "watch-3",
+        "watch-4"
+      ]
+    },
+    "signals": [
+      {
+        "id": "watch-1",
+        "title": "Backfield contingency",
+        "summary": "Wait for a firm availability update.",
+        "detail": "Prepare the available runners for carries and protection. A positive comment about one back does not establish the status of another.",
+        "state": "watch",
+        "prompt": "What is known about the running backs?",
+        "noteId": "watch-1"
+      },
+      {
+        "id": "watch-2",
+        "title": "Halftime response",
+        "summary": "Keep the first drive after the break useful.",
+        "detail": "Avoid the penalty that erases a gain and the stalled series that hands momentum back. The offense needs the same clarity after the opening script.",
+        "state": "watch",
+        "prompt": "What needs to improve after halftime?",
+        "noteId": "watch-2"
+      },
+      {
+        "id": "watch-3",
+        "title": "Quarterback decisions",
+        "summary": "Let the run and pass support each other.",
+        "detail": "Take the available window and use the designed running option when the call provides it. The offense should not need a forced throw to stay alive.",
+        "state": "watch",
+        "prompt": "What should Bachmeier carry forward?",
+        "noteId": "watch-3"
+      },
+      {
+        "id": "watch-4",
+        "title": "Opponent workload",
+        "summary": "Account for the quarterback as a runner.",
+        "detail": "Prepare for a thin backfield without assuming the opponent will abandon the ground game. Keep the edge and the second-level fit connected.",
+        "state": "watch",
+        "prompt": "What matters at Kansas?",
+        "noteId": "watch-4"
+      }
+    ]
+  },
+  "nextGameNote": "Plan for the confirmed morning road window. Watch the available runners, the first protection check and the response after the break.",
+  "notesDisclaimer": "Independent matchup analysis based on linked reporting. Watch points are interpretations, not confirmed outcomes.",
+  "notes": [
+    {
+      "id": "watch-1",
+      "title": "Backfield contingency",
+      "topics": [
+        "backfield contingency",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:48:00.088Z",
+      "body": "Prepare the available runners for carries and protection. A positive comment about one back does not establish the status of another."
+    },
+    {
+      "id": "watch-2",
+      "title": "Halftime response",
+      "topics": [
+        "halftime response",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:48:00.089Z",
+      "body": "Avoid the penalty that erases a gain and the stalled series that hands momentum back. The offense needs the same clarity after the opening script."
+    },
+    {
+      "id": "watch-3",
+      "title": "Quarterback decisions",
+      "topics": [
+        "quarterback decisions",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:48:00.089Z",
+      "body": "Take the available window and use the designed running option when the call provides it. The offense should not need a forced throw to stay alive."
+    },
+    {
+      "id": "watch-4",
+      "title": "Opponent workload",
+      "topics": [
+        "opponent workload",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:48:00.089Z",
+      "body": "Prepare for a thin backfield without assuming the opponent will abandon the ground game. Keep the edge and the second-level fit connected."
+    }
+  ]
+}

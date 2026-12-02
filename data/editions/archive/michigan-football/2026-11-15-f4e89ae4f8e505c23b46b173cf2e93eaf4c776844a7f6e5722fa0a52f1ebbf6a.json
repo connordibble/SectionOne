@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "teamSlug": "michigan-football",
+  "weekOf": "2026-11-15",
+  "publishedAt": "2026-11-18T00:25:03.597Z",
+  "issue": {
+    "season": 2026,
+    "week": 12
+  },
+  "summary": "The passing game needs a usable plan around uncertain personnel. Senior Day adds meaning to the home finale, but protection and an available receiver still have to make the offense function.",
+  "items": [
+    {
+      "id": "w12-buchanan",
+      "headline": "JJ Buchanan is unlikely to return this season",
+      "tldr": "Keep the uncertainty in the wording. The immediate question is how the available receivers create a dependable first read.",
+      "outlet": "The Michigan Daily",
+      "tier": "local",
+      "url": "https://www.michigandaily.com/sports/football/michigan-expected-to-be-without-three-key-offensive-players-for-remainder-of-season/",
+      "publishedAt": "2026-11-16T18:28:57Z",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "w12-qb",
+      "headline": "Michigan reopens its quarterback competition",
+      "tldr": "Judge the next series by accuracy, timing and the response to pressure. The job still has to be earned on the field.",
+      "outlet": "The Michigan Daily",
+      "tier": "local",
+      "url": "https://www.michigandaily.com/sports/football/michigan-passing-game-still-struggling-whittingham-deems-it-not-enough/",
+      "publishedAt": "2026-11-17T04:07:08Z",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "w12-seniors",
+      "headline": "Michigan’s seniors prepare for their final home game",
+      "tldr": "The home finale has meaning beyond the standings. Turning that emotion into a clean possession is the useful football test.",
+      "outlet": "Maize n Brew",
+      "tier": "local",
+      "url": "https://www.maizenbrew.com/football/128530/michigan-wolverines-football-radio-show-kyle-whittingham-jernaro-gilford",
+      "publishedAt": "2026-11-17T19:00:00Z",
+      "grade": {
+        "impact": 3,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "w12-oregon",
+      "headline": "Oregon beats Michigan 31-7",
+      "tldr": "A rushing gain cannot rescue every passing down. Watch whether the next offense can finish a drive without a desperate conversion.",
+      "outlet": "Michigan Athletics",
+      "tier": "official",
+      "url": "https://mgoblue.com/news/2026/11/14/football-wolverines-fall-to-no-18-ducks-in-eugene",
+      "publishedAt": "2026-11-14",
+      "grade": {
+        "impact": 4,
+        "echo": 3,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "w12-ucla",
+      "headline": "Michigan hosts UCLA at 3:30 p.m. Eastern on CBS",
+      "tldr": "Plan for the afternoon home window. The opening protection and the first available receiver will tell more than the pregame mood.",
+      "outlet": "Michigan Athletics",
+      "tier": "official",
+      "url": "https://mgoblue.com/news/2026/11/16/football-michigan-monday-wolverines-set-to-host-ucla-for-senior-day",
+      "publishedAt": "2026-11-16",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    }
+  ],
+  "editorial": {
+    "lead": {
+      "headline": "Find a passing answer",
+      "body": "The offense needs a route that gets open and protection that lasts long enough to use it. More blockers will not solve the problem if the remaining receivers cannot create a throwing window.",
+      "noteId": "watch-1"
+    },
+    "matchup": {
+      "thesis": "Give the quarterback somewhere to go",
+      "question": "What can the offense simplify?",
+      "answer": "Build an early answer into the call and make the timing clear. The quarterback competition matters less on a given play than whether the protection and route work together.",
+      "citationNoteIds": [
+        "watch-1",
+        "watch-2",
+        "watch-3",
+        "watch-4"
+      ]
+    },
+    "signals": [
+      {
+        "id": "watch-1",
+        "title": "Receiver depth",
+        "summary": "Separate availability from expectation.",
+        "detail": "Treat uncertain returns as uncertain. Watch whether the available receivers can win the first break and give the quarterback an on-time target.",
+        "state": "watch",
+        "prompt": "What does receiver depth change?",
+        "noteId": "watch-1"
+      },
+      {
+        "id": "watch-2",
+        "title": "Protection and routes",
+        "summary": "Keep the pocket and the outlet connected.",
+        "detail": "Extra protection has to leave a route the quarterback can actually use. Watch the spacing when the defense crowds the limited receiving options.",
+        "state": "watch",
+        "prompt": "What can the offense simplify?",
+        "noteId": "watch-2"
+      },
+      {
+        "id": "watch-3",
+        "title": "Quarterback competition",
+        "summary": "Make execution the standard.",
+        "detail": "Watch the decision after the first read disappears. The useful comparison is an accurate answer under pressure, not the size of a player’s recruiting profile.",
+        "state": "watch",
+        "prompt": "How should fans judge the quarterback competition?",
+        "noteId": "watch-3"
+      },
+      {
+        "id": "watch-4",
+        "title": "Home-finale response",
+        "summary": "Let the emotion support the assignment.",
+        "detail": "The seniors deserve the moment. On the field, a clean opening series would mean more than a week of promises about effort.",
+        "state": "watch",
+        "prompt": "What should carry into Senior Day?",
+        "noteId": "watch-4"
+      }
+    ]
+  },
+  "nextGameNote": "Start with the confirmed afternoon window, then watch how the offense creates a simple completion without surrendering the pocket.",
+  "notesDisclaimer": "Independent matchup analysis based on linked reporting. Watch points are interpretations, not confirmed outcomes.",
+  "notes": [
+    {
+      "id": "watch-1",
+      "title": "Receiver depth",
+      "topics": [
+        "receiver depth",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:25:03.454Z",
+      "body": "Treat uncertain returns as uncertain. Watch whether the available receivers can win the first break and give the quarterback an on-time target."
+    },
+    {
+      "id": "watch-2",
+      "title": "Protection and routes",
+      "topics": [
+        "protection and routes",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:25:03.454Z",
+      "body": "Extra protection has to leave a route the quarterback can actually use. Watch the spacing when the defense crowds the limited receiving options."
+    },
+    {
+      "id": "watch-3",
+      "title": "Quarterback competition",
+      "topics": [
+        "quarterback competition",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:25:03.454Z",
+      "body": "Watch the decision after the first read disappears. The useful comparison is an accurate answer under pressure, not the size of a player’s recruiting profile."
+    },
+    {
+      "id": "watch-4",
+      "title": "Home-finale response",
+      "topics": [
+        "home-finale response",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:25:03.454Z",
+      "body": "The seniors deserve the moment. On the field, a clean opening series would mean more than a week of promises about effort."
+    }
+  ]
+}

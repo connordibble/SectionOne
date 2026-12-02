@@ -14,6 +14,7 @@ export const scheduleGameSchema = z.object({
   dateLabel: z.string().min(1), startsAt: z.iso.datetime({ offset: true }).nullable(),
   date: z.iso.date().nullable(), status: z.enum(["scheduled", "in-progress", "final", "postponed", "cancelled"]),
   kickoff: z.string().min(1), venue: z.string().min(1), tv: z.string().min(1).nullable(),
+  phase: z.literal("conference-championship").optional(),
   // Bowl eligibility counts at most one win over an FCS opponent, and none over
   // a lower division. Absent means not yet classified, never assumed FBS.
   opponentClassification: z.enum(["fbs", "fcs", "lower-division"]).optional(),

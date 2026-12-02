@@ -10,7 +10,8 @@ describe("buildEditionMetadata", () => {
 
     for (const slug of enabledTeamSlugs) {
       const team = getTeamConfig(slug)!;
-      const metadata = buildEditionMetadata(team, getNextGame(slug));
+      const nextGame = getNextGame(slug);
+      const metadata = buildEditionMetadata(team, nextGame);
       const expectedPath = `/teams/${slug}`;
       const title = String(metadata.title);
       const openGraphImages = metadata.openGraph?.images;
@@ -22,7 +23,7 @@ describe("buildEditionMetadata", () => {
       expect(metadata.alternates?.canonical).toBe(expectedPath);
       expect(metadata.openGraph?.url).toBe(expectedPath);
       expect(title).toContain(team.shortName);
-      expect(metadata.description).toContain("with sources");
+      expect(metadata.description).toContain(nextGame ? "with sources" : "sourced briefing");
       expect(imageUrl).toBe(`/social/${slug}.png`);
       expect(twitterImage).toMatchObject({
         url: `/social/${slug}.png`,

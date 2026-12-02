@@ -76,6 +76,7 @@ export async function publishTeamSchedule(root: string, input: unknown, now = ne
       for (const game of schedule.games) {
         const known = previous.games.find((candidate) => candidate.id === game.id)
           ?? previous.games.find((candidate) => candidate.opponent === game.opponent && candidate.date === game.date);
+        if (!game.phase && known?.phase) game.phase = known.phase;
         if (!game.opponentClassification && known?.opponentClassification) game.opponentClassification = known.opponentClassification;
         if (!game.opponentRankAtKickoff && known?.opponent === game.opponent && known.opponentRankAtKickoff?.gameDate === game.date) {
           game.opponentRankAtKickoff = known.opponentRankAtKickoff;

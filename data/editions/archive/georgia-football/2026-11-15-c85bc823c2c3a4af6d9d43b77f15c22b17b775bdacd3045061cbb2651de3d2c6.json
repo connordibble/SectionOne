@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "teamSlug": "georgia-football",
+  "weekOf": "2026-11-15",
+  "publishedAt": "2026-11-18T00:41:40.801Z",
+  "issue": {
+    "season": 2026,
+    "week": 12
+  },
+  "summary": "The center contingency and an expanding receiver group shape the offense. The defense needs sound run fits while South Carolina’s quarterback availability remains unresolved.",
+  "items": [
+    {
+      "id": "w12-smith",
+      "headline": "Cortez Smith starts at center against Missouri",
+      "tldr": "The replacement performance gives the line a contingency. It does not settle the next availability decision.",
+      "outlet": "DawgNation",
+      "tier": "local",
+      "url": "https://www.dawgnation.com/gameday/georgia-football-injury-report-cortez-smith-steps-up-injured-drew-bobo/NM6QJKR3UBCBHLAJOSAV7H3QTU/",
+      "publishedAt": "2026-11-15T01:14:03.918Z",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "w12-canion",
+      "headline": "Isiah Canion catches his first Georgia touchdown",
+      "tldr": "A physical receiving option can change how coverage allocates help. Watch the release and the contested-catch opportunity.",
+      "outlet": "DawgNation",
+      "tier": "local",
+      "url": "https://www.dawgnation.com/football/isiah-canions-emergence-unlocks-an-even-better-version-georgia-offense/T2UUG4F3TVC37KCNF5EBBYUK2Q/",
+      "publishedAt": "2026-11-15T11:00:01Z",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "w12-missouri",
+      "headline": "Georgia defeats Missouri 48-21",
+      "tldr": "Carry the opening precision into the road preparation. The next possession still needs a finished block and a clear coverage call.",
+      "outlet": "Georgia Athletics",
+      "tier": "official",
+      "url": "https://georgiadogs.com/news/2026/11/14/football-fast-start-propels-bulldogs-past-tigers-48-21",
+      "publishedAt": "2026-11-14",
+      "grade": {
+        "impact": 4,
+        "echo": 3,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "w12-scar",
+      "headline": "Georgia visits South Carolina at 7:30 p.m. Eastern on ABC",
+      "tldr": "Plan for the night road window. Watch the run fit before judging whether the defense has contained the passing game.",
+      "outlet": "Georgia Athletics",
+      "tier": "official",
+      "url": "https://georgiadogs.com/news/2026/11/16/football-georgia-wraps-up-sec-slate-on-the-road-against-gamecocks",
+      "publishedAt": "2026-11-16",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "w12-sellers",
+      "headline": "Beamer leaves LaNorris Sellers’s Georgia status unresolved",
+      "tldr": "Prepare for both quarterback possibilities. A practice benchmark is not the same as clearance for the game.",
+      "outlet": "Greenville News via AOL",
+      "tier": "local",
+      "url": "https://www.aol.com/articles/shane-beamer-said-south-carolina-192717000.html",
+      "publishedAt": "2026-11-17T19:27:17Z",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    }
+  ],
+  "editorial": {
+    "lead": {
+      "headline": "Keep the assignments portable",
+      "body": "The center needs a clear call and the receivers need to keep winning their space. On defense, hold the run fit without assuming the opponent’s quarterback situation is settled.",
+      "noteId": "watch-1"
+    },
+    "matchup": {
+      "thesis": "Make the run fits survive either quarterback plan",
+      "question": "What matters about run fits?",
+      "answer": "Keep leverage at the edge and make the linebackers’ responsibilities clear. The defense should not need to guess the starter to prepare a sound tackling plan.",
+      "citationNoteIds": [
+        "watch-1",
+        "watch-2",
+        "watch-3",
+        "watch-4"
+      ]
+    },
+    "signals": [
+      {
+        "id": "watch-1",
+        "title": "Run fits",
+        "summary": "Keep the quarterback accounted for.",
+        "detail": "Watch the edge leverage and the linebacker’s first step when the backfield action changes. A covered pass should not become an unassigned quarterback run.",
+        "state": "watch",
+        "prompt": "What matters about run fits?",
+        "noteId": "watch-1"
+      },
+      {
+        "id": "watch-2",
+        "title": "Center contingency",
+        "summary": "Prepare both the call and the substitute.",
+        "detail": "Keep the recovery decision separate from the blocking plan. The line needs a clean communication chain with whichever center is available.",
+        "state": "watch",
+        "prompt": "What is settled at center?",
+        "noteId": "watch-2"
+      },
+      {
+        "id": "watch-3",
+        "title": "Receiver options",
+        "summary": "Make the coverage defend the whole formation.",
+        "detail": "A contested-catch option can keep the defense from leaning toward one target. Watch whether the spacing gives the quarterback a clean second answer.",
+        "state": "watch",
+        "prompt": "What does Canion add to the passing game?",
+        "noteId": "watch-3"
+      },
+      {
+        "id": "watch-4",
+        "title": "Road execution",
+        "summary": "Carry the early precision away from home.",
+        "detail": "Finish the block, route and tackle without relying on the home setting. A strong opening should support the rest of the game rather than lower the standard.",
+        "state": "watch",
+        "prompt": "What needs to travel to South Carolina?",
+        "noteId": "watch-4"
+      }
+    ]
+  },
+  "nextGameNote": "The night road window is confirmed. Prepare for the quarterback’s running threat without treating a hoped-for return as a medical clearance.",
+  "notesDisclaimer": "Independent matchup analysis based on linked reporting. Watch points are interpretations, not confirmed outcomes.",
+  "notes": [
+    {
+      "id": "watch-1",
+      "title": "Run fits",
+      "topics": [
+        "run fits",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:41:40.655Z",
+      "body": "Watch the edge leverage and the linebacker’s first step when the backfield action changes. A covered pass should not become an unassigned quarterback run."
+    },
+    {
+      "id": "watch-2",
+      "title": "Center contingency",
+      "topics": [
+        "center contingency",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:41:40.656Z",
+      "body": "Keep the recovery decision separate from the blocking plan. The line needs a clean communication chain with whichever center is available."
+    },
+    {
+      "id": "watch-3",
+      "title": "Receiver options",
+      "topics": [
+        "receiver options",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:41:40.656Z",
+      "body": "A contested-catch option can keep the defense from leaning toward one target. Watch whether the spacing gives the quarterback a clean second answer."
+    },
+    {
+      "id": "watch-4",
+      "title": "Road execution",
+      "topics": [
+        "road execution",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:41:40.656Z",
+      "body": "Finish the block, route and tackle without relying on the home setting. A strong opening should support the rest of the game rather than lower the standard."
+    }
+  ]
+}

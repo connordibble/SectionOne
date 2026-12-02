@@ -105,9 +105,10 @@ export function seasonRecord(schedule: TeamSchedule): SeasonRecord {
 // be FBS: a win that might not count leaves the team "unconfirmed" rather than
 // eligible, because overstating eligibility is the error a fan acts on.
 export function bowlOutlook(schedule: TeamSchedule, rules: PostseasonSeason["bowls"], selection?: BowlSelection): BowlOutlook {
+  const regularGames = schedule.games.filter((game) => game.phase !== "conference-championship");
   let fbsWins = 0, fcsWins = 0, unclassifiedWins = 0;
   let fbsLeft = 0, fcsLeft = 0, unclassifiedLeft = 0, gamesLeft = 0;
-  for (const game of schedule.games) {
+  for (const game of regularGames) {
     const won = game.status === "final" && game.result && game.result.teamScore > game.result.opponentScore;
     const open = remainingStatuses.has(game.status) || (game.status === "final" && !game.result);
     const kind = game.opponentClassification;
@@ -128,7 +129,7 @@ export function bowlOutlook(schedule: TeamSchedule, rules: PostseasonSeason["bow
   const fcsRoom = Math.min(fcsLeft, cap - countedFcs);
   const countableGamesLeft = fbsLeft + unclassifiedLeft + fcsRoom;
   const best = countedWins + unclassifiedWins + countableGamesLeft;
-  const record = seasonRecord(schedule);
+  const record = seasonRecord({ ...schedule, games: regularGames });
   const base = {
     winsRequired: rules.winsRequired,
     countedWins,
@@ -144,7 +145,7 @@ export function bowlOutlook(schedule: TeamSchedule, rules: PostseasonSeason["bow
       && record.losses <= rules.alternates.losses,
   };
   if (selection) return { ...base, state: "selected", selection };
-  const regularSeasonGames = schedule.games.filter((game) => game.status !== "cancelled").length;
+  const regularSeasonGames = regularGames.filter((game) => game.status !== "cancelled").length;
   if (regularSeasonGames > rules.regularSeasonGames) return { ...base, state: "unknown" };
   if (countedWins >= rules.winsRequired) return { ...base, state: "eligible", winsNeeded: 0 };
   if (countedWins + unclassifiedWins >= rules.winsRequired) return { ...base, state: "unconfirmed" };

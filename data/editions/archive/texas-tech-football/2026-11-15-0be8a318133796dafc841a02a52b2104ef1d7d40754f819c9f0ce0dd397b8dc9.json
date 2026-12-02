@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "teamSlug": "texas-tech-football",
+  "weekOf": "2026-11-15",
+  "publishedAt": "2026-11-18T00:54:22.088Z",
+  "issue": {
+    "season": 2026,
+    "week": 12
+  },
+  "summary": "The passing game’s new timing and the return unit give Tech useful ways to create space. The road offense still has to beat a defense preparing specifically for its speed on the perimeter.",
+  "items": [
+    {
+      "id": "w12-okstate",
+      "headline": "Texas Tech defeats Oklahoma State 52-27",
+      "tldr": "The offense has useful answers to carry forward. The road follow-up still needs patient decisions and finished blocks.",
+      "outlet": "Associated Press via Texas Tech Athletics",
+      "tier": "national",
+      "url": "https://texastech.com/news/2026/11/15/football-no-12-texas-tech-routs-oklahoma-state-52-27",
+      "publishedAt": "2026-11-15",
+      "grade": {
+        "impact": 4,
+        "echo": 3,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "w12-castellanos",
+      "headline": "Castellanos’s timing is opening Tech’s passing game",
+      "tldr": "Watch the release and the answer after the first read. Quarterback movement should support the call rather than replace it.",
+      "outlet": "Texas Tech On SI",
+      "tier": "local",
+      "url": "https://www.si.com/college/texas-tech/football/castellanos-unlocks-tech-passing-game-in-52-27-win-over-oklahoma-state",
+      "publishedAt": "2026-11-15T22:31:30Z",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "w12-simmons",
+      "headline": "Malcolm Simmons earns a weekly special teams honor",
+      "tldr": "The return operation deserves attention beyond the highlight. Watch the lane and the ball-security decision on the next chance.",
+      "outlet": "Big 12 Conference",
+      "tier": "official",
+      "url": "https://admin.big12sports.com/news/2026/11/16/asu-cu-and-ku-earn-multiple-accolades-to-highlight-monster-energy-big-12-football-weekly-awards.aspx",
+      "publishedAt": "2026-11-16",
+      "grade": {
+        "impact": 3,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "w12-baylor-window",
+      "headline": "Texas Tech visits Baylor at 2:30 p.m. Central on FOX",
+      "tldr": "Plan for the afternoon road window. The opening perimeter block will matter as much as the speed behind it.",
+      "outlet": "Texas Tech Athletics",
+      "tier": "official",
+      "url": "https://texastech.com/news/2026/11/16/football-texas-tech-continues-big-12-title-game-push-at-baylor",
+      "publishedAt": "2026-11-16",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "w12-baylor-plan",
+      "headline": "Klanderman makes open-field defense a Baylor priority for Tech",
+      "tldr": "The opponent is preparing to tackle in space. Make the first block count and keep a second passing answer available.",
+      "outlet": "Baylor Athletics",
+      "tier": "official",
+      "url": "https://baylorbears.com/news/2026/11/16/football-three-takeaways-november-16",
+      "publishedAt": "2026-11-16",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    }
+  ],
+  "editorial": {
+    "lead": {
+      "headline": "Keep the speed connected to the blocking",
+      "body": "An explosive play starts with a usable release and a block that lasts. Keep the quarterback’s escape option available without letting movement replace the intended passing read.",
+      "noteId": "watch-1"
+    },
+    "matchup": {
+      "thesis": "Make the defense tackle in space",
+      "question": "What matters at Baylor?",
+      "answer": "Use the perimeter without abandoning the protection. The useful test is whether the first block and the quarterback’s decision give the receiver room to finish the play.",
+      "citationNoteIds": [
+        "watch-1",
+        "watch-2",
+        "watch-3",
+        "watch-4"
+      ]
+    },
+    "signals": [
+      {
+        "id": "watch-1",
+        "title": "Passing rhythm",
+        "summary": "Keep the first read on time.",
+        "detail": "Watch the release and the quarterback’s response when the window closes. Movement should create a second answer rather than an unnecessary scramble.",
+        "state": "watch",
+        "prompt": "What has changed in the passing game?",
+        "noteId": "watch-1"
+      },
+      {
+        "id": "watch-2",
+        "title": "Perimeter blocking",
+        "summary": "Win the block that makes speed useful.",
+        "detail": "Get hands on the defender in space and keep the receiver’s lane clean. A favorable matchup still needs the first assignment finished.",
+        "state": "watch",
+        "prompt": "What matters at Baylor?",
+        "noteId": "watch-2"
+      },
+      {
+        "id": "watch-3",
+        "title": "Return operation",
+        "summary": "Preserve the lane and the ball.",
+        "detail": "Watch the first wave of blocks and the decision to bring the ball out. An explosive return is valuable only if the operation stays clean.",
+        "state": "watch",
+        "prompt": "What should the return unit preserve?",
+        "noteId": "watch-3"
+      },
+      {
+        "id": "watch-4",
+        "title": "Road patience",
+        "summary": "Take the play the coverage allows.",
+        "detail": "Do not let a recent scoring burst become a demand for an explosive on every snap. A checkdown can protect both the possession and the next call.",
+        "state": "watch",
+        "prompt": "How can the offense stay patient?",
+        "noteId": "watch-4"
+      }
+    ]
+  },
+  "nextGameNote": "Use the confirmed afternoon road window. Watch the first perimeter block and how the quarterback answers when the initial target is covered.",
+  "notesDisclaimer": "Independent matchup analysis based on linked reporting. Watch points are interpretations, not confirmed outcomes.",
+  "notes": [
+    {
+      "id": "watch-1",
+      "title": "Passing rhythm",
+      "topics": [
+        "passing rhythm",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:54:21.945Z",
+      "body": "Watch the release and the quarterback’s response when the window closes. Movement should create a second answer rather than an unnecessary scramble."
+    },
+    {
+      "id": "watch-2",
+      "title": "Perimeter blocking",
+      "topics": [
+        "perimeter blocking",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:54:21.945Z",
+      "body": "Get hands on the defender in space and keep the receiver’s lane clean. A favorable matchup still needs the first assignment finished."
+    },
+    {
+      "id": "watch-3",
+      "title": "Return operation",
+      "topics": [
+        "return operation",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:54:21.945Z",
+      "body": "Watch the first wave of blocks and the decision to bring the ball out. An explosive return is valuable only if the operation stays clean."
+    },
+    {
+      "id": "watch-4",
+      "title": "Road patience",
+      "topics": [
+        "road patience",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:54:21.945Z",
+      "body": "Do not let a recent scoring burst become a demand for an explosive on every snap. A checkdown can protect both the possession and the next call."
+    }
+  ]
+}

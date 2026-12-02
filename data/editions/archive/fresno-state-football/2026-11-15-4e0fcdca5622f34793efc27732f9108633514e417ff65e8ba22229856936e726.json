@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "teamSlug": "fresno-state-football",
+  "weekOf": "2026-11-15",
+  "publishedAt": "2026-11-18T00:55:23.308Z",
+  "issue": {
+    "season": 2026,
+    "week": 12
+  },
+  "summary": "The home preparation needs cleaner possession endings and a steadier defensive start. Preserve the return unit’s value, then make the offense earn the points that turn a chance into a result.",
+  "items": [
+    {
+      "id": "w12-title",
+      "headline": "Fresno State is eliminated from the Pac-12 title-game race",
+      "tldr": "The remaining target still needs a clean finish. Protect the possession and make the home opportunity count.",
+      "outlet": "Fresno Bee",
+      "tier": "local",
+      "url": "https://www.fresnobee.com/sports/college/mountain-west/fresno-state/bulldogs-football/article318085304.html",
+      "publishedAt": "2026-11-14T19:04:33-08:00",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "w12-texas-state",
+      "headline": "Fresno State loses to Texas State 37-35",
+      "tldr": "The late chance shows why every snap matters. The next offense needs a usable possession that survives through the finish.",
+      "outlet": "The Daily Collegian",
+      "tier": "local",
+      "url": "https://fscollegian.com/2026/11/fresno-state-football-falls-short-in-37-35-shootout-against-texas-state/",
+      "publishedAt": "2026-11-15",
+      "grade": {
+        "impact": 4,
+        "echo": 3,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "w12-luke",
+      "headline": "Rayshon Luke earns Pac-12 special teams player of the week",
+      "tldr": "Keep the return lane and ball security connected. The unit can help the offense without being asked to rescue it every series.",
+      "outlet": "Fresno State Athletics",
+      "tier": "official",
+      "url": "https://gobulldogs.com/news/2026/11/16/football-explosive-return-earns-luke-pac-12-special-teams-player-of-the-week-nod",
+      "publishedAt": "2026-11-16",
+      "grade": {
+        "impact": 3,
+        "echo": 3,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "w12-csu",
+      "headline": "Fresno State hosts Colorado State at 4:30 p.m. Pacific on The CW",
+      "tldr": "Plan for the late-afternoon home window. Watch the first defensive fit and the snap that starts the next drive.",
+      "outlet": "Fresno State Athletics",
+      "tier": "official",
+      "url": "https://gobulldogs.com/news/2026/11/16/football-bulldogs-return-home-to-host-colorado-state",
+      "publishedAt": "2026-11-16",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "w12-csu-youth",
+      "headline": "Colorado State gives young defenders larger roles",
+      "tldr": "Test the communication with routes and movement. A younger rotation still has to be beaten by a sound assignment.",
+      "outlet": "Colorado State Athletics",
+      "tier": "official",
+      "url": "https://csurams.com/news/2026/11/16/football-setting-the-stage-defense-getting-influx-of-youth",
+      "publishedAt": "2026-11-16",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    }
+  ],
+  "editorial": {
+    "lead": {
+      "headline": "Protect the chance to finish",
+      "body": "A useful drive still needs a clean snap and a decision that keeps the ball. Keep the return game working, but do not ask it to erase every defensive mistake.",
+      "noteId": "watch-1"
+    },
+    "matchup": {
+      "thesis": "Make the home possession count",
+      "question": "What matters against Colorado State?",
+      "answer": "Start with a sound run fit, then give the offense a protected first read. The final snap of a drive deserves the same attention as the opening play.",
+      "citationNoteIds": [
+        "watch-1",
+        "watch-2",
+        "watch-3",
+        "watch-4"
+      ]
+    },
+    "signals": [
+      {
+        "id": "watch-1",
+        "title": "Possession endings",
+        "summary": "Keep the scoring chance alive.",
+        "detail": "Watch the snap and the quarterback’s first decision when the offense reaches scoring range. A usable possession should not end before the kick or throw can happen.",
+        "state": "watch",
+        "prompt": "What has to improve at the end of drives?",
+        "noteId": "watch-1"
+      },
+      {
+        "id": "watch-2",
+        "title": "Defensive start",
+        "summary": "Keep the first crease closed.",
+        "detail": "Win the fit before the runner reaches the second level. The offense should not need an immediate recovery drive to stay in the game.",
+        "state": "watch",
+        "prompt": "What matters against Colorado State?",
+        "noteId": "watch-2"
+      },
+      {
+        "id": "watch-3",
+        "title": "Return operation",
+        "summary": "Preserve the lane and the ball.",
+        "detail": "Watch the first blocks and the returner’s decision. A field-position gain is useful even when it does not become another touchdown.",
+        "state": "watch",
+        "prompt": "What should the return game preserve?",
+        "noteId": "watch-3"
+      },
+      {
+        "id": "watch-4",
+        "title": "Opponent’s young defense",
+        "summary": "Test the communication without forcing the throw.",
+        "detail": "Make the defense pass off routes and movement with a clear assignment. A younger rotation is a preparation detail, not permission to assume an open receiver.",
+        "state": "watch",
+        "prompt": "What changes in Colorado State’s defense?",
+        "noteId": "watch-4"
+      }
+    ]
+  },
+  "nextGameNote": "Use the confirmed late-afternoon home window. Watch the first defensive fit and the snap that starts the next scoring opportunity.",
+  "notesDisclaimer": "Independent matchup analysis based on linked reporting. Watch points are interpretations, not confirmed outcomes.",
+  "notes": [
+    {
+      "id": "watch-1",
+      "title": "Possession endings",
+      "topics": [
+        "possession endings",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:55:23.163Z",
+      "body": "Watch the snap and the quarterback’s first decision when the offense reaches scoring range. A usable possession should not end before the kick or throw can happen."
+    },
+    {
+      "id": "watch-2",
+      "title": "Defensive start",
+      "topics": [
+        "defensive start",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:55:23.164Z",
+      "body": "Win the fit before the runner reaches the second level. The offense should not need an immediate recovery drive to stay in the game."
+    },
+    {
+      "id": "watch-3",
+      "title": "Return operation",
+      "topics": [
+        "return operation",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:55:23.164Z",
+      "body": "Watch the first blocks and the returner’s decision. A field-position gain is useful even when it does not become another touchdown."
+    },
+    {
+      "id": "watch-4",
+      "title": "Opponent’s young defense",
+      "topics": [
+        "opponent’s young defense",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:55:23.164Z",
+      "body": "Make the defense pass off routes and movement with a clear assignment. A younger rotation is a preparation detail, not permission to assume an open receiver."
+    }
+  ]
+}

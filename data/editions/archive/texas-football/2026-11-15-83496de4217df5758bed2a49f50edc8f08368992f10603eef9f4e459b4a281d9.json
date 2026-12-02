@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "teamSlug": "texas-football",
+  "weekOf": "2026-11-15",
+  "publishedAt": "2026-11-18T00:01:20.356Z",
+  "issue": {
+    "season": 2026,
+    "week": 12
+  },
+  "summary": "Interior depth and ball security deserve the attention this week. The kicking game gives Texas room to be patient; it should not become an excuse to waste possessions.",
+  "items": [
+    {
+      "id": "w12-kanu",
+      "headline": "Hero Kanu is out for the rest of the season",
+      "tldr": "Interior depth becomes a weekly issue. Watch the replacement snaps and whether the linebackers stay free to tackle.",
+      "outlet": "Burnt Orange Nation",
+      "tier": "local",
+      "url": "https://www.burntorangenation.com/texas-longhorns-football/107330/hero-kanu-bicep-surgery-texas-longhorns",
+      "publishedAt": "2026-11-16T18:29:48Z",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "w12-spetic",
+      "headline": "Gianni Spetic is 17-of-18 on field goals",
+      "tldr": "The kicking operation can support a patient offense. Reliable points matter most when the quarterback avoids giving them away.",
+      "outlet": "Burnt Orange Nation",
+      "tier": "local",
+      "url": "https://www.burntorangenation.com/texas-longhorns-football/107319/gianni-spetic-accuracy-recruitment-texas-lsu",
+      "publishedAt": "2026-11-17T14:22:23Z",
+      "grade": {
+        "impact": 4,
+        "echo": 3,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "w12-lsu",
+      "headline": "Texas beats LSU 22-21",
+      "tldr": "The comeback should not hide the need for cleaner possessions. Take the win, then fix the decisions that made it so difficult.",
+      "outlet": "Texas Athletics",
+      "tier": "official",
+      "url": "https://texaslonghorns.com/news/2026/11/14/no-8-8-6-football-rallies-for-22-21-win-at-no-24-22-14-lsu",
+      "publishedAt": "2026-11-14",
+      "grade": {
+        "impact": 4,
+        "echo": 3,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "w12-mcdonald",
+      "headline": "Jelani McDonald earns AP national player of the week",
+      "tldr": "His coverage plays changed the game. The useful follow-up is whether the defense can keep forcing punts without needing interceptions.",
+      "outlet": "Texas Athletics",
+      "tier": "official",
+      "url": "https://texaslonghorns.com/news/2026/11/17/no-8-8-6-footballs-mcdonald-sweeps-major-national-player-of-the-week-honors",
+      "publishedAt": "2026-11-17",
+      "grade": {
+        "impact": 3,
+        "echo": 3,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "w12-arkansas",
+      "headline": "Arkansas forces four turnovers against South Carolina",
+      "tldr": "Ball security belongs at the center of this preparation. Be patient against disguise and take the outlet before forcing a shot.",
+      "outlet": "Texas Longhorns On SI",
+      "tier": "local",
+      "url": "https://www.si.com/college/texas/football/texas-next-opponent-just-sent-a-warning-with-a-stunning-sec-upset",
+      "publishedAt": "2026-11-15T21:00:01Z",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 4
+      }
+    }
+  ],
+  "editorial": {
+    "lead": {
+      "headline": "Take the available play",
+      "body": "The comeback is worth enjoying. The next step is a calmer offensive game, with fewer forced throws and an interior rotation that can hold up without asking the safeties to rescue every possession.",
+      "noteId": "watch-1"
+    },
+    "matchup": {
+      "thesis": "Protect the ball before chasing the big play",
+      "question": "What matters on early downs?",
+      "answer": "Give the quarterback a clean outlet and keep the defensive tackles from getting moved off their landmarks. Short gains are useful when they avoid the turnover that changes the game.",
+      "citationNoteIds": [
+        "watch-1",
+        "watch-2",
+        "watch-3",
+        "watch-4"
+      ]
+    },
+    "signals": [
+      {
+        "id": "watch-1",
+        "title": "Early-down answers",
+        "summary": "Take the easy completion.",
+        "detail": "An outlet throw can protect both the quarterback and the possession. Watch whether Texas stays on schedule without forcing the ball into crowded coverage.",
+        "state": "watch",
+        "prompt": "What matters on early downs?",
+        "noteId": "watch-1"
+      },
+      {
+        "id": "watch-2",
+        "title": "Interior rotation",
+        "summary": "Judge the replacement snaps.",
+        "detail": "The interior needs sound leverage and fresh legs. Watch the first wave of substitutions and whether the linebackers can attack instead of sorting out blockers.",
+        "state": "watch",
+        "prompt": "How should Texas handle its interior depth?",
+        "noteId": "watch-2"
+      },
+      {
+        "id": "watch-3",
+        "title": "Clean kicking operation",
+        "summary": "Protect the reliable points.",
+        "detail": "The snap, hold and edge protection matter as much as the kick. Keep the operation clean and the offense can take points without treating every stalled drive as a crisis.",
+        "state": "watch",
+        "prompt": "What makes the kicking operation work?",
+        "noteId": "watch-3"
+      },
+      {
+        "id": "watch-4",
+        "title": "Finish on defense",
+        "summary": "Make takeaways a bonus.",
+        "detail": "Disciplined coverage and a finished tackle should be the baseline. Texas should not need another extraordinary interception day to get off the field.",
+        "state": "watch",
+        "prompt": "What should carry over on defense?",
+        "noteId": "watch-4"
+      }
+    ]
+  },
+  "nextGameNote": "Use the home finale to clean up the easy decisions: take the available throw and make Arkansas drive the field.",
+  "notesDisclaimer": "Independent matchup analysis based on linked reporting. Watch points are interpretations, not confirmed outcomes.",
+  "notes": [
+    {
+      "id": "watch-1",
+      "title": "Early-down answers",
+      "topics": [
+        "early-down answers",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:01:20.211Z",
+      "body": "An outlet throw can protect both the quarterback and the possession. Watch whether Texas stays on schedule without forcing the ball into crowded coverage."
+    },
+    {
+      "id": "watch-2",
+      "title": "Interior rotation",
+      "topics": [
+        "interior rotation",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:01:20.211Z",
+      "body": "The interior needs sound leverage and fresh legs. Watch the first wave of substitutions and whether the linebackers can attack instead of sorting out blockers."
+    },
+    {
+      "id": "watch-3",
+      "title": "Clean kicking operation",
+      "topics": [
+        "clean kicking operation",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:01:20.211Z",
+      "body": "The snap, hold and edge protection matter as much as the kick. Keep the operation clean and the offense can take points without treating every stalled drive as a crisis."
+    },
+    {
+      "id": "watch-4",
+      "title": "Finish on defense",
+      "topics": [
+        "finish on defense",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:01:20.211Z",
+      "body": "Disciplined coverage and a finished tackle should be the baseline. Texas should not need another extraordinary interception day to get off the field."
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "teamSlug": "alabama-football",
+  "weekOf": "2026-11-15",
+  "publishedAt": "2026-11-18T00:41:39.567Z",
+  "issue": {
+    "season": 2026,
+    "week": 12
+  },
+  "summary": "Quarterback health and blocking execution remain the useful tests. A reliable defensive finish gives Alabama room to clean up the offense without treating the next opponent as an automatic result.",
+  "items": [
+    {
+      "id": "w12-russell",
+      "headline": "Grubb says Keelon Russell is doing well entering Chattanooga week",
+      "tldr": "This is an encouraging update, not a reason to ignore participation. Watch protection and the quarterback’s available outlet.",
+      "outlet": "BamaCentral",
+      "tier": "local",
+      "url": "https://www.si.com/college/alabama/football/what-keelon-russells-status-is-heading-into-chattanooga-week-",
+      "publishedAt": "2026-11-16T18:01:07Z",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "w12-blocking",
+      "headline": "Grubb puts the failed direct snap on blocking execution",
+      "tldr": "The correction starts with the intended assignment. Watch the edge and the exchange between adjacent blockers.",
+      "outlet": "BamaCentral",
+      "tier": "local",
+      "url": "https://www.si.com/college/alabama/football/why-ryan-grubb-was-pissed-after-failed-third-down-direct-snap",
+      "publishedAt": "2026-11-16T18:30:00Z",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "w12-vandy",
+      "headline": "Alabama defeats Vanderbilt 21-6",
+      "tldr": "The defensive standard is worth carrying home. The offense still needs cleaner short-yardage decisions and protection.",
+      "outlet": "Alabama Athletics",
+      "tier": "official",
+      "url": "https://rolltide.com/news/2026/11/14/football-no-3-7-7-alabama-takes-down-vanderbilt-21-6",
+      "publishedAt": "2026-11-14",
+      "grade": {
+        "impact": 4,
+        "echo": 3,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "w12-mocs",
+      "headline": "Alabama-Chattanooga kicks off at 1 p.m. Central on SEC Network+",
+      "tldr": "Plan for streaming in the afternoon. The opening series should show a clear protection call and a patient passing answer.",
+      "outlet": "Chattanooga Athletics",
+      "tier": "official",
+      "url": "https://gomocs.com/news/2026/11/17/football-press-conference-tuesday-ahead-of-trip-to-alabama",
+      "publishedAt": "2026-11-17",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "w12-newkirk",
+      "headline": "Nigel Newkirk flips his 2027 commitment from Alabama to Ohio State",
+      "tldr": "This changes a future recruiting class. It has no bearing on which running backs are available for the next game.",
+      "outlet": "Eleven Warriors",
+      "tier": "local",
+      "url": "https://www.elevenwarriors.com/ohio-state-football-recruiting/2026/11/165475/ohio-state-adds-second-running-back-to-2027-class-flipping-four-star-nigel-newkirk-from-alabama",
+      "publishedAt": "2026-11-15",
+      "grade": {
+        "impact": 3,
+        "echo": 1,
+        "freshness": 4
+      }
+    }
+  ],
+  "editorial": {
+    "lead": {
+      "headline": "Make the blocking match the call",
+      "body": "The offensive plan needs the right block at the right time. Keep the quarterback protected and judge the short-yardage package by execution, not by how clever it looked on the drawing board.",
+      "noteId": "watch-1"
+    },
+    "matchup": {
+      "thesis": "Protect the quarterback and execute the intended block",
+      "question": "What matters at right tackle?",
+      "answer": "Watch the tackle’s first step, the exchange with the guard and the edge the tight end owns. The call only works when the blockers agree on the job.",
+      "citationNoteIds": [
+        "watch-1",
+        "watch-2",
+        "watch-3",
+        "watch-4"
+      ]
+    },
+    "signals": [
+      {
+        "id": "watch-1",
+        "title": "Right tackle",
+        "summary": "Keep the edge assignment clear.",
+        "detail": "Watch the first step and the handoff with the guard against movement. Protection needs a shared answer before the quarterback looks downfield.",
+        "state": "watch",
+        "prompt": "What matters at right tackle?",
+        "noteId": "watch-1"
+      },
+      {
+        "id": "watch-2",
+        "title": "Quarterback health",
+        "summary": "Keep the latest status in view.",
+        "detail": "Encouraging progress should still be checked against participation. The passing plan needs an outlet that keeps unnecessary hits off the quarterback.",
+        "state": "watch",
+        "prompt": "What is known about Russell’s status?",
+        "noteId": "watch-2"
+      },
+      {
+        "id": "watch-3",
+        "title": "Short-yardage execution",
+        "summary": "Block the call that was made.",
+        "detail": "Watch whether the front reaches the intended defender and the edge gets accounted for. A new package cannot compensate for a missed assignment.",
+        "state": "watch",
+        "prompt": "Why did the direct-snap play fail?",
+        "noteId": "watch-3"
+      },
+      {
+        "id": "watch-4",
+        "title": "Defensive finish",
+        "summary": "Carry the down-to-down standard home.",
+        "detail": "Win the fit and finish the tackle before looking for a takeaway. The next offense should have to earn its way through a complete drive.",
+        "state": "watch",
+        "prompt": "What should the defense preserve?",
+        "noteId": "watch-4"
+      }
+    ]
+  },
+  "nextGameNote": "Plan for the afternoon streaming window. Watch the opening protection and the blocking assignment on the first short-yardage call.",
+  "notesDisclaimer": "Independent matchup analysis based on linked reporting. Watch points are interpretations, not confirmed outcomes.",
+  "notes": [
+    {
+      "id": "watch-1",
+      "title": "Right tackle",
+      "topics": [
+        "right tackle",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:41:39.424Z",
+      "body": "Watch the first step and the handoff with the guard against movement. Protection needs a shared answer before the quarterback looks downfield."
+    },
+    {
+      "id": "watch-2",
+      "title": "Quarterback health",
+      "topics": [
+        "quarterback health",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:41:39.425Z",
+      "body": "Encouraging progress should still be checked against participation. The passing plan needs an outlet that keeps unnecessary hits off the quarterback."
+    },
+    {
+      "id": "watch-3",
+      "title": "Short-yardage execution",
+      "topics": [
+        "short-yardage execution",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:41:39.425Z",
+      "body": "Watch whether the front reaches the intended defender and the edge gets accounted for. A new package cannot compensate for a missed assignment."
+    },
+    {
+      "id": "watch-4",
+      "title": "Defensive finish",
+      "topics": [
+        "defensive finish",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:41:39.425Z",
+      "body": "Win the fit and finish the tackle before looking for a takeaway. The next offense should have to earn its way through a complete drive."
+    }
+  ]
+}

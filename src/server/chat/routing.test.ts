@@ -3,6 +3,7 @@ import { describe, expect, it } from "vitest";
 import { defaultTeamConfig, teamConfigs, enabledTeamSlugs } from "@/config/team";
 import { collectSourceDocuments } from "@/server/ingest/pipeline";
 import { retrieveSourceChunks } from "@/server/rag/retrieve";
+import { getNextGame } from "@/server/schedule/schedule";
 import { promotedNoteFor, selectAnswerStrategy, isRankingFactQuestion } from "./routing";
 
 async function route(question: string, teamSlug = defaultTeamConfig.slug) {
@@ -146,17 +147,17 @@ describe("selectAnswerStrategy", () => {
     });
   });
 
-  // Guards the "composer-first" claim against drift: the UI promotes these
-  // prompts, so if one of them silently starts escalating, the product is
-  // paying for its own front page.
-  it.each(enabledTeamSlugs)("serves every promoted prompt for %s from the composer", async (slug) => {
+  // Promoted prompts use the composer when the facts it needs are available.
+  // The next-opponent prompt can require research between scheduled games.
+  it.each(enabledTeamSlugs)("routes promoted prompts for %s based on confirmed facts", async (slug) => {
     const team = teamConfigs[slug];
 
     for (const prompt of team.suggestedPrompts) {
       const strategy = await route(prompt, slug);
+      const awaitsOpponent = prompt === `Who does ${team.shortName} play next?` && !getNextGame(slug);
 
       expect(strategy, `suggested prompt escalated: "${prompt}"`).toMatchObject({
-        strategy: "composer",
+        strategy: awaitsOpponent ? "escalate" : "composer",
       });
     }
   });

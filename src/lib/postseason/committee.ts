@@ -17,7 +17,7 @@ export const committeeRankingSchema = z.object({
     record: z.string().regex(/^\d{1,2}-\d{1,2}$/),
   })).length(25),
   provenance: z.object({
-    provider: z.literal("espn"), sourceUrl: z.url(), retrievedAt: z.iso.datetime({ offset: true }),
+    provider: z.enum(["espn", "published-table"]), sourceUrl: z.url(), retrievedAt: z.iso.datetime({ offset: true }),
     verifiedUrl: z.url(), throughDate: z.iso.date(),
   }),
 }).superRefine((ranking, ctx) => {

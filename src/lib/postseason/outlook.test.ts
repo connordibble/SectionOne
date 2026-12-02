@@ -105,6 +105,13 @@ describe("bowl eligibility", () => {
   it("reports a schedule longer than the rule covers as unknown rather than guessing", () => {
     expect(bowlOutlook(schedule(games(6, 0, 7)), season.bowls).state).toBe("unknown");
   });
+
+  it("keeps a conference title game on the schedule without counting it toward bowl eligibility", () => {
+    const withTitleGame = schedule(games(10, 2, 1));
+    withTitleGame.games[12].phase = "conference-championship";
+    expect(seasonRecord(withTitleGame).remainingGames).toBe(1);
+    expect(bowlOutlook(withTitleGame, season.bowls)).toMatchObject({ state: "eligible", countedWins: 10, gamesLeft: 0 });
+  });
 });
 
 describe("playoff outlook and the bowl fallback", () => {

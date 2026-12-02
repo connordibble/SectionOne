@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "teamSlug": "kansas-football",
+  "weekOf": "2026-11-15",
+  "publishedAt": "2026-11-18T00:34:08.758Z",
+  "issue": {
+    "season": 2026,
+    "week": 12
+  },
+  "summary": "Backfield workload is the immediate preparation issue. Preserve the blocking and receiving options that can help the available runners, while watching an opponent with its own unsettled backfield.",
+  "items": [
+    {
+      "id": "w12-belcher",
+      "headline": "Chase Belcher scores two rushing touchdowns against West Virginia",
+      "tldr": "The replacement workload matters beyond the scoring line. Watch how the available backs share carries and protection.",
+      "outlet": "KUSports.com",
+      "tier": "local",
+      "url": "https://www2.kusports.com/sports/college/football/2026/nov/14/belcher-cummings-coleman-chip-in-4-touchdowns-for-running-back-needy-jayhawks/",
+      "publishedAt": "2026-11-14",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "w12-kubecka",
+      "headline": "Keaton Kubecka’s receiving role grows for Kansas",
+      "tldr": "An additional receiving answer can help the offense stay patient. Watch the separation and the timing of the throw.",
+      "outlet": "KUSports.com",
+      "tier": "local",
+      "url": "https://www2.kusports.com/sports/college/football/2026/nov/12/kubecka-showing-up-for-jayhawks-as-fourth-year-progresses/",
+      "publishedAt": "2026-11-12",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 3
+      }
+    },
+    {
+      "id": "w12-harris",
+      "headline": "Leroy Harris III earns Big 12 defensive player of the week",
+      "tldr": "The useful carryover is disruption that finishes the play. Recognition does not guarantee another easy day at the line.",
+      "outlet": "Kansas Athletics",
+      "tier": "official",
+      "url": "https://kuathletics.com/news/2026/11/16/football-leroy-harris-iii-named-big-12-defensive-player-of-the-week-defensive-line-earns-big-12-honors",
+      "publishedAt": "2026-11-16",
+      "grade": {
+        "impact": 3,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "w12-byu-window",
+      "headline": "Kansas hosts BYU at 11 a.m. Central on ABC",
+      "tldr": "Plan for the morning Senior Day window. The opening rotation will show how Kansas intends to manage the backfield work.",
+      "outlet": "Kansas Athletics",
+      "tier": "official",
+      "url": "https://kuathletics.com/news/2026/11/16/football-jayhawks-welcome-no-12-byu-to-lawrence-for-senior-day",
+      "publishedAt": "2026-11-16",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "w12-edwards",
+      "headline": "Leipold leaves Dylan Edwards’s BYU status unsettled",
+      "tldr": "The backfield needs a contingency. Further evaluation does not establish a return date or a final decision for Saturday.",
+      "outlet": "Kansas Jayhawks On SI",
+      "tier": "local",
+      "url": "https://www.si.com/college/kansas/football/kansas-hc-lance-leipold-updates-dylan-edwards-injury-status-before-byu-matchup",
+      "publishedAt": "2026-11-17T21:14:37Z",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    }
+  ],
+  "editorial": {
+    "lead": {
+      "headline": "Make the available backfield work",
+      "body": "Keep the workload clear and let the blocking do its share. The offense should not need a returning player to be assumed healthy before it has a useful early-down plan.",
+      "noteId": "watch-1"
+    },
+    "matchup": {
+      "thesis": "Win the assignment before counting the carries",
+      "question": "What matters about backfield workload?",
+      "answer": "Watch who handles protection, who gets the early carries and whether the blockers create a clean read. A committee works when the roles are clear.",
+      "citationNoteIds": [
+        "watch-1",
+        "watch-2",
+        "watch-3",
+        "watch-4"
+      ]
+    },
+    "signals": [
+      {
+        "id": "watch-1",
+        "title": "Backfield workload",
+        "summary": "Prepare for the available runners.",
+        "detail": "Do not treat the latest injury as a settled return date. Watch how the staff divides carries and pass protection without overloading a single replacement.",
+        "state": "watch",
+        "prompt": "What matters about backfield workload?",
+        "noteId": "watch-1"
+      },
+      {
+        "id": "watch-2",
+        "title": "Receiving options",
+        "summary": "Keep a second answer available.",
+        "detail": "A receiver who finds space can take pressure off a thin running-back room. Watch the route spacing when the defense squeezes the box.",
+        "state": "watch",
+        "prompt": "How can the receivers support the backfield?",
+        "noteId": "watch-2"
+      },
+      {
+        "id": "watch-3",
+        "title": "Defensive front",
+        "summary": "Carry the disruption forward.",
+        "detail": "Winning the first block should lead to a finished tackle. Watch whether the front creates difficult passing downs without opening an escape lane.",
+        "state": "watch",
+        "prompt": "What should carry over from the defensive front?",
+        "noteId": "watch-3"
+      },
+      {
+        "id": "watch-4",
+        "title": "Opponent backfield",
+        "summary": "Separate health from the depth chart.",
+        "detail": "Prepare for the quarterback’s legs and the available backs. A name staying on a depth chart should not be treated as a medical update.",
+        "state": "watch",
+        "prompt": "What should Kansas watch against BYU?",
+        "noteId": "watch-4"
+      }
+    ]
+  },
+  "nextGameNote": "Use the confirmed morning home window for planning. On the field, watch the first backfield rotation and how the offense protects its passer.",
+  "notesDisclaimer": "Independent matchup analysis based on linked reporting. Watch points are interpretations, not confirmed outcomes.",
+  "notes": [
+    {
+      "id": "watch-1",
+      "title": "Backfield workload",
+      "topics": [
+        "backfield workload",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:34:08.612Z",
+      "body": "Do not treat the latest injury as a settled return date. Watch how the staff divides carries and pass protection without overloading a single replacement."
+    },
+    {
+      "id": "watch-2",
+      "title": "Receiving options",
+      "topics": [
+        "receiving options",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:34:08.613Z",
+      "body": "A receiver who finds space can take pressure off a thin running-back room. Watch the route spacing when the defense squeezes the box."
+    },
+    {
+      "id": "watch-3",
+      "title": "Defensive front",
+      "topics": [
+        "defensive front",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:34:08.613Z",
+      "body": "Winning the first block should lead to a finished tackle. Watch whether the front creates difficult passing downs without opening an escape lane."
+    },
+    {
+      "id": "watch-4",
+      "title": "Opponent backfield",
+      "topics": [
+        "opponent backfield",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:34:08.613Z",
+      "body": "Prepare for the quarterback’s legs and the available backs. A name staying on a depth chart should not be treated as a medical update."
+    }
+  ]
+}

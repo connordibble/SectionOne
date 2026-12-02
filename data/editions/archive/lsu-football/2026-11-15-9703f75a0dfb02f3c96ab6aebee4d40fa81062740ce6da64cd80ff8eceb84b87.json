@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "teamSlug": "lsu-football",
+  "weekOf": "2026-11-15",
+  "publishedAt": "2026-11-18T00:41:38.476Z",
+  "issue": {
+    "season": 2026,
+    "week": 12
+  },
+  "summary": "The response starts with the quarterback’s decisions and the defense’s final assignment. The road preparation also needs to account for more than one opposing quarterback package.",
+  "items": [
+    {
+      "id": "w12-leavitt",
+      "headline": "Kiffin faults Sam Leavitt’s decisions against Texas",
+      "tldr": "The next preparation needs a protected outlet and better judgment. Avoid turning every difficult look into a forced throw.",
+      "outlet": "WBRZ",
+      "tier": "local",
+      "url": "https://www.wbrz.com/news/ahead-of-tennessee-game-kiffin-calls-lsu-s-most-recent-loss-against-texas-a-nightmare-/",
+      "publishedAt": "2026-11-16",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "w12-finishing",
+      "headline": "Finishing games remains the center of Kiffin’s LSU response",
+      "tldr": "The useful change would be assignment clarity in the closing series. Frustration alone will not cover the next receiver.",
+      "outlet": "Shreveport-Bossier Journal",
+      "tier": "local",
+      "url": "https://shreveportbossierjournal.com/2026/11/17/lsus-bitter-end-vs-longhorns-has-kiffin-restless/",
+      "publishedAt": "2026-11-17T11:48:04Z",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "w12-texas",
+      "headline": "LSU loses to Texas 22-21",
+      "tldr": "The final possession matters, but so do the earlier chances. Protect the ball and make the defense earn the next stop.",
+      "outlet": "LSU Athletics",
+      "tier": "official",
+      "url": "https://lsusports.net/news/2026/11/14/late-touchdown-lifts-no-6-texas-over-lsu-22-21",
+      "publishedAt": "2026-11-14",
+      "grade": {
+        "impact": 4,
+        "echo": 3,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "w12-tennessee-qb",
+      "headline": "Heupel continues to monitor George MacIntyre’s progress",
+      "tldr": "Keep both quarterback styles in the preparation. An encouraging health comment is not a settled starting announcement.",
+      "outlet": "Tennessee Athletics",
+      "tier": "official",
+      "url": "https://utsports.com/news/2026/11/16/football-mental-and-physical-toughness-on-full-display-as-8-vols-prepare-for-pivotal-matchup-against-21-lsu",
+      "publishedAt": "2026-11-16",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "w12-ap",
+      "headline": "LSU moves into the AP poll’s receiving-votes group",
+      "tldr": "The poll position is a consequence of the results. The next useful response is cleaner football on the road.",
+      "outlet": "LSU Athletics",
+      "tier": "official",
+      "url": "https://lsusports.net/news/2026/11/15/nov-15-17-2026-football-national-rankings",
+      "publishedAt": "2026-11-15T18:26:10Z",
+      "grade": {
+        "impact": 3,
+        "echo": 3,
+        "freshness": 5
+      }
+    }
+  ],
+  "editorial": {
+    "lead": {
+      "headline": "Finish the decision and the assignment",
+      "body": "A late lead needs the same precision as an opening drive. Protect the passer, take the available throw and make sure motion does not leave the final coverage assignment unresolved.",
+      "noteId": "watch-1"
+    },
+    "matchup": {
+      "thesis": "Keep the pocket useful and the coverage clear",
+      "question": "What matters up front?",
+      "answer": "The protection should give the quarterback a decision he can make on time. Defensively, contain the running option without abandoning the receiver behind it.",
+      "citationNoteIds": [
+        "watch-1",
+        "watch-2",
+        "watch-3",
+        "watch-4"
+      ]
+    },
+    "signals": [
+      {
+        "id": "watch-1",
+        "title": "Pass protection",
+        "summary": "Create time for the right decision.",
+        "detail": "Watch whether the quarterback has an outlet before the edge pressure arrives. A protected throw still has to be the correct throw.",
+        "state": "watch",
+        "prompt": "What matters up front?",
+        "noteId": "watch-1"
+      },
+      {
+        "id": "watch-2",
+        "title": "Quarterback judgment",
+        "summary": "Do not force the crowded window.",
+        "detail": "Take the coverage seriously and protect the possession. A difficult throw should be a choice the offense earns, not the default response to pressure.",
+        "state": "watch",
+        "prompt": "What should Leavitt change?",
+        "noteId": "watch-2"
+      },
+      {
+        "id": "watch-3",
+        "title": "Final-play communication",
+        "summary": "Finish the coverage handoff.",
+        "detail": "Follow the receiver through motion and make the responsibility explicit. A late lead does not reduce the need to communicate before the snap.",
+        "state": "watch",
+        "prompt": "What has to improve late in games?",
+        "noteId": "watch-3"
+      },
+      {
+        "id": "watch-4",
+        "title": "Opponent packages",
+        "summary": "Prepare for the passing and running options.",
+        "detail": "Treat the opposing quarterback choice as unresolved. Watch the run fit when the package changes, without giving up a free target outside.",
+        "state": "watch",
+        "prompt": "What should LSU prepare for at Tennessee?",
+        "noteId": "watch-4"
+      }
+    ]
+  },
+  "nextGameNote": "Use the confirmed afternoon road window, then watch the first pressure answer and the communication when a receiver moves across the formation.",
+  "notesDisclaimer": "Independent matchup analysis based on linked reporting. Watch points are interpretations, not confirmed outcomes.",
+  "notes": [
+    {
+      "id": "watch-1",
+      "title": "Pass protection",
+      "topics": [
+        "pass protection",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:41:38.332Z",
+      "body": "Watch whether the quarterback has an outlet before the edge pressure arrives. A protected throw still has to be the correct throw."
+    },
+    {
+      "id": "watch-2",
+      "title": "Quarterback judgment",
+      "topics": [
+        "quarterback judgment",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:41:38.332Z",
+      "body": "Take the coverage seriously and protect the possession. A difficult throw should be a choice the offense earns, not the default response to pressure."
+    },
+    {
+      "id": "watch-3",
+      "title": "Final-play communication",
+      "topics": [
+        "final-play communication",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:41:38.332Z",
+      "body": "Follow the receiver through motion and make the responsibility explicit. A late lead does not reduce the need to communicate before the snap."
+    },
+    {
+      "id": "watch-4",
+      "title": "Opponent packages",
+      "topics": [
+        "opponent packages",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:41:38.332Z",
+      "body": "Treat the opposing quarterback choice as unresolved. Watch the run fit when the package changes, without giving up a free target outside."
+    }
+  ]
+}

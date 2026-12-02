@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "teamSlug": "utah-state-football",
+  "weekOf": "2026-11-15",
+  "publishedAt": "2026-11-18T00:47:58.998Z",
+  "issue": {
+    "season": 2026,
+    "week": 12
+  },
+  "summary": "Offensive balance and road execution are the immediate priorities. The next defense also needs a plan for a receiving threat who can punish a coverage lapse.",
+  "items": [
+    {
+      "id": "w12-sdsu",
+      "headline": "Utah State loses to San Diego State 30-13",
+      "tldr": "The offense needs a response after its opening possession. Watch the next protection call and the run that keeps a series manageable.",
+      "outlet": "Utah State Athletics",
+      "tier": "official",
+      "url": "https://utahstateaggies.com/news/2026/11/15/aggie-football-falls-on-the-road-to-san-diego-state-30-13.aspx",
+      "publishedAt": "2026-11-15",
+      "grade": {
+        "impact": 4,
+        "echo": 3,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "w12-oregon-window",
+      "headline": "Utah State visits Oregon State at 8:30 p.m. Mountain on CBS Sports Network",
+      "tldr": "Plan for the late road window. The first series should show a clear protection answer and an efficient running option.",
+      "outlet": "Utah State Athletics",
+      "tier": "official",
+      "url": "https://utahstateaggies.com/news/2026/11/16/utah-state-football-continues-road-swing-at-oregon-state-on-saturday.aspx",
+      "publishedAt": "2026-11-16",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "w12-bowl",
+      "headline": "Mendenhall says Utah State needs two wins to keep playing",
+      "tldr": "The remaining margin is gone. The next preparation needs repeatable possessions rather than hoping a late recovery will be enough.",
+      "outlet": "Deseret News",
+      "tier": "local",
+      "url": "https://www.deseret.com/sports/2026/11/15/utah-states-hopes-for-a-pac-12-title-game-berth-dashed-in-loss-to-san-diego-state/",
+      "publishedAt": "2026-11-15T07:04:07.281Z",
+      "grade": {
+        "impact": 5,
+        "echo": 3,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "w12-road",
+      "headline": "Utah State is 0-5 away from home this season",
+      "tldr": "The road problem needs an execution answer. Judge the next block, throw and tackle before reaching for a travel explanation.",
+      "outlet": "KSL Sports",
+      "tier": "local",
+      "url": "https://sports.ksl.com/ncaa/utah-state/san-diego-state-postgame/578987?show=comments",
+      "publishedAt": "2026-11-15",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "w12-legree",
+      "headline": "Oregon State’s Jesse Legree leads the nation in receiving yards",
+      "tldr": "The coverage plan needs to know where the main threat lines up. Keep the help available and make the first tackle count.",
+      "outlet": "Oregon State Athletics",
+      "tier": "official",
+      "url": "https://osubeavers.com/news/2026/11/16/football-jesse-legree-named-semifinalist-for-the-biletnikoff-award",
+      "publishedAt": "2026-11-16",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    }
+  ],
+  "editorial": {
+    "lead": {
+      "headline": "Make the next drive repeatable",
+      "body": "An opening score is useful only if the offense can keep finding manageable downs. Preserve the running option, take the available throw and make the defense finish its fits without depending on a takeaway.",
+      "noteId": "watch-1"
+    },
+    "matchup": {
+      "thesis": "Balance the offense and protect the coverage",
+      "question": "What matters at Oregon State?",
+      "answer": "Stay ahead of the down-and-distance problem on offense. Defensively, keep help connected to the coverage and finish the tackle before a catch becomes an explosive gain.",
+      "citationNoteIds": [
+        "watch-1",
+        "watch-2",
+        "watch-3",
+        "watch-4"
+      ]
+    },
+    "signals": [
+      {
+        "id": "watch-1",
+        "title": "Offensive balance",
+        "summary": "Keep a useful run available.",
+        "detail": "Watch whether the blockers create a lane and the back can stay on schedule. Passing out of necessity makes every protection error harder to survive.",
+        "state": "watch",
+        "prompt": "Why does offensive balance matter?",
+        "noteId": "watch-1"
+      },
+      {
+        "id": "watch-2",
+        "title": "Road execution",
+        "summary": "Make the ordinary assignment reliable.",
+        "detail": "Finish the first block and take the clear throwing window. The travel explanation should not replace an honest look at execution.",
+        "state": "watch",
+        "prompt": "What has to change on the road?",
+        "noteId": "watch-2"
+      },
+      {
+        "id": "watch-3",
+        "title": "Coverage help",
+        "summary": "Know where the receiving threat is.",
+        "detail": "Keep the safety help and underneath leverage connected. Do not leave a favorable matchup for the offense simply because the formation shifts.",
+        "state": "watch",
+        "prompt": "What matters at Oregon State?",
+        "noteId": "watch-3"
+      },
+      {
+        "id": "watch-4",
+        "title": "Run-defense response",
+        "summary": "Finish the fit and the tackle.",
+        "detail": "Keep the interior from getting displaced and close the cutback lane. A sound call needs a tackle that ends the carry.",
+        "state": "watch",
+        "prompt": "What should the run defense correct?",
+        "noteId": "watch-4"
+      }
+    ]
+  },
+  "nextGameNote": "Use the confirmed late road window for planning. The opening drive needs a repeatable run and a pass the protection can support.",
+  "notesDisclaimer": "Independent matchup analysis based on linked reporting. Watch points are interpretations, not confirmed outcomes.",
+  "notes": [
+    {
+      "id": "watch-1",
+      "title": "Offensive balance",
+      "topics": [
+        "offensive balance",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:47:58.853Z",
+      "body": "Watch whether the blockers create a lane and the back can stay on schedule. Passing out of necessity makes every protection error harder to survive."
+    },
+    {
+      "id": "watch-2",
+      "title": "Road execution",
+      "topics": [
+        "road execution",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:47:58.854Z",
+      "body": "Finish the first block and take the clear throwing window. The travel explanation should not replace an honest look at execution."
+    },
+    {
+      "id": "watch-3",
+      "title": "Coverage help",
+      "topics": [
+        "coverage help",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:47:58.854Z",
+      "body": "Keep the safety help and underneath leverage connected. Do not leave a favorable matchup for the offense simply because the formation shifts."
+    },
+    {
+      "id": "watch-4",
+      "title": "Run-defense response",
+      "topics": [
+        "run-defense response",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:47:58.854Z",
+      "body": "Keep the interior from getting displaced and close the cutback lane. A sound call needs a tackle that ends the carry."
+    }
+  ]
+}

@@ -20,7 +20,7 @@ export const pollWeekSchema = z.object({
   polls: z.array(pollSchema).min(1),
   pending: z.array(z.object({ id: z.string(), name: z.string(), expectedAt: date, expectedLabel: z.string() })),
   provenance: z.object({
-    provider: z.literal("espn"), sourceUrl: z.url(), retrievedAt: z.iso.datetime({ offset: true }),
+    provider: z.enum(["espn", "published-table"]), sourceUrl: z.url(), retrievedAt: z.iso.datetime({ offset: true }),
     verifiedUrl: z.url(), throughDate: z.iso.date(),
   }).optional(),
 });

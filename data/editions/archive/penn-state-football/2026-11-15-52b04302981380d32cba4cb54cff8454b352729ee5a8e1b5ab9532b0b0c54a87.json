@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "teamSlug": "penn-state-football",
+  "weekOf": "2026-11-15",
+  "publishedAt": "2026-11-18T00:25:04.707Z",
+  "issue": {
+    "season": 2026,
+    "week": 12
+  },
+  "summary": "Backfield availability is the immediate question. Preserve the offense’s patience and blocking progress without assuming the same runner will handle the next workload.",
+  "items": [
+    {
+      "id": "w12-hansen",
+      "headline": "Matt Campbell calls Carson Hansen questionable for Rutgers",
+      "tldr": "The rotation needs a contingency plan. Watch carries and pass protection without treating an optimistic recovery timeline as clearance.",
+      "outlet": "Penn State Athletics",
+      "tier": "official",
+      "url": "https://gopsusports.com/news/2026/11/17/weekly-press-conference-transcript-head-coach-matt-campbell-rutgers",
+      "publishedAt": "2026-11-17T19:05:00Z",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "w12-brahmer",
+      "headline": "Benjamin Brahmer plans to return to Penn State in 2027",
+      "tldr": "This is a stated plan for next year. It gives the future offense a familiar target without settling every roster decision.",
+      "outlet": "Onward State",
+      "tier": "local",
+      "url": "https://onwardstate.com/2026/11/17/penn-state-football-tight-end-benjamin-brahmer-plans-to-return-in-2027/",
+      "publishedAt": "2026-11-17",
+      "grade": {
+        "impact": 3,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "w12-becht",
+      "headline": "Rocco Becht’s patient passing helps Penn State’s recovery",
+      "tldr": "The useful lesson is the decision, not the streak alone. Let the rushing attack help and deliver the throw the coverage allows.",
+      "outlet": "Onward State",
+      "tier": "local",
+      "url": "https://onwardstate.com/2026/11/17/penn-state-football-quarterback-rocco-becht-rewrites-his-nittany-lion-story-with-three-game-win-streak/",
+      "publishedAt": "2026-11-17",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "w12-blocking",
+      "headline": "Penn State’s blocking progress is showing up in the rushing attack",
+      "tldr": "Judge the front by the lanes it creates. Recent production does not establish who will be available for the next game.",
+      "outlet": "StateCollege.com",
+      "tier": "local",
+      "url": "https://www.statecollege.com/articles/penn-state-football/penn-states-carson-hansen-is-on-a-giant-running-streak/",
+      "publishedAt": "2026-11-15T05:33:35Z",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "w12-minnesota",
+      "headline": "Penn State defeats Minnesota 42-14",
+      "tldr": "The result gives the home finale a platform. The next test is sustaining execution after halftime and through a changing backfield.",
+      "outlet": "Penn State Athletics",
+      "tier": "official",
+      "url": "https://gopsusports.com/news/2026/11/14/penn-state-football-wins-third-straight-game-with-42-14-win-over-minnesota",
+      "publishedAt": "2026-11-15T04:04:44Z",
+      "grade": {
+        "impact": 4,
+        "echo": 3,
+        "freshness": 4
+      }
+    }
+  ],
+  "editorial": {
+    "lead": {
+      "headline": "Keep the run game working",
+      "body": "The blocking should travel from one back to the next. A patient quarterback and a clear rotation can preserve the offense’s recent direction while availability gets sorted out.",
+      "noteId": "watch-1"
+    },
+    "matchup": {
+      "thesis": "Make the blocking independent of the runner",
+      "question": "What matters in the backfield this week?",
+      "answer": "Watch whether the available backs hit the intended gap and protect the passer. The offense needs a reliable assignment more than a promise about who will be healthy.",
+      "citationNoteIds": [
+        "watch-1",
+        "watch-2",
+        "watch-3",
+        "watch-4"
+      ]
+    },
+    "signals": [
+      {
+        "id": "watch-1",
+        "title": "Backfield availability",
+        "summary": "Wait for a firm status.",
+        "detail": "Treat the lead back’s participation as unresolved. Watch how the staff divides the work and whether the replacements handle protection as well as carries.",
+        "state": "watch",
+        "prompt": "What matters in the backfield this week?",
+        "noteId": "watch-1"
+      },
+      {
+        "id": "watch-2",
+        "title": "Patient quarterback play",
+        "summary": "Keep using the whole offense.",
+        "detail": "The quarterback should take the available throw and let the run game create favorable downs. A covered shot is still a covered shot.",
+        "state": "watch",
+        "prompt": "What should Becht keep doing?",
+        "noteId": "watch-2"
+      },
+      {
+        "id": "watch-3",
+        "title": "Line-of-scrimmage progress",
+        "summary": "Keep the combination blocks clean.",
+        "detail": "Watch the movement at the point of attack and the release to the linebacker. The useful progress is a repeatable lane, whoever carries the ball.",
+        "state": "watch",
+        "prompt": "Why has the rushing attack improved?",
+        "noteId": "watch-3"
+      },
+      {
+        "id": "watch-4",
+        "title": "Play through halftime",
+        "summary": "Measure the response after the break.",
+        "detail": "Do not let an early lead become the standard for the rest of the game. Watch whether both units execute the next assignment with the same urgency.",
+        "state": "watch",
+        "prompt": "What still needs a complete-game response?",
+        "noteId": "watch-4"
+      }
+    ]
+  },
+  "nextGameNote": "The home finale needs clear backfield roles and a complete game. Keep watching the response after halftime, even if the opening possessions go well.",
+  "notesDisclaimer": "Independent matchup analysis based on linked reporting. Watch points are interpretations, not confirmed outcomes.",
+  "notes": [
+    {
+      "id": "watch-1",
+      "title": "Backfield availability",
+      "topics": [
+        "backfield availability",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:25:04.563Z",
+      "body": "Treat the lead back’s participation as unresolved. Watch how the staff divides the work and whether the replacements handle protection as well as carries."
+    },
+    {
+      "id": "watch-2",
+      "title": "Patient quarterback play",
+      "topics": [
+        "patient quarterback play",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:25:04.564Z",
+      "body": "The quarterback should take the available throw and let the run game create favorable downs. A covered shot is still a covered shot."
+    },
+    {
+      "id": "watch-3",
+      "title": "Line-of-scrimmage progress",
+      "topics": [
+        "line-of-scrimmage progress",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:25:04.564Z",
+      "body": "Watch the movement at the point of attack and the release to the linebacker. The useful progress is a repeatable lane, whoever carries the ball."
+    },
+    {
+      "id": "watch-4",
+      "title": "Play through halftime",
+      "topics": [
+        "play through halftime",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:25:04.564Z",
+      "body": "Do not let an early lead become the standard for the rest of the game. Watch whether both units execute the next assignment with the same urgency."
+    }
+  ]
+}

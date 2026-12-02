@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "teamSlug": "indiana-football",
+  "weekOf": "2026-11-15",
+  "publishedAt": "2026-11-18T00:34:09.844Z",
+  "issue": {
+    "season": 2026,
+    "week": 12
+  },
+  "summary": "Right-guard continuity and quarterback decisions lead the road preparation. The defense also needs a disciplined answer when the opposing quarterback turns a covered pass into a run.",
+  "items": [
+    {
+      "id": "w12-brunner",
+      "headline": "Joe Brunner will miss the rest of the season with a torn ACL",
+      "tldr": "The replacement needs dependable communication beside him. Watch the first exchange against defensive movement.",
+      "outlet": "The Daily Hoosier",
+      "tier": "local",
+      "url": "https://www.thedailyhoosier.com/iu-footballs-joe-brunner-to-miss-rest-of-season-with-torn-acl/",
+      "publishedAt": "2026-11-16T13:47:13-05:00",
+      "grade": {
+        "impact": 5,
+        "echo": 3,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "w12-wilson",
+      "headline": "Grant Wilson throws for 305 yards against USC",
+      "tldr": "The productive throws are worth carrying forward. The next game still calls for patience when the first target is covered.",
+      "outlet": "Indiana Daily Student",
+      "tier": "local",
+      "url": "https://www.idsnews.com/article/2026/11/indiana-football-grant-wilson-start-quarterback-usc-iu-bloomington",
+      "publishedAt": "2026-11-14",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "w12-savage",
+      "headline": "Jacob Savage leads Indiana with 13 tackles against USC",
+      "tldr": "The defensive work has to survive the next assignment. Watch the fit and coverage responsibility before judging the tackle total.",
+      "outlet": "Indiana Daily Student",
+      "tier": "local",
+      "url": "https://www.idsnews.com/article/2026/11/indiana-football-secondary-linebackers-win-usc-iu-bloomington",
+      "publishedAt": "2026-11-17",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "w12-usc",
+      "headline": "Indiana defeats USC 27-13",
+      "tldr": "The road follow-up needs the same defensive finish and fewer wasted offensive chances. A win does not settle every assignment.",
+      "outlet": "Indiana Athletics",
+      "tier": "official",
+      "url": "https://iuhoosiers.com/news/2026/11/14/football-ranked-win-at-the-rock-PETE",
+      "publishedAt": "2026-11-14",
+      "grade": {
+        "impact": 4,
+        "echo": 3,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "w12-washington",
+      "headline": "Cignetti makes quarterback containment a priority for Washington",
+      "tldr": "Watch the edge when a covered pass becomes a scramble. The defense cannot let a good coverage down turn into an easy run.",
+      "outlet": "Indiana Athletics",
+      "tier": "official",
+      "url": "https://iuhoosiers.com/news/2026/11/16/football-media-monday-at-washington",
+      "publishedAt": "2026-11-16",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    }
+  ],
+  "editorial": {
+    "lead": {
+      "headline": "Make the next assignment clean",
+      "body": "A replacement on the offensive line needs a clear partner and a clear call. Keep the passing decisions patient and make the defense finish the play when the quarterback leaves the pocket.",
+      "noteId": "watch-1"
+    },
+    "matchup": {
+      "thesis": "Keep the pocket sound and the edges contained",
+      "question": "What matters before the Washington trip?",
+      "answer": "Avoid the free pressure on offense and the free scramble on defense. Both ask for the same discipline: know the assignment before chasing the big play.",
+      "citationNoteIds": [
+        "watch-1",
+        "watch-2",
+        "watch-3",
+        "watch-4"
+      ]
+    },
+    "signals": [
+      {
+        "id": "watch-1",
+        "title": "Right-guard continuity",
+        "summary": "Help the replacement settle.",
+        "detail": "Watch the exchange with the center and tackle against movement. A clean combination block matters more than pretending the injury changes nothing.",
+        "state": "watch",
+        "prompt": "What changes at right guard?",
+        "noteId": "watch-1"
+      },
+      {
+        "id": "watch-2",
+        "title": "Quarterback decisions",
+        "summary": "Keep the productive throw available.",
+        "detail": "Take the on-time window and avoid asking the receiver to rescue a forced pass. The next road series needs judgment as much as arm strength.",
+        "state": "watch",
+        "prompt": "What should Wilson carry forward?",
+        "noteId": "watch-2"
+      },
+      {
+        "id": "watch-3",
+        "title": "Coverage finish",
+        "summary": "Close the throwing lane.",
+        "detail": "A sound coverage call still needs the defender to finish at the catch point. Watch the communication behind the linebackers before the ball arrives.",
+        "state": "watch",
+        "prompt": "What should the secondary preserve?",
+        "noteId": "watch-3"
+      },
+      {
+        "id": "watch-4",
+        "title": "Quarterback containment",
+        "summary": "Do not turn coverage into a running lane.",
+        "detail": "Keep the edge and tackle under control when the quarterback moves. Pressure is useful only if the defense can finish the play.",
+        "state": "watch",
+        "prompt": "What matters against Washington’s quarterback?",
+        "noteId": "watch-4"
+      }
+    ]
+  },
+  "nextGameNote": "The road window is set. Watch protection communication, quarterback containment and the offense’s response to a missed opportunity.",
+  "notesDisclaimer": "Independent matchup analysis based on linked reporting. Watch points are interpretations, not confirmed outcomes.",
+  "notes": [
+    {
+      "id": "watch-1",
+      "title": "Right-guard continuity",
+      "topics": [
+        "right-guard continuity",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:34:09.700Z",
+      "body": "Watch the exchange with the center and tackle against movement. A clean combination block matters more than pretending the injury changes nothing."
+    },
+    {
+      "id": "watch-2",
+      "title": "Quarterback decisions",
+      "topics": [
+        "quarterback decisions",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:34:09.701Z",
+      "body": "Take the on-time window and avoid asking the receiver to rescue a forced pass. The next road series needs judgment as much as arm strength."
+    },
+    {
+      "id": "watch-3",
+      "title": "Coverage finish",
+      "topics": [
+        "coverage finish",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:34:09.701Z",
+      "body": "A sound coverage call still needs the defender to finish at the catch point. Watch the communication behind the linebackers before the ball arrives."
+    },
+    {
+      "id": "watch-4",
+      "title": "Quarterback containment",
+      "topics": [
+        "quarterback containment",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:34:09.701Z",
+      "body": "Keep the edge and tackle under control when the quarterback moves. Pressure is useful only if the defense can finish the play."
+    }
+  ]
+}

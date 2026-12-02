@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "teamSlug": "app-state-football",
+  "weekOf": "2026-11-15",
+  "publishedAt": "2026-11-18T00:55:22.221Z",
+  "issue": {
+    "season": 2026,
+    "week": 12
+  },
+  "summary": "Bowl eligibility gives the home finale a better setting. Keep the rushing attack patient and the defensive finish reliable, while preparing for the remaining opponents’ ground-game threats.",
+  "items": [
+    {
+      "id": "w12-bowl",
+      "headline": "App State beats Marshall 20-16 to become bowl eligible",
+      "tldr": "The milestone is worth enjoying. The next preparation still needs patient carries, clear protection and a finished defensive tackle.",
+      "outlet": "App State Athletics",
+      "tier": "official",
+      "url": "https://appstatesports.com/news/2026/11/14/football-app-state-clinches-bowl-eligibility-with-breakthrough-win-at-marshall.aspx",
+      "publishedAt": "2026-11-14",
+      "grade": {
+        "impact": 5,
+        "echo": 3,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "w12-stops",
+      "headline": "App State makes three fourth-down stops at Marshall",
+      "tldr": "The useful carryover is leverage through contact. The defense should leave the offense a possession it can protect.",
+      "outlet": "App State Athletics",
+      "tier": "official",
+      "url": "https://appstatesports.com/news/2026/11/14/football-postgame-notes-from-app-states-win-at-marshall.aspx",
+      "publishedAt": "2026-11-14",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "w12-senior-day",
+      "headline": "App State hosts ULM on Senior Day at 2:30 p.m. Eastern",
+      "tldr": "Plan for the afternoon home finale. Watch the opening run fit and whether the offense preserves the possession it earns.",
+      "outlet": "The Appalachian",
+      "tier": "local",
+      "url": "https://theappalachianonline.com/app-state-gets-its-first-win-at-marshall-since-1995-and-is-going-bowling/",
+      "publishedAt": "2026-11-16",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "w12-ulm",
+      "headline": "ULM falls to Louisiana 42-21 before its App State trip",
+      "tldr": "The opponent’s result is context, not a free win. Make the next run fit and protection assignment count.",
+      "outlet": "ULM Athletics",
+      "tier": "official",
+      "url": "https://ulmwarhawks.com/news/2026/11/13/football-warhawks-fall-to-cajuns-in-midweek-contest.aspx",
+      "publishedAt": "2026-11-13",
+      "grade": {
+        "impact": 3,
+        "echo": 1,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "w12-dunbar",
+      "headline": "South Alabama’s Trae’von Dunbar runs for 153 yards against Troy",
+      "tldr": "The following opponent has a concrete ground-game threat. Keep the current preparation first and the explosive-run standard consistent.",
+      "outlet": "Sun Belt Conference",
+      "tier": "official",
+      "url": "https://sunbeltsports.org/news/2026/11/16/south-alabamas-dunbar-louisiana-techs-mayfield-louisiana-techs-matthews-earn-sun-belt-football-weekly-accolades.aspx",
+      "publishedAt": "2026-11-16",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    }
+  ],
+  "editorial": {
+    "lead": {
+      "headline": "Carry the finish into the home finale",
+      "body": "The defense needs another tackle that ends the play and the offense needs a carry the blocking can support. Do not let the postseason milestone replace the next assignment.",
+      "noteId": "watch-1"
+    },
+    "matchup": {
+      "thesis": "Keep the run fit and the next carry connected",
+      "question": "What matters against ULM?",
+      "answer": "Stop the opponent’s first crease and keep the offense on schedule with patient running. Protection and ball security still have to survive a close fourth quarter.",
+      "citationNoteIds": [
+        "watch-1",
+        "watch-2",
+        "watch-3",
+        "watch-4"
+      ]
+    },
+    "signals": [
+      {
+        "id": "watch-1",
+        "title": "Defensive finish",
+        "summary": "Make the short-yardage stop count.",
+        "detail": "Keep the leverage and finish through contact. A fourth-down stand should leave the offense a possession it can protect.",
+        "state": "watch",
+        "prompt": "What should the defense carry forward?",
+        "noteId": "watch-1"
+      },
+      {
+        "id": "watch-2",
+        "title": "Rushing patience",
+        "summary": "Let the first block create the lane.",
+        "detail": "Watch the runner’s read and the second-level block. A steady gain can keep the passing game from living in recovery mode.",
+        "state": "watch",
+        "prompt": "What matters against ULM?",
+        "noteId": "watch-2"
+      },
+      {
+        "id": "watch-3",
+        "title": "Possession security",
+        "summary": "Protect the chance the defense earns.",
+        "detail": "Keep the snap and the handoff clean and avoid a forced throw. A close game becomes harder when the offense gives away a usable possession.",
+        "state": "watch",
+        "prompt": "What needs to improve with the ball?",
+        "noteId": "watch-3"
+      },
+      {
+        "id": "watch-4",
+        "title": "Remaining run threats",
+        "summary": "Keep pursuit disciplined.",
+        "detail": "Prepare for the next opponent before looking ahead, but keep the cutback lane and explosive-run risk in view. The first tackle is still the useful standard.",
+        "state": "watch",
+        "prompt": "What matters across the final two games?",
+        "noteId": "watch-4"
+      }
+    ]
+  },
+  "nextGameNote": "Use the confirmed afternoon Senior Day window for planning. On the field, watch the first run fit and the protection around the quarterback.",
+  "notesDisclaimer": "Independent matchup analysis based on linked reporting. Watch points are interpretations, not confirmed outcomes.",
+  "notes": [
+    {
+      "id": "watch-1",
+      "title": "Defensive finish",
+      "topics": [
+        "defensive finish",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:55:22.075Z",
+      "body": "Keep the leverage and finish through contact. A fourth-down stand should leave the offense a possession it can protect."
+    },
+    {
+      "id": "watch-2",
+      "title": "Rushing patience",
+      "topics": [
+        "rushing patience",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:55:22.076Z",
+      "body": "Watch the runner’s read and the second-level block. A steady gain can keep the passing game from living in recovery mode."
+    },
+    {
+      "id": "watch-3",
+      "title": "Possession security",
+      "topics": [
+        "possession security",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:55:22.076Z",
+      "body": "Keep the snap and the handoff clean and avoid a forced throw. A close game becomes harder when the offense gives away a usable possession."
+    },
+    {
+      "id": "watch-4",
+      "title": "Remaining run threats",
+      "topics": [
+        "remaining run threats",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:55:22.076Z",
+      "body": "Prepare for the next opponent before looking ahead, but keep the cutback lane and explosive-run risk in view. The first tackle is still the useful standard."
+    }
+  ]
+}

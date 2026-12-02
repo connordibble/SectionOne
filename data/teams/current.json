@@ -90,13 +90,13 @@
       "teamDisplayName": "Texas football",
       "seasonYear": 2026,
       "sourceUrl": "https://texaslonghorns.com/sports/football/schedule/2026",
-      "capturedAt": "2026-11-18T01:10:50.669Z",
+      "capturedAt": "2026-12-01T19:18:32.310Z",
       "timeZone": "America/Chicago",
       "provenance": {
         "provider": "official",
-        "sourceUrl": "https://texaslonghorns.com/sports/football/schedule/2026",
-        "retrievedAt": "2026-11-17T23:43:33.206Z",
-        "officialVerifiedAt": "2026-11-17T23:43:33.206Z"
+        "sourceUrl": "https://texaslonghorns.com/sports/football/stats/2026",
+        "retrievedAt": "2026-12-01T19:18:32.310Z",
+        "officialVerifiedAt": "2026-12-01T19:18:32.310Z"
       },
       "games": [
         {
@@ -346,11 +346,22 @@
           "dateLabel": "Saturday, November 21",
           "startsAt": "2026-11-21T14:30:00-06:00",
           "date": "2026-11-21",
-          "status": "scheduled",
+          "status": "final",
           "kickoff": "2:30 p.m. CT",
           "venue": "DKR-Texas Memorial Stadium, Austin, Texas",
           "tv": "ESPN",
-          "opponentClassification": "fbs"
+          "opponentClassification": "fbs",
+          "opponentRankAtKickoff": {
+            "pollId": "ap",
+            "rank": null,
+            "gameDate": "2026-11-21",
+            "sourceUrl": "https://collegepollarchive.com/football/ap/seasons.cfm?appollid=1279",
+            "checkedAt": "2026-12-01T19:18:32.310Z"
+          },
+          "result": {
+            "teamScore": 45,
+            "opponentScore": 3
+          }
         },
         {
           "id": "2026-texas-texas-am",
@@ -359,10 +370,35 @@
           "dateLabel": "Friday, November 27",
           "startsAt": "2026-11-27T18:30:00-06:00",
           "date": "2026-11-27",
-          "status": "scheduled",
+          "status": "final",
           "kickoff": "6:30 p.m. CT",
           "venue": "Kyle Field, College Station, Texas",
           "tv": "ABC",
+          "opponentClassification": "fbs",
+          "opponentRankAtKickoff": {
+            "pollId": "ap",
+            "rank": null,
+            "gameDate": "2026-11-27",
+            "sourceUrl": "https://www.collegepollarchive.com/football/ap/seasons.cfm?appollid=1280&seasonid=2026",
+            "checkedAt": "2026-12-01T19:18:32.310Z"
+          },
+          "result": {
+            "teamScore": 16,
+            "opponentScore": 6
+          }
+        },
+        {
+          "id": "texas-football-2026-sec-championship",
+          "opponent": "Georgia",
+          "site": "neutral",
+          "dateLabel": "Saturday, December 5",
+          "startsAt": "2026-12-05T15:00:00-06:00",
+          "date": "2026-12-05",
+          "status": "scheduled",
+          "kickoff": "3 p.m. CT",
+          "venue": "Mercedes-Benz Stadium, Atlanta, GA",
+          "tv": "ABC",
+          "phase": "conference-championship",
           "opponentClassification": "fbs"
         }
       ]
@@ -459,13 +495,13 @@
       "teamDisplayName": "Utah State football",
       "seasonYear": 2026,
       "sourceUrl": "https://utahstateaggies.com/news/2026/11/15/aggie-football-falls-on-the-road-to-san-diego-state-30-13.aspx",
-      "capturedAt": "2026-11-18T01:10:50.669Z",
+      "capturedAt": "2026-12-01T19:18:32.310Z",
       "timeZone": "America/Denver",
       "provenance": {
         "provider": "official",
-        "sourceUrl": "https://utahstateaggies.com/news/2026/11/15/aggie-football-falls-on-the-road-to-san-diego-state-30-13.aspx",
-        "retrievedAt": "2026-11-17T23:47:58.978Z",
-        "officialVerifiedAt": "2026-11-17T23:47:58.978Z"
+        "sourceUrl": "https://utahstateaggies.com/sports/football/stats?path=aggiesunlimited",
+        "retrievedAt": "2026-12-01T19:18:32.310Z",
+        "officialVerifiedAt": "2026-12-01T19:18:32.310Z"
       },
       "games": [
         {
@@ -715,23 +751,46 @@
           "dateLabel": "Saturday, November 21",
           "startsAt": "2026-11-21T20:30:00-07:00",
           "date": "2026-11-21",
-          "status": "scheduled",
+          "status": "final",
           "kickoff": "8:30 p.m. MT",
           "venue": "Reser Stadium, Corvallis, Ore.",
           "tv": "CBS Sports Network",
-          "opponentClassification": "fbs"
+          "opponentClassification": "fbs",
+          "opponentRankAtKickoff": {
+            "pollId": "ap",
+            "rank": null,
+            "gameDate": "2026-11-21",
+            "sourceUrl": "https://collegepollarchive.com/football/ap/seasons.cfm?appollid=1279",
+            "checkedAt": "2026-12-01T19:18:32.310Z"
+          },
+          "result": {
+            "teamScore": 24,
+            "opponentScore": 31
+          }
         },
         {
           "id": "2026-utah-state-pac-12-flex",
-          "opponent": "a Pac-12 flex opponent",
+          "opponent": "Texas State",
           "site": "home",
           "dateLabel": "Saturday, November 28",
-          "startsAt": null,
+          "startsAt": "2026-11-28T19:30:00-07:00",
           "date": "2026-11-28",
-          "status": "scheduled",
-          "kickoff": "still to be announced",
+          "status": "final",
+          "kickoff": "7:30 p.m. MT",
           "venue": "Maverik Stadium, Logan, Utah",
-          "tv": null
+          "tv": "USA Network",
+          "opponentClassification": "fbs",
+          "opponentRankAtKickoff": {
+            "pollId": "ap",
+            "rank": null,
+            "gameDate": "2026-11-28",
+            "sourceUrl": "https://www.collegepollarchive.com/football/ap/seasons.cfm?appollid=1280&seasonid=2026",
+            "checkedAt": "2026-12-01T19:18:32.310Z"
+          },
+          "result": {
+            "teamScore": 37,
+            "opponentScore": 31
+          }
         }
       ]
     }
@@ -821,13 +880,13 @@
       "teamDisplayName": "Ohio State football",
       "seasonYear": 2026,
       "sourceUrl": "https://ohiostatebuckeyes.com/sports/football/schedule/2026",
-      "capturedAt": "2026-11-18T01:10:50.669Z",
+      "capturedAt": "2026-12-01T19:18:32.310Z",
       "timeZone": "America/New_York",
       "provenance": {
         "provider": "official",
-        "sourceUrl": "https://ohiostatebuckeyes.com/sports/football/schedule/2026",
-        "retrievedAt": "2026-11-17T23:43:37.871Z",
-        "officialVerifiedAt": "2026-11-17T23:43:37.871Z"
+        "sourceUrl": "https://ohiostatebuckeyes.com/sports/football/stats/2026",
+        "retrievedAt": "2026-12-01T19:18:32.310Z",
+        "officialVerifiedAt": "2026-12-01T19:18:32.310Z"
       },
       "games": [
         {
@@ -1077,11 +1136,22 @@
           "dateLabel": "Nov 21",
           "startsAt": "2026-11-21T12:00:00-05:00",
           "date": "2026-11-21",
-          "status": "scheduled",
+          "status": "final",
           "kickoff": "12 p.m. ET",
           "venue": "Lincoln, Neb.",
           "tv": "FOX, Fox One",
-          "opponentClassification": "fbs"
+          "opponentClassification": "fbs",
+          "opponentRankAtKickoff": {
+            "pollId": "ap",
+            "rank": null,
+            "gameDate": "2026-11-21",
+            "sourceUrl": "https://collegepollarchive.com/football/ap/seasons.cfm?appollid=1279",
+            "checkedAt": "2026-12-01T19:18:32.310Z"
+          },
+          "result": {
+            "teamScore": 28,
+            "opponentScore": 31
+          }
         },
         {
           "id": "ohio-state-football-2026-12",
@@ -1090,11 +1160,22 @@
           "dateLabel": "Nov 28",
           "startsAt": "2026-11-28T17:00:00.000Z",
           "date": "2026-11-28",
-          "status": "scheduled",
+          "status": "final",
           "kickoff": "12 p.m. ET",
           "venue": "Columbus, Ohio · Ohio Stadium",
           "tv": "FOX, Fox One",
-          "opponentClassification": "fbs"
+          "opponentClassification": "fbs",
+          "opponentRankAtKickoff": {
+            "pollId": "ap",
+            "rank": null,
+            "gameDate": "2026-11-28",
+            "sourceUrl": "https://www.collegepollarchive.com/football/ap/seasons.cfm?appollid=1280&seasonid=2026",
+            "checkedAt": "2026-12-01T19:18:32.310Z"
+          },
+          "result": {
+            "teamScore": 45,
+            "opponentScore": 0
+          }
         }
       ]
     }
@@ -1185,13 +1266,13 @@
       "teamDisplayName": "LSU football",
       "seasonYear": 2026,
       "sourceUrl": "https://lsusports.net/sports/fb/schedule/season/2026",
-      "capturedAt": "2026-11-18T01:10:50.669Z",
+      "capturedAt": "2026-12-01T19:18:32.310Z",
       "timeZone": "America/Chicago",
       "provenance": {
         "provider": "official",
         "sourceUrl": "https://lsusports.net/sports/fb/schedule/season/2026",
-        "retrievedAt": "2026-11-17T23:43:39.655Z",
-        "officialVerifiedAt": "2026-11-17T23:43:39.655Z"
+        "retrievedAt": "2026-12-01T19:18:32.310Z",
+        "officialVerifiedAt": "2026-12-01T19:18:32.310Z"
       },
       "games": [
         {
@@ -1441,11 +1522,22 @@
           "dateLabel": "Nov 21",
           "startsAt": "2026-11-21T14:30:00-06:00",
           "date": "2026-11-21",
-          "status": "scheduled",
+          "status": "final",
           "kickoff": "2:30 p.m. CT",
           "venue": "Knoxville, Tenn. (Neyland Stadium)",
           "tv": "ABC",
-          "opponentClassification": "fbs"
+          "opponentClassification": "fbs",
+          "opponentRankAtKickoff": {
+            "pollId": "ap",
+            "rank": 9,
+            "gameDate": "2026-11-21",
+            "sourceUrl": "https://collegepollarchive.com/football/ap/seasons.cfm?appollid=1279",
+            "checkedAt": "2026-12-01T19:18:32.310Z"
+          },
+          "result": {
+            "teamScore": 13,
+            "opponentScore": 27
+          }
         },
         {
           "id": "lsu-football-2026-12",
@@ -1454,11 +1546,22 @@
           "dateLabel": "Nov 28",
           "startsAt": null,
           "date": "2026-11-28",
-          "status": "scheduled",
+          "status": "final",
           "kickoff": "11 a.m. or 11:45 a.m. CT",
           "venue": "Fayetteville, Ark. (Reynolds Razorback Stadium at Broyles Field)",
           "tv": "ESPN2 or SEC Network",
-          "opponentClassification": "fbs"
+          "opponentClassification": "fbs",
+          "opponentRankAtKickoff": {
+            "pollId": "ap",
+            "rank": null,
+            "gameDate": "2026-11-28",
+            "sourceUrl": "https://www.collegepollarchive.com/football/ap/seasons.cfm?appollid=1280&seasonid=2026",
+            "checkedAt": "2026-12-01T19:18:32.310Z"
+          },
+          "result": {
+            "teamScore": 25,
+            "opponentScore": 10
+          }
         }
       ]
     }
@@ -1540,7 +1643,7 @@
         "season": 2026
       },
       "suggestedPrompts": [
-        "What should I watch for with blocking angles?",
+        "What should I watch for in Northwestern’s quarterback rhythm?",
         "Who does Northwestern play next?"
       ]
     },
@@ -1550,13 +1653,13 @@
       "teamDisplayName": "Northwestern football",
       "seasonYear": 2026,
       "sourceUrl": "https://nusports.com/sports/football/schedule",
-      "capturedAt": "2026-11-18T01:10:50.669Z",
+      "capturedAt": "2026-12-01T19:18:32.310Z",
       "timeZone": "America/Chicago",
       "provenance": {
         "provider": "official",
-        "sourceUrl": "https://nusports.com/sports/football/schedule",
-        "retrievedAt": "2026-11-17T23:43:41.492Z",
-        "officialVerifiedAt": "2026-11-17T23:43:41.492Z"
+        "sourceUrl": "https://nusports.com/news/2026/11/28/cats-close-regular-season-with-31-17-rivalry-win-over-illinois",
+        "retrievedAt": "2026-12-01T19:18:32.310Z",
+        "officialVerifiedAt": "2026-12-01T19:18:32.310Z"
       },
       "games": [
         {
@@ -1806,11 +1909,22 @@
           "dateLabel": "Nov 21",
           "startsAt": "2026-11-21T11:00:00-06:00",
           "date": "2026-11-21",
-          "status": "scheduled",
+          "status": "final",
           "kickoff": "11 a.m. CT",
           "venue": "Huntington Bank Stadium, Minneapolis, MN",
           "tv": "FS1",
-          "opponentClassification": "fbs"
+          "opponentClassification": "fbs",
+          "opponentRankAtKickoff": {
+            "pollId": "ap",
+            "rank": null,
+            "gameDate": "2026-11-21",
+            "sourceUrl": "https://collegepollarchive.com/football/ap/seasons.cfm?appollid=1279",
+            "checkedAt": "2026-12-01T19:18:32.310Z"
+          },
+          "result": {
+            "teamScore": 17,
+            "opponentScore": 20
+          }
         },
         {
           "id": "northwestern-football-2026-401858537",
@@ -1819,11 +1933,22 @@
           "dateLabel": "Nov 28",
           "startsAt": "2026-11-28T11:30:00-06:00",
           "date": "2026-11-28",
-          "status": "scheduled",
+          "status": "final",
           "kickoff": "11:30 a.m. CT",
           "venue": "Ryan Field, Evanston, IL",
           "tv": "BTN",
-          "opponentClassification": "fbs"
+          "opponentClassification": "fbs",
+          "opponentRankAtKickoff": {
+            "pollId": "ap",
+            "rank": null,
+            "gameDate": "2026-11-28",
+            "sourceUrl": "https://www.collegepollarchive.com/football/ap/seasons.cfm?appollid=1280&seasonid=2026",
+            "checkedAt": "2026-12-01T19:18:32.310Z"
+          },
+          "result": {
+            "teamScore": 31,
+            "opponentScore": 17
+          }
         }
       ]
     }
@@ -1905,7 +2030,7 @@
         "season": 2026
       },
       "suggestedPrompts": [
-        "What should I watch for with backfield workload?",
+        "What should I watch for in Kansas’s conversion spacing?",
         "Who does Kansas play next?"
       ]
     },
@@ -1915,13 +2040,13 @@
       "teamDisplayName": "Kansas football",
       "seasonYear": 2026,
       "sourceUrl": "https://kuathletics.com/sports/football/schedule",
-      "capturedAt": "2026-11-18T00:00:01.692Z",
+      "capturedAt": "2026-12-01T19:18:32.310Z",
       "timeZone": "America/Chicago",
       "provenance": {
         "provider": "official",
-        "sourceUrl": "https://kuathletics.com/sports/football/schedule",
-        "retrievedAt": "2026-11-17T23:43:44.674Z",
-        "officialVerifiedAt": "2026-11-17T23:43:44.674Z"
+        "sourceUrl": "https://kuathletics.com/sports/football/stats/2026",
+        "retrievedAt": "2026-12-01T19:18:32.310Z",
+        "officialVerifiedAt": "2026-12-01T19:18:32.310Z"
       },
       "games": [
         {
@@ -2171,11 +2296,22 @@
           "dateLabel": "Nov 21",
           "startsAt": "2026-11-21T11:00:00-06:00",
           "date": "2026-11-21",
-          "status": "scheduled",
+          "status": "final",
           "kickoff": "11 a.m. CT",
           "venue": "David Booth Kansas Memorial Stadium, Lawrence, KS",
           "tv": "ABC",
-          "opponentClassification": "fbs"
+          "opponentClassification": "fbs",
+          "opponentRankAtKickoff": {
+            "pollId": "ap",
+            "rank": 12,
+            "gameDate": "2026-11-21",
+            "sourceUrl": "https://collegepollarchive.com/football/ap/seasons.cfm?appollid=1279",
+            "checkedAt": "2026-12-01T19:18:32.310Z"
+          },
+          "result": {
+            "teamScore": 29,
+            "opponentScore": 31
+          }
         },
         {
           "id": "kansas-football-2026-401856877",
@@ -2184,11 +2320,22 @@
           "dateLabel": "Nov 28",
           "startsAt": "2026-11-28T17:15:00-06:00",
           "date": "2026-11-28",
-          "status": "scheduled",
+          "status": "final",
           "kickoff": "5:15 p.m. CT",
           "venue": "Boone Pickens Stadium, Stillwater, OK",
           "tv": null,
-          "opponentClassification": "fbs"
+          "opponentClassification": "fbs",
+          "opponentRankAtKickoff": {
+            "pollId": "ap",
+            "rank": null,
+            "gameDate": "2026-11-28",
+            "sourceUrl": "https://www.collegepollarchive.com/football/ap/seasons.cfm?appollid=1280&seasonid=2026",
+            "checkedAt": "2026-12-01T19:18:32.310Z"
+          },
+          "result": {
+            "teamScore": 47,
+            "opponentScore": 49
+          }
         }
       ]
     }
@@ -2270,7 +2417,7 @@
         "season": 2026
       },
       "suggestedPrompts": [
-        "What should I watch for with right tackle?",
+        "What should I watch for on Alabama’s explosive runs?",
         "Who does Alabama play next?"
       ]
     },
@@ -2280,13 +2427,13 @@
       "teamDisplayName": "Alabama football",
       "seasonYear": 2026,
       "sourceUrl": "https://rolltide.com/sports/football/schedule",
-      "capturedAt": "2026-11-18T00:00:01.692Z",
+      "capturedAt": "2026-12-01T19:18:32.310Z",
       "timeZone": "America/Chicago",
       "provenance": {
         "provider": "official",
         "sourceUrl": "https://rolltide.com/sports/football/schedule",
-        "retrievedAt": "2026-11-17T23:43:46.391Z",
-        "officialVerifiedAt": "2026-11-17T23:43:46.391Z"
+        "retrievedAt": "2026-12-01T19:18:32.310Z",
+        "officialVerifiedAt": "2026-12-01T19:18:32.310Z"
       },
       "games": [
         {
@@ -2536,11 +2683,22 @@
           "dateLabel": "Nov 21",
           "startsAt": "2026-11-21T19:00:00Z",
           "date": "2026-11-21",
-          "status": "scheduled",
+          "status": "final",
           "kickoff": "1 p.m. CT",
           "venue": "Bryant-Denny Stadium, Tuscaloosa, AL",
           "tv": "SEC Network+",
-          "opponentClassification": "fcs"
+          "opponentClassification": "fcs",
+          "opponentRankAtKickoff": {
+            "pollId": "ap",
+            "rank": null,
+            "gameDate": "2026-11-21",
+            "sourceUrl": "https://collegepollarchive.com/football/ap/seasons.cfm?appollid=1279",
+            "checkedAt": "2026-12-01T19:18:32.310Z"
+          },
+          "result": {
+            "teamScore": 47,
+            "opponentScore": 0
+          }
         },
         {
           "id": "alabama-football-2026-401856757",
@@ -2549,11 +2707,22 @@
           "dateLabel": "Nov 28",
           "startsAt": null,
           "date": "2026-11-28",
-          "status": "scheduled",
+          "status": "final",
           "kickoff": "Flex window (afternoon or night)",
           "venue": "Bryant-Denny Stadium, Tuscaloosa, AL",
           "tv": "ABC",
-          "opponentClassification": "fbs"
+          "opponentClassification": "fbs",
+          "opponentRankAtKickoff": {
+            "pollId": "ap",
+            "rank": null,
+            "gameDate": "2026-11-28",
+            "sourceUrl": "https://www.collegepollarchive.com/football/ap/seasons.cfm?appollid=1280&seasonid=2026",
+            "checkedAt": "2026-12-01T19:18:32.310Z"
+          },
+          "result": {
+            "teamScore": 23,
+            "opponentScore": 30
+          }
         }
       ]
     }
@@ -2636,7 +2805,7 @@
         "season": 2026
       },
       "suggestedPrompts": [
-        "What should I watch for with run fits?",
+        "What should I watch for in Georgia’s backfield split?",
         "Who does Georgia play next?"
       ]
     },
@@ -2646,13 +2815,13 @@
       "teamDisplayName": "Georgia football",
       "seasonYear": 2026,
       "sourceUrl": "https://georgiadogs.com/sports/football/schedule",
-      "capturedAt": "2026-11-18T00:00:01.692Z",
+      "capturedAt": "2026-12-01T19:18:32.310Z",
       "timeZone": "America/New_York",
       "provenance": {
         "provider": "official",
-        "sourceUrl": "https://georgiadogs.com/sports/football/schedule",
-        "retrievedAt": "2026-11-17T23:43:47.994Z",
-        "officialVerifiedAt": "2026-11-17T23:43:47.994Z"
+        "sourceUrl": "https://georgiadogs.com/sports/football/stats/2026",
+        "retrievedAt": "2026-12-01T19:18:32.310Z",
+        "officialVerifiedAt": "2026-12-01T19:18:32.310Z"
       },
       "games": [
         {
@@ -2902,11 +3071,22 @@
           "dateLabel": "Nov 21",
           "startsAt": "2026-11-21T19:30:00-05:00",
           "date": "2026-11-21",
-          "status": "scheduled",
+          "status": "final",
           "kickoff": "7:30 p.m. ET",
           "venue": "Williams-Brice Stadium, Columbia, SC",
           "tv": "ABC",
-          "opponentClassification": "fbs"
+          "opponentClassification": "fbs",
+          "opponentRankAtKickoff": {
+            "pollId": "ap",
+            "rank": null,
+            "gameDate": "2026-11-21",
+            "sourceUrl": "https://collegepollarchive.com/football/ap/seasons.cfm?appollid=1279",
+            "checkedAt": "2026-12-01T19:18:32.310Z"
+          },
+          "result": {
+            "teamScore": 34,
+            "opponentScore": 6
+          }
         },
         {
           "id": "georgia-football-2026-401856760",
@@ -2915,10 +3095,35 @@
           "dateLabel": "Nov 28",
           "startsAt": null,
           "date": "2026-11-28",
-          "status": "scheduled",
+          "status": "final",
           "kickoff": "TBD",
           "venue": "Sanford Stadium, Athens, GA",
           "tv": null,
+          "opponentClassification": "fbs",
+          "opponentRankAtKickoff": {
+            "pollId": "ap",
+            "rank": null,
+            "gameDate": "2026-11-28",
+            "sourceUrl": "https://www.collegepollarchive.com/football/ap/seasons.cfm?appollid=1280&seasonid=2026",
+            "checkedAt": "2026-12-01T19:18:32.310Z"
+          },
+          "result": {
+            "teamScore": 63,
+            "opponentScore": 0
+          }
+        },
+        {
+          "id": "georgia-football-2026-sec-championship",
+          "opponent": "Texas",
+          "site": "neutral",
+          "dateLabel": "Saturday, December 5",
+          "startsAt": "2026-12-05T16:00:00-05:00",
+          "date": "2026-12-05",
+          "status": "scheduled",
+          "kickoff": "4 p.m. ET",
+          "venue": "Mercedes-Benz Stadium, Atlanta, GA",
+          "tv": "ABC",
+          "phase": "conference-championship",
           "opponentClassification": "fbs"
         }
       ]
@@ -3010,13 +3215,13 @@
       "teamDisplayName": "Notre Dame football",
       "seasonYear": 2026,
       "sourceUrl": "https://fightingirish.com/news/2026/11/14/irish-win-11th-straight-over-boston-college-41-7",
-      "capturedAt": "2026-11-18T01:10:50.669Z",
+      "capturedAt": "2026-12-01T19:18:32.310Z",
       "timeZone": "America/New_York",
       "provenance": {
         "provider": "official",
-        "sourceUrl": "https://fightingirish.com/news/2026/11/14/irish-win-11th-straight-over-boston-college-41-7",
-        "retrievedAt": "2026-11-17T23:52:09.284Z",
-        "officialVerifiedAt": "2026-11-17T23:52:09.284Z"
+        "sourceUrl": "https://fightingirish.com/sports/football/schedule/season/2026-27",
+        "retrievedAt": "2026-12-01T19:18:32.310Z",
+        "officialVerifiedAt": "2026-12-01T19:18:32.310Z"
       },
       "games": [
         {
@@ -3266,11 +3471,22 @@
           "dateLabel": "Nov 21",
           "startsAt": "2026-11-21T19:30:00-05:00",
           "date": "2026-11-21",
-          "status": "scheduled",
+          "status": "final",
           "kickoff": "7:30 p.m. ET",
           "venue": "Notre Dame Stadium, Notre Dame, IN",
           "tv": "NBC / Peacock",
-          "opponentClassification": "fbs"
+          "opponentClassification": "fbs",
+          "opponentRankAtKickoff": {
+            "pollId": "ap",
+            "rank": null,
+            "gameDate": "2026-11-21",
+            "sourceUrl": "https://collegepollarchive.com/football/ap/seasons.cfm?appollid=1279",
+            "checkedAt": "2026-12-01T19:18:32.310Z"
+          },
+          "result": {
+            "teamScore": 24,
+            "opponentScore": 3
+          }
         },
         {
           "id": "notre-dame-football-2026-401858314",
@@ -3279,11 +3495,22 @@
           "dateLabel": "Nov 28",
           "startsAt": "2026-11-28T12:00:00-05:00",
           "date": "2026-11-28",
-          "status": "scheduled",
+          "status": "final",
           "kickoff": "Noon ET",
           "venue": "JMA Wireless Dome, Syracuse, NY",
           "tv": "ABC",
-          "opponentClassification": "fbs"
+          "opponentClassification": "fbs",
+          "opponentRankAtKickoff": {
+            "pollId": "ap",
+            "rank": null,
+            "gameDate": "2026-11-28",
+            "sourceUrl": "https://www.collegepollarchive.com/football/ap/seasons.cfm?appollid=1280&seasonid=2026",
+            "checkedAt": "2026-12-01T19:18:32.310Z"
+          },
+          "result": {
+            "teamScore": 52,
+            "opponentScore": 17
+          }
         }
       ]
     }
@@ -3373,13 +3600,13 @@
       "teamDisplayName": "Michigan football",
       "seasonYear": 2026,
       "sourceUrl": "https://mgoblue.com/sports/football/schedule",
-      "capturedAt": "2026-11-18T01:10:50.669Z",
+      "capturedAt": "2026-12-01T19:18:32.310Z",
       "timeZone": "America/New_York",
       "provenance": {
         "provider": "official",
-        "sourceUrl": "https://mgoblue.com/sports/football/schedule",
-        "retrievedAt": "2026-11-17T23:43:52.858Z",
-        "officialVerifiedAt": "2026-11-17T23:43:52.858Z"
+        "sourceUrl": "https://mgoblue.com/sports/football/stats/2026",
+        "retrievedAt": "2026-12-01T19:18:32.310Z",
+        "officialVerifiedAt": "2026-12-01T19:18:32.310Z"
       },
       "games": [
         {
@@ -3629,11 +3856,22 @@
           "dateLabel": "Nov 21",
           "startsAt": "2026-11-21T15:30:00-05:00",
           "date": "2026-11-21",
-          "status": "scheduled",
+          "status": "final",
           "kickoff": "3:30 p.m. ET",
           "venue": "Michigan Stadium, Ann Arbor, MI",
           "tv": "CBS",
-          "opponentClassification": "fbs"
+          "opponentClassification": "fbs",
+          "opponentRankAtKickoff": {
+            "pollId": "ap",
+            "rank": 4,
+            "gameDate": "2026-11-21",
+            "sourceUrl": "https://collegepollarchive.com/football/ap/seasons.cfm?appollid=1279",
+            "checkedAt": "2026-12-01T19:18:32.310Z"
+          },
+          "result": {
+            "teamScore": 18,
+            "opponentScore": 16
+          }
         },
         {
           "id": "michigan-football-2026-401858540",
@@ -3642,11 +3880,22 @@
           "dateLabel": "Nov 28",
           "startsAt": "2026-11-28T17:00:00Z",
           "date": "2026-11-28",
-          "status": "scheduled",
+          "status": "final",
           "kickoff": "12 p.m. ET",
           "venue": "Ohio Stadium, Columbus, OH",
           "tv": "Fox",
-          "opponentClassification": "fbs"
+          "opponentClassification": "fbs",
+          "opponentRankAtKickoff": {
+            "pollId": "ap",
+            "rank": 25,
+            "gameDate": "2026-11-28",
+            "sourceUrl": "https://www.collegepollarchive.com/football/ap/seasons.cfm?appollid=1280&seasonid=2026",
+            "checkedAt": "2026-12-01T19:18:32.310Z"
+          },
+          "result": {
+            "teamScore": 0,
+            "opponentScore": 45
+          }
         }
       ]
     }
@@ -3736,13 +3985,13 @@
       "teamDisplayName": "Penn State football",
       "seasonYear": 2026,
       "sourceUrl": "https://gopsusports.com/sports/football/schedule",
-      "capturedAt": "2026-11-18T01:10:50.669Z",
+      "capturedAt": "2026-12-01T19:18:32.310Z",
       "timeZone": "America/New_York",
       "provenance": {
         "provider": "official",
-        "sourceUrl": "https://gopsusports.com/sports/football/schedule",
-        "retrievedAt": "2026-11-17T23:43:54.177Z",
-        "officialVerifiedAt": "2026-11-17T23:43:54.177Z"
+        "sourceUrl": "https://gopsusports.com/news/2026/11/28/penn-state-football-earns-27-26-comeback-win-at-maryland",
+        "retrievedAt": "2026-12-01T19:18:32.310Z",
+        "officialVerifiedAt": "2026-12-01T19:18:32.310Z"
       },
       "games": [
         {
@@ -3992,11 +4241,22 @@
           "dateLabel": "Nov 21",
           "startsAt": "2026-11-21T15:30:00-05:00",
           "date": "2026-11-21",
-          "status": "scheduled",
+          "status": "final",
           "kickoff": "3:30 p.m. ET",
           "venue": "Beaver Stadium, University Park, PA",
           "tv": "FS1",
-          "opponentClassification": "fbs"
+          "opponentClassification": "fbs",
+          "opponentRankAtKickoff": {
+            "pollId": "ap",
+            "rank": null,
+            "gameDate": "2026-11-21",
+            "sourceUrl": "https://collegepollarchive.com/football/ap/seasons.cfm?appollid=1279",
+            "checkedAt": "2026-12-01T19:18:32.310Z"
+          },
+          "result": {
+            "teamScore": 24,
+            "opponentScore": 25
+          }
         },
         {
           "id": "penn-state-football-2026-401858539",
@@ -4005,11 +4265,22 @@
           "dateLabel": "Nov 28",
           "startsAt": "2026-11-28T15:30:00-05:00",
           "date": "2026-11-28",
-          "status": "scheduled",
+          "status": "final",
           "kickoff": "3:30 p.m. ET",
           "venue": "SECU Stadium, College Park, MD",
           "tv": "FS1",
-          "opponentClassification": "fbs"
+          "opponentClassification": "fbs",
+          "opponentRankAtKickoff": {
+            "pollId": "ap",
+            "rank": null,
+            "gameDate": "2026-11-28",
+            "sourceUrl": "https://www.collegepollarchive.com/football/ap/seasons.cfm?appollid=1280&seasonid=2026",
+            "checkedAt": "2026-12-01T19:18:32.310Z"
+          },
+          "result": {
+            "teamScore": 27,
+            "opponentScore": 26
+          }
         }
       ]
     }
@@ -4098,13 +4369,13 @@
       "teamDisplayName": "Miami football",
       "seasonYear": 2026,
       "sourceUrl": "https://miamihurricanes.com/sports/football/schedule",
-      "capturedAt": "2026-11-18T01:10:50.669Z",
+      "capturedAt": "2026-12-01T19:18:32.310Z",
       "timeZone": "America/New_York",
       "provenance": {
         "provider": "official",
-        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261128&groups=80&limit=200",
-        "retrievedAt": "2026-11-18T01:03:22.734Z",
-        "officialVerifiedAt": "2026-11-18T01:03:22.734Z"
+        "sourceUrl": "https://admin.theacc.com/schedule.aspx?schedule=4615",
+        "retrievedAt": "2026-12-01T19:18:32.310Z",
+        "officialVerifiedAt": "2026-12-01T19:18:32.310Z"
       },
       "games": [
         {
@@ -4354,11 +4625,22 @@
           "dateLabel": "Nov 21",
           "startsAt": "2026-11-21T19:00:00-05:00",
           "date": "2026-11-21",
-          "status": "scheduled",
+          "status": "final",
           "kickoff": "7 p.m. ET",
           "venue": "Hard Rock Stadium, Miami Gardens, FL",
           "tv": "ESPN",
-          "opponentClassification": "fbs"
+          "opponentClassification": "fbs",
+          "opponentRankAtKickoff": {
+            "pollId": "ap",
+            "rank": null,
+            "gameDate": "2026-11-21",
+            "sourceUrl": "https://collegepollarchive.com/football/ap/seasons.cfm?appollid=1279",
+            "checkedAt": "2026-12-01T19:18:32.310Z"
+          },
+          "result": {
+            "teamScore": 28,
+            "opponentScore": 20
+          }
         },
         {
           "id": "miami-football-2026-401858311",
@@ -4367,10 +4649,35 @@
           "dateLabel": "Nov 28",
           "startsAt": "2026-11-28T12:00:00-05:00",
           "date": "2026-11-28",
-          "status": "scheduled",
+          "status": "final",
           "kickoff": "12 p.m. ET",
           "venue": "Hard Rock Stadium, Miami Gardens, FL",
           "tv": "ESPN",
+          "opponentClassification": "fbs",
+          "opponentRankAtKickoff": {
+            "pollId": "ap",
+            "rank": null,
+            "gameDate": "2026-11-28",
+            "sourceUrl": "https://www.collegepollarchive.com/football/ap/seasons.cfm?appollid=1280&seasonid=2026",
+            "checkedAt": "2026-12-01T19:18:32.310Z"
+          },
+          "result": {
+            "teamScore": 45,
+            "opponentScore": 11
+          }
+        },
+        {
+          "id": "miami-football-2026-acc-championship",
+          "opponent": "Wake Forest",
+          "site": "neutral",
+          "dateLabel": "Saturday, December 5",
+          "startsAt": "2026-12-05T12:00:00-05:00",
+          "date": "2026-12-05",
+          "status": "scheduled",
+          "kickoff": "Noon ET",
+          "venue": "Bank of America Stadium, Charlotte, NC",
+          "tv": "ABC",
+          "phase": "conference-championship",
           "opponentClassification": "fbs"
         }
       ]
@@ -4459,13 +4766,13 @@
       "teamDisplayName": "Tennessee football",
       "seasonYear": 2026,
       "sourceUrl": "https://utsports.com/sports/football/schedule",
-      "capturedAt": "2026-11-18T01:10:50.669Z",
+      "capturedAt": "2026-12-01T19:18:32.310Z",
       "timeZone": "America/New_York",
       "provenance": {
         "provider": "official",
-        "sourceUrl": "https://utsports.com/sports/football/schedule",
-        "retrievedAt": "2026-11-17T23:43:58.013Z",
-        "officialVerifiedAt": "2026-11-17T23:43:58.013Z"
+        "sourceUrl": "https://utsports.com/sports/football/",
+        "retrievedAt": "2026-12-01T19:18:32.310Z",
+        "officialVerifiedAt": "2026-12-01T19:18:32.310Z"
       },
       "games": [
         {
@@ -4715,11 +5022,22 @@
           "dateLabel": "Nov 21",
           "startsAt": "2026-11-21T15:30:00-05:00",
           "date": "2026-11-21",
-          "status": "scheduled",
+          "status": "final",
           "kickoff": "3:30 p.m. ET",
           "venue": "Neyland Stadium, Knoxville, TN",
           "tv": "ABC",
-          "opponentClassification": "fbs"
+          "opponentClassification": "fbs",
+          "opponentRankAtKickoff": {
+            "pollId": "ap",
+            "rank": null,
+            "gameDate": "2026-11-21",
+            "sourceUrl": "https://collegepollarchive.com/football/ap/seasons.cfm?appollid=1279",
+            "checkedAt": "2026-12-01T19:18:32.310Z"
+          },
+          "result": {
+            "teamScore": 27,
+            "opponentScore": 13
+          }
         },
         {
           "id": "tennessee-football-2026-401856765",
@@ -4728,11 +5046,22 @@
           "dateLabel": "Nov 28",
           "startsAt": null,
           "date": "2026-11-28",
-          "status": "scheduled",
+          "status": "final",
           "kickoff": "Night window (6–8 p.m. ET)",
           "venue": "FirstBank Stadium, Nashville, TN",
           "tv": "ABC or ESPN",
-          "opponentClassification": "fbs"
+          "opponentClassification": "fbs",
+          "opponentRankAtKickoff": {
+            "pollId": "ap",
+            "rank": null,
+            "gameDate": "2026-11-28",
+            "sourceUrl": "https://www.collegepollarchive.com/football/ap/seasons.cfm?appollid=1280&seasonid=2026",
+            "checkedAt": "2026-12-01T19:18:32.310Z"
+          },
+          "result": {
+            "teamScore": 26,
+            "opponentScore": 12
+          }
         }
       ]
     }
@@ -4821,13 +5150,13 @@
       "teamDisplayName": "BYU football",
       "seasonYear": 2026,
       "sourceUrl": "https://byucougars.com/sports/football/schedule",
-      "capturedAt": "2026-11-18T00:00:01.692Z",
+      "capturedAt": "2026-12-01T19:18:32.310Z",
       "timeZone": "America/Denver",
       "provenance": {
         "provider": "official",
-        "sourceUrl": "https://byucougars.com/sports/football/schedule",
-        "retrievedAt": "2026-11-17T23:43:58.979Z",
-        "officialVerifiedAt": "2026-11-17T23:43:58.979Z"
+        "sourceUrl": "https://byucougars.com/sports/football/schedule/season/2026",
+        "retrievedAt": "2026-12-01T19:18:32.310Z",
+        "officialVerifiedAt": "2026-12-01T19:18:32.310Z"
       },
       "games": [
         {
@@ -5077,11 +5406,22 @@
           "dateLabel": "Nov 21",
           "startsAt": "2026-11-21T10:00:00-07:00",
           "date": "2026-11-21",
-          "status": "scheduled",
+          "status": "final",
           "kickoff": "10 a.m. MT",
           "venue": "David Booth Kansas Memorial Stadium, Lawrence, KS",
           "tv": "ABC",
-          "opponentClassification": "fbs"
+          "opponentClassification": "fbs",
+          "opponentRankAtKickoff": {
+            "pollId": "ap",
+            "rank": null,
+            "gameDate": "2026-11-21",
+            "sourceUrl": "https://collegepollarchive.com/football/ap/seasons.cfm?appollid=1279",
+            "checkedAt": "2026-12-01T19:18:32.310Z"
+          },
+          "result": {
+            "teamScore": 31,
+            "opponentScore": 29
+          }
         },
         {
           "id": "byu-football-2026-401856876",
@@ -5090,11 +5430,22 @@
           "dateLabel": "Nov 28",
           "startsAt": "2026-11-28T13:30:00-07:00",
           "date": "2026-11-28",
-          "status": "scheduled",
+          "status": "final",
           "kickoff": "1:30 p.m. MT",
           "venue": "LaVell Edwards Stadium, Provo, UT",
           "tv": "FOX",
-          "opponentClassification": "fbs"
+          "opponentClassification": "fbs",
+          "opponentRankAtKickoff": {
+            "pollId": "ap",
+            "rank": null,
+            "gameDate": "2026-11-28",
+            "sourceUrl": "https://www.collegepollarchive.com/football/ap/seasons.cfm?appollid=1280&seasonid=2026",
+            "checkedAt": "2026-12-01T19:18:32.310Z"
+          },
+          "result": {
+            "teamScore": 42,
+            "opponentScore": 10
+          }
         }
       ]
     }
@@ -5182,13 +5533,13 @@
       "teamDisplayName": "Texas Tech football",
       "seasonYear": 2026,
       "sourceUrl": "https://texastech.com/sports/football/schedule",
-      "capturedAt": "2026-11-18T01:10:50.669Z",
+      "capturedAt": "2026-12-01T19:18:32.310Z",
       "timeZone": "America/Chicago",
       "provenance": {
         "provider": "official",
-        "sourceUrl": "https://texastech.com/sports/football/schedule",
-        "retrievedAt": "2026-11-17T23:44:00.439Z",
-        "officialVerifiedAt": "2026-11-17T23:44:00.439Z"
+        "sourceUrl": "https://texastech.com/sports/football/stats/2026",
+        "retrievedAt": "2026-12-01T19:18:32.310Z",
+        "officialVerifiedAt": "2026-12-01T19:18:32.310Z"
       },
       "games": [
         {
@@ -5438,11 +5789,22 @@
           "dateLabel": "Nov 21",
           "startsAt": "2026-11-21T14:30:00-06:00",
           "date": "2026-11-21",
-          "status": "scheduled",
+          "status": "final",
           "kickoff": "2:30 p.m. CT",
           "venue": "McLane Stadium, Waco, TX",
           "tv": "FOX",
-          "opponentClassification": "fbs"
+          "opponentClassification": "fbs",
+          "opponentRankAtKickoff": {
+            "pollId": "ap",
+            "rank": null,
+            "gameDate": "2026-11-21",
+            "sourceUrl": "https://collegepollarchive.com/football/ap/seasons.cfm?appollid=1279",
+            "checkedAt": "2026-12-01T19:18:32.310Z"
+          },
+          "result": {
+            "teamScore": 20,
+            "opponentScore": 10
+          }
         },
         {
           "id": "texas-tech-football-2026-401856879",
@@ -5451,10 +5813,35 @@
           "dateLabel": "Nov 26",
           "startsAt": "2026-11-27T01:00:00Z",
           "date": "2026-11-26",
-          "status": "scheduled",
+          "status": "final",
           "kickoff": "7 p.m. CT",
           "venue": "Galaxy Stadium, Lubbock, TX",
           "tv": "ESPN",
+          "opponentClassification": "fbs",
+          "opponentRankAtKickoff": {
+            "pollId": "ap",
+            "rank": null,
+            "gameDate": "2026-11-26",
+            "sourceUrl": "https://www.collegepollarchive.com/football/ap/seasons.cfm?appollid=1280&seasonid=2026",
+            "checkedAt": "2026-12-01T19:18:32.310Z"
+          },
+          "result": {
+            "teamScore": 48,
+            "opponentScore": 27
+          }
+        },
+        {
+          "id": "texas-tech-football-2026-big-12-championship",
+          "opponent": "Utah",
+          "site": "neutral",
+          "dateLabel": "Friday, December 4",
+          "startsAt": "2026-12-04T19:00:00-06:00",
+          "date": "2026-12-04",
+          "status": "scheduled",
+          "kickoff": "7 p.m. CT",
+          "venue": "AT&T Stadium, Arlington, TX",
+          "tv": "ABC",
+          "phase": "conference-championship",
           "opponentClassification": "fbs"
         }
       ]
@@ -5543,13 +5930,13 @@
       "teamDisplayName": "Indiana football",
       "seasonYear": 2026,
       "sourceUrl": "https://iuhoosiers.com/sports/football/schedule",
-      "capturedAt": "2026-11-18T00:00:01.692Z",
+      "capturedAt": "2026-12-01T19:18:32.310Z",
       "timeZone": "America/New_York",
       "provenance": {
         "provider": "official",
-        "sourceUrl": "https://iuhoosiers.com/sports/football/schedule",
-        "retrievedAt": "2026-11-17T23:44:05.042Z",
-        "officialVerifiedAt": "2026-11-17T23:44:05.042Z"
+        "sourceUrl": "https://iuhoosiers.com/sports/football/stats/2026",
+        "retrievedAt": "2026-12-01T19:18:32.310Z",
+        "officialVerifiedAt": "2026-12-01T19:18:32.310Z"
       },
       "games": [
         {
@@ -5799,11 +6186,22 @@
           "dateLabel": "Nov 21",
           "startsAt": "2026-11-21T15:30:00-05:00",
           "date": "2026-11-21",
-          "status": "scheduled",
+          "status": "final",
           "kickoff": "3:30 p.m. ET",
           "venue": "Husky Stadium, Seattle, WA",
           "tv": "Peacock",
-          "opponentClassification": "fbs"
+          "opponentClassification": "fbs",
+          "opponentRankAtKickoff": {
+            "pollId": "ap",
+            "rank": null,
+            "gameDate": "2026-11-21",
+            "sourceUrl": "https://collegepollarchive.com/football/ap/seasons.cfm?appollid=1279",
+            "checkedAt": "2026-12-01T19:18:32.310Z"
+          },
+          "result": {
+            "teamScore": 24,
+            "opponentScore": 27
+          }
         },
         {
           "id": "indiana-football-2026-401858538",
@@ -5812,10 +6210,35 @@
           "dateLabel": "Nov 28",
           "startsAt": null,
           "date": "2026-11-28",
-          "status": "scheduled",
+          "status": "final",
           "kickoff": "TBD",
           "venue": "Memorial Stadium (Bloomington, IN), Bloomington, IN",
           "tv": null,
+          "opponentClassification": "fbs",
+          "opponentRankAtKickoff": {
+            "pollId": "ap",
+            "rank": null,
+            "gameDate": "2026-11-28",
+            "sourceUrl": "https://www.collegepollarchive.com/football/ap/seasons.cfm?appollid=1280&seasonid=2026",
+            "checkedAt": "2026-12-01T19:18:32.310Z"
+          },
+          "result": {
+            "teamScore": 41,
+            "opponentScore": 14
+          }
+        },
+        {
+          "id": "indiana-football-2026-big-ten-championship",
+          "opponent": "UCLA",
+          "site": "neutral",
+          "dateLabel": "Saturday, December 5",
+          "startsAt": "2026-12-05T20:00:00-05:00",
+          "date": "2026-12-05",
+          "status": "scheduled",
+          "kickoff": "8 p.m. ET",
+          "venue": "Lucas Oil Stadium, Indianapolis, IN",
+          "tv": "FOX",
+          "phase": "conference-championship",
           "opponentClassification": "fbs"
         }
       ]
@@ -5906,13 +6329,13 @@
       "teamDisplayName": "Boise State football",
       "seasonYear": 2026,
       "sourceUrl": "https://broncosports.com/sports/football/schedule",
-      "capturedAt": "2026-11-18T00:00:01.692Z",
+      "capturedAt": "2026-12-01T19:18:32.310Z",
       "timeZone": "America/Denver",
       "provenance": {
         "provider": "official",
-        "sourceUrl": "https://broncosports.com/sports/football/schedule",
-        "retrievedAt": "2026-11-17T23:44:06.720Z",
-        "officialVerifiedAt": "2026-11-17T23:44:06.720Z"
+        "sourceUrl": "https://pac-12.com/schedule.aspx?schedule=9206",
+        "retrievedAt": "2026-12-01T19:18:32.310Z",
+        "officialVerifiedAt": "2026-12-01T19:18:32.310Z"
       },
       "games": [
         {
@@ -6162,27 +6585,50 @@
           "dateLabel": "Nov 21",
           "startsAt": "2026-11-22T02:30:00Z",
           "date": "2026-11-21",
-          "status": "scheduled",
+          "status": "final",
           "kickoff": "7:30 p.m. MT",
           "venue": "Albertsons Stadium, Boise, ID",
           "tv": "USA Network",
-          "opponentClassification": "fbs"
+          "opponentClassification": "fbs",
+          "opponentRankAtKickoff": {
+            "pollId": "ap",
+            "rank": null,
+            "gameDate": "2026-11-21",
+            "sourceUrl": "https://collegepollarchive.com/football/ap/seasons.cfm?appollid=1279",
+            "checkedAt": "2026-12-01T19:18:32.310Z"
+          },
+          "result": {
+            "teamScore": 20,
+            "opponentScore": 22
+          }
         },
         {
           "id": "boise-state-football-2026-flex",
-          "opponent": "Flex game — TBD",
+          "opponent": "Colorado State",
           "site": "away",
           "dateLabel": "Nov 28",
-          "startsAt": null,
+          "startsAt": "2026-11-28T16:00:00-07:00",
           "date": "2026-11-28",
-          "status": "scheduled",
-          "kickoff": "TBD",
-          "venue": "TBD",
-          "tv": null
+          "status": "final",
+          "kickoff": "4 p.m. MT",
+          "venue": "Canvas Stadium, Fort Collins, Colo.",
+          "tv": "USA Network",
+          "opponentClassification": "fbs",
+          "opponentRankAtKickoff": {
+            "pollId": "ap",
+            "rank": null,
+            "gameDate": "2026-11-28",
+            "sourceUrl": "https://www.collegepollarchive.com/football/ap/seasons.cfm?appollid=1280&seasonid=2026",
+            "checkedAt": "2026-12-01T19:18:32.310Z"
+          },
+          "result": {
+            "teamScore": 49,
+            "opponentScore": 28
+          }
         },
         {
           "id": "boise-state-football-2026-pac12-championship",
-          "opponent": "a Pac-12 championship opponent",
+          "opponent": "San Diego State",
           "site": "home",
           "dateLabel": "Friday, December 4",
           "startsAt": "2026-12-04T18:00:00-07:00",
@@ -6190,7 +6636,9 @@
           "status": "scheduled",
           "kickoff": "6 p.m. MT",
           "venue": "Albertsons Stadium, Boise, ID",
-          "tv": "CBS"
+          "tv": "CBS",
+          "phase": "conference-championship",
+          "opponentClassification": "fbs"
         }
       ]
     }
@@ -6279,13 +6727,13 @@
       "teamDisplayName": "James Madison football",
       "seasonYear": 2026,
       "sourceUrl": "https://jmusports.com/sports/football/schedule",
-      "capturedAt": "2026-11-18T00:00:01.692Z",
+      "capturedAt": "2026-12-01T19:18:32.310Z",
       "timeZone": "America/New_York",
       "provenance": {
         "provider": "official",
-        "sourceUrl": "https://jmusports.com/sports/football/schedule",
-        "retrievedAt": "2026-11-17T23:44:07.487Z",
-        "officialVerifiedAt": "2026-11-17T23:44:07.487Z"
+        "sourceUrl": "https://jmusports.com/sports/football/stats/2026",
+        "retrievedAt": "2026-12-01T19:18:32.310Z",
+        "officialVerifiedAt": "2026-12-01T19:18:32.310Z"
       },
       "games": [
         {
@@ -6559,11 +7007,22 @@
           "dateLabel": "Nov 28",
           "startsAt": "2026-11-28T14:00:00-05:00",
           "date": "2026-11-28",
-          "status": "scheduled",
+          "status": "final",
           "kickoff": "2 p.m. ET",
           "venue": "Bridgeforth Stadium, Harrisonburg, VA",
           "tv": "ESPN+",
-          "opponentClassification": "fbs"
+          "opponentClassification": "fbs",
+          "opponentRankAtKickoff": {
+            "pollId": "ap",
+            "rank": null,
+            "gameDate": "2026-11-28",
+            "sourceUrl": "https://www.collegepollarchive.com/football/ap/seasons.cfm?appollid=1280&seasonid=2026",
+            "checkedAt": "2026-12-01T19:18:32.310Z"
+          },
+          "result": {
+            "teamScore": 66,
+            "opponentScore": 10
+          }
         }
       ]
     }
@@ -6652,13 +7111,13 @@
       "teamDisplayName": "App State football",
       "seasonYear": 2026,
       "sourceUrl": "https://appstatesports.com/sports/football/schedule",
-      "capturedAt": "2026-11-18T01:04:49.995Z",
+      "capturedAt": "2026-12-01T19:18:32.310Z",
       "timeZone": "America/New_York",
       "provenance": {
         "provider": "official",
-        "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261121&groups=80&limit=200",
-        "retrievedAt": "2026-11-18T01:04:49.995Z",
-        "officialVerifiedAt": "2026-11-18T01:04:49.995Z"
+        "sourceUrl": "https://appstatesports.com/sports/football/stats/2026",
+        "retrievedAt": "2026-12-01T19:18:32.310Z",
+        "officialVerifiedAt": "2026-12-01T19:18:32.310Z"
       },
       "games": [
         {
@@ -6908,11 +7367,22 @@
           "dateLabel": "Nov 21",
           "startsAt": "2026-11-21T14:30:00-05:00",
           "date": "2026-11-21",
-          "status": "scheduled",
+          "status": "final",
           "kickoff": "2:30 p.m. ET",
           "venue": "Kidd Brewer Stadium, Boone, NC",
           "tv": "ESPN+",
-          "opponentClassification": "fbs"
+          "opponentClassification": "fbs",
+          "opponentRankAtKickoff": {
+            "pollId": "ap",
+            "rank": null,
+            "gameDate": "2026-11-21",
+            "sourceUrl": "https://collegepollarchive.com/football/ap/seasons.cfm?appollid=1279",
+            "checkedAt": "2026-12-01T19:18:32.310Z"
+          },
+          "result": {
+            "teamScore": 17,
+            "opponentScore": 16
+          }
         },
         {
           "id": "app-state-football-2026-401869930",
@@ -6921,11 +7391,22 @@
           "dateLabel": "Nov 27",
           "startsAt": "2026-11-27T15:00:00-05:00",
           "date": "2026-11-27",
-          "status": "scheduled",
+          "status": "final",
           "kickoff": "3 p.m. ET",
           "venue": "Hancock Whitney Stadium, Mobile, AL",
           "tv": "ESPN+",
-          "opponentClassification": "fbs"
+          "opponentClassification": "fbs",
+          "opponentRankAtKickoff": {
+            "pollId": "ap",
+            "rank": null,
+            "gameDate": "2026-11-27",
+            "sourceUrl": "https://www.collegepollarchive.com/football/ap/seasons.cfm?appollid=1280&seasonid=2026",
+            "checkedAt": "2026-12-01T19:18:32.310Z"
+          },
+          "result": {
+            "teamScore": 13,
+            "opponentScore": 20
+          }
         }
       ]
     }
@@ -7013,13 +7494,13 @@
       "teamDisplayName": "Fresno State football",
       "seasonYear": 2026,
       "sourceUrl": "https://gobulldogs.com/sports/football/schedule",
-      "capturedAt": "2026-11-18T00:00:01.692Z",
+      "capturedAt": "2026-12-01T19:18:32.310Z",
       "timeZone": "America/Los_Angeles",
       "provenance": {
         "provider": "official",
-        "sourceUrl": "https://gobulldogs.com/sports/football/schedule",
-        "retrievedAt": "2026-11-17T23:44:09.711Z",
-        "officialVerifiedAt": "2026-11-17T23:44:09.711Z"
+        "sourceUrl": "https://gobulldogs.com/sports/football/schedule/1944",
+        "retrievedAt": "2026-12-01T19:18:32.310Z",
+        "officialVerifiedAt": "2026-12-01T19:18:32.310Z"
       },
       "games": [
         {
@@ -7269,23 +7750,46 @@
           "dateLabel": "Nov 21",
           "startsAt": "2026-11-22T00:30:00Z",
           "date": "2026-11-21",
-          "status": "scheduled",
+          "status": "final",
           "kickoff": "4:30 p.m. PT",
           "venue": "Valley Children's Stadium, Fresno, CA",
           "tv": "The CW",
-          "opponentClassification": "fbs"
+          "opponentClassification": "fbs",
+          "opponentRankAtKickoff": {
+            "pollId": "ap",
+            "rank": null,
+            "gameDate": "2026-11-21",
+            "sourceUrl": "https://collegepollarchive.com/football/ap/seasons.cfm?appollid=1279",
+            "checkedAt": "2026-12-01T19:18:32.310Z"
+          },
+          "result": {
+            "teamScore": 49,
+            "opponentScore": 42
+          }
         },
         {
           "id": "fresno-state-football-2026-401860927",
-          "opponent": "Flex game — TBD",
+          "opponent": "Oregon State",
           "site": "home",
           "dateLabel": "Nov 28",
-          "startsAt": null,
+          "startsAt": "2026-11-28T19:00:00-08:00",
           "date": "2026-11-28",
-          "status": "scheduled",
-          "kickoff": "TBD",
-          "venue": "Valley Children's Stadium, Fresno, CA",
-          "tv": null
+          "status": "final",
+          "kickoff": "7 p.m. PT",
+          "venue": "Valley Children’s Stadium, Fresno, Calif.",
+          "tv": "The CW",
+          "opponentClassification": "fbs",
+          "opponentRankAtKickoff": {
+            "pollId": "ap",
+            "rank": null,
+            "gameDate": "2026-11-28",
+            "sourceUrl": "https://www.collegepollarchive.com/football/ap/seasons.cfm?appollid=1280&seasonid=2026",
+            "checkedAt": "2026-12-01T19:18:32.310Z"
+          },
+          "result": {
+            "teamScore": 10,
+            "opponentScore": 38
+          }
         }
       ]
     }

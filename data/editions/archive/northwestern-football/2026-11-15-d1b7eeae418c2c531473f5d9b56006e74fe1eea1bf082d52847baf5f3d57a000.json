@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "teamSlug": "northwestern-football",
+  "weekOf": "2026-11-15",
+  "publishedAt": "2026-11-18T00:30:46.939Z",
+  "issue": {
+    "season": 2026,
+    "week": 12
+  },
+  "summary": "Quarterback availability and protection remain connected problems. The next opponent’s coaching change adds uncertainty, so prepare for sound assignments before trying to predict a new playbook.",
+  "items": [
+    {
+      "id": "w12-chiles",
+      "headline": "Aidan Chiles is now described as week-to-week",
+      "tldr": "Keep the status unresolved. The available quarterback still needs an early outlet and protection that gives the route time.",
+      "outlet": "Inside NU",
+      "tier": "local",
+      "url": "https://www.insidenu.com/northwestern-football/74703/minnesota-game-week-david-braun-presser-notes",
+      "publishedAt": "2026-11-17T15:17:08Z",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "w12-protection",
+      "headline": "Northwestern’s protection needs a better answer",
+      "tldr": "The next test is the handoff between blockers. A pass that never has time to develop cannot fix the offense.",
+      "outlet": "Inside NU",
+      "tier": "local",
+      "url": "https://www.insidenu.com/northwestern-football/74558/three-takeaways-from-northwesterns-28-19-loss-to-ohio-state",
+      "publishedAt": "2026-11-16T18:08:23Z",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "w12-wilde",
+      "headline": "Griffin Wilde was not targeted until late in the fourth quarter at Ohio State",
+      "tldr": "The outside receivers need a usable early route. Watch target timing alongside protection, rather than treating them as separate issues.",
+      "outlet": "The Daily Northwestern",
+      "tier": "local",
+      "url": "https://dailynorthwestern.com/2026/11/16/lateststories/football-northwestern-falls-28-19-to-no-20-ohio-state/",
+      "publishedAt": "2026-11-16",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "w12-ohio",
+      "headline": "Northwestern falls to Ohio State 28-19",
+      "tldr": "The road response needs more than a close score. Finish the first tackle and make the next possession manageable.",
+      "outlet": "Northwestern Athletics",
+      "tier": "official",
+      "url": "https://nusports.com/news/2026/11/14/cats-fall-short-at-no-20-ohio-state-28-19",
+      "publishedAt": "2026-11-14T20:36:37Z",
+      "grade": {
+        "impact": 4,
+        "echo": 3,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "w12-minnesota",
+      "headline": "Minnesota dismisses offensive coordinator Greg Harbaugh Jr.",
+      "tldr": "Prepare for a less predictable call sheet. The coaching change does not remove the need for sound run fits and coverage.",
+      "outlet": "Minnesota Athletics",
+      "tier": "official",
+      "url": "https://gophersports.com/news/2026/11/15/football-offensive-coordinator-greg-harbaugh-relieved-of-duties",
+      "publishedAt": "2026-11-15",
+      "grade": {
+        "impact": 5,
+        "echo": 1,
+        "freshness": 5
+      }
+    }
+  ],
+  "editorial": {
+    "lead": {
+      "headline": "Give the passing game a chance",
+      "body": "The pocket has to last long enough for the receivers to matter. Build a clear outlet into the call and keep the quarterback decision separate from assumptions about an injured player’s return.",
+      "noteId": "watch-1"
+    },
+    "matchup": {
+      "thesis": "Clean blocking angles before chasing explosives",
+      "question": "What matters about blocking angles?",
+      "answer": "Pass off movement with a clear assignment and keep the throwing lane usable. An open receiver cannot fix pressure that arrives before the route develops.",
+      "citationNoteIds": [
+        "watch-1",
+        "watch-2",
+        "watch-3",
+        "watch-4"
+      ]
+    },
+    "signals": [
+      {
+        "id": "watch-1",
+        "title": "Blocking angles",
+        "summary": "Make the first contact useful.",
+        "detail": "Watch whether adjacent blockers exchange movement without letting a defender split them. The next passing answer starts with that communication.",
+        "state": "watch",
+        "prompt": "What matters about blocking angles?",
+        "noteId": "watch-1"
+      },
+      {
+        "id": "watch-2",
+        "title": "Quarterback availability",
+        "summary": "Keep the return question open.",
+        "detail": "Prepare the available quarterback to make a timely decision. A changing recovery description should not become an assumed clearance.",
+        "state": "watch",
+        "prompt": "What is settled at quarterback?",
+        "noteId": "watch-2"
+      },
+      {
+        "id": "watch-3",
+        "title": "Receiver involvement",
+        "summary": "Create an early target.",
+        "detail": "Give the outside receivers a route they can win before pressure arrives. Waiting for a late-game desperation throw wastes the value of a favorable matchup.",
+        "state": "watch",
+        "prompt": "How can the receivers matter earlier?",
+        "noteId": "watch-3"
+      },
+      {
+        "id": "watch-4",
+        "title": "Opponent preparation",
+        "summary": "Prepare for uncertainty in the calls.",
+        "detail": "A coordinator change does not reveal the next playbook. Start with run fits, coverage communication and the tackle at the end of the play.",
+        "state": "watch",
+        "prompt": "What does Minnesota’s coaching change mean?",
+        "noteId": "watch-4"
+      }
+    ]
+  },
+  "nextGameNote": "Watch the first pressure pickup and the first tackle in space. A cleaner road start needs both sides to finish the ordinary play.",
+  "notesDisclaimer": "Independent matchup analysis based on linked reporting. Watch points are interpretations, not confirmed outcomes.",
+  "notes": [
+    {
+      "id": "watch-1",
+      "title": "Blocking angles",
+      "topics": [
+        "blocking angles",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:30:46.793Z",
+      "body": "Watch whether adjacent blockers exchange movement without letting a defender split them. The next passing answer starts with that communication."
+    },
+    {
+      "id": "watch-2",
+      "title": "Quarterback availability",
+      "topics": [
+        "quarterback availability",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:30:46.793Z",
+      "body": "Prepare the available quarterback to make a timely decision. A changing recovery description should not become an assumed clearance."
+    },
+    {
+      "id": "watch-3",
+      "title": "Receiver involvement",
+      "topics": [
+        "receiver involvement",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:30:46.793Z",
+      "body": "Give the outside receivers a route they can win before pressure arrives. Waiting for a late-game desperation throw wastes the value of a favorable matchup."
+    },
+    {
+      "id": "watch-4",
+      "title": "Opponent preparation",
+      "topics": [
+        "opponent preparation",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:30:46.793Z",
+      "body": "A coordinator change does not reveal the next playbook. Start with run fits, coverage communication and the tackle at the end of the play."
+    }
+  ]
+}

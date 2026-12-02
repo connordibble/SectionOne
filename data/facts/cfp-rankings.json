@@ -2,144 +2,144 @@
   "season": 2026,
   "ranking": {
     "season": 2026,
-    "week": 11,
-    "weekLabel": "Week 11",
-    "releasedAt": "2026-11-10",
-    "capturedAt": "2026-11-12T00:45:54.946Z",
-    "sourceUrl": "https://www.ncaa.com/rankings/football/fbs/college-football-playoff",
+    "week": 13,
+    "weekLabel": "Week 13",
+    "releasedAt": "2026-11-24",
+    "capturedAt": "2026-12-01T19:16:35.142Z",
+    "sourceUrl": "https://collegefootballplayoff.com/news/2026/11/24/rankings",
     "ranks": [
       {
         "rank": 1,
         "team": "Georgia",
-        "record": "8-1"
+        "record": "10-1"
       },
       {
         "rank": 2,
         "team": "Utah",
-        "record": "9-0"
+        "record": "11-0"
       },
       {
         "rank": 3,
-        "team": "Alabama",
-        "record": "7-2"
+        "team": "Texas",
+        "record": "9-2"
       },
       {
         "rank": 4,
-        "team": "UCLA",
-        "record": "9-0"
+        "team": "Notre Dame",
+        "record": "10-1"
       },
       {
         "rank": 5,
-        "team": "Notre Dame",
-        "record": "8-1"
+        "team": "Tennessee",
+        "record": "9-2"
       },
       {
         "rank": 6,
-        "team": "Texas",
-        "record": "7-2"
+        "team": "Alabama",
+        "record": "9-2"
       },
       {
         "rank": 7,
         "team": "Miami",
-        "record": "8-1"
+        "record": "10-1"
       },
       {
         "rank": 8,
-        "team": "Tennessee",
-        "record": "7-2"
+        "team": "Wake Forest",
+        "record": "10-1"
       },
       {
         "rank": 9,
-        "team": "Indiana",
-        "record": "8-1"
+        "team": "UCLA",
+        "record": "10-1"
       },
       {
         "rank": 10,
         "team": "BYU",
-        "record": "7-2"
+        "record": "9-2"
       },
       {
         "rank": 11,
-        "team": "Kentucky",
-        "record": "7-2"
+        "team": "Texas Tech",
+        "record": "10-1"
       },
       {
         "rank": 12,
-        "team": "Texas Tech",
-        "record": "8-1"
+        "team": "Oregon",
+        "record": "8-3"
       },
       {
         "rank": 13,
-        "team": "Wake Forest",
-        "record": "8-1"
+        "team": "Iowa",
+        "record": "9-2"
       },
       {
         "rank": 14,
-        "team": "Houston",
-        "record": "7-2"
+        "team": "Indiana",
+        "record": "9-2"
       },
       {
         "rank": 15,
-        "team": "Iowa",
-        "record": "7-2"
+        "team": "USC",
+        "record": "8-3"
       },
       {
         "rank": 16,
-        "team": "Oregon",
-        "record": "6-3"
+        "team": "Arizona",
+        "record": "8-3"
       },
       {
         "rank": 17,
-        "team": "South Carolina",
-        "record": "6-3"
+        "team": "Oklahoma",
+        "record": "7-4"
       },
       {
         "rank": 18,
-        "team": "USC",
-        "record": "7-2"
+        "team": "Houston",
+        "record": "8-3"
       },
       {
         "rank": 19,
-        "team": "Ole Miss",
-        "record": "6-3"
+        "team": "Louisville",
+        "record": "8-3"
       },
       {
         "rank": 20,
-        "team": "Ohio State",
-        "record": "6-3"
+        "team": "Florida",
+        "record": "7-4"
       },
       {
         "rank": 21,
-        "team": "LSU",
-        "record": "6-3"
+        "team": "Ohio State",
+        "record": "7-4"
       },
       {
         "rank": 22,
-        "team": "Missouri",
-        "record": "6-3"
+        "team": "Ole Miss",
+        "record": "7-4"
       },
       {
         "rank": 23,
-        "team": "Arizona",
-        "record": "7-2"
+        "team": "Missouri",
+        "record": "7-4"
       },
       {
         "rank": 24,
-        "team": "Boise State",
-        "record": "8-1"
+        "team": "Washington",
+        "record": "7-4"
       },
       {
         "rank": 25,
-        "team": "Oklahoma State",
-        "record": "6-3"
+        "team": "Nebraska",
+        "record": "7-4"
       }
     ],
     "provenance": {
-      "provider": "espn",
-      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/rankings",
-      "retrievedAt": "2026-11-12T00:45:54.946Z",
+      "provider": "published-table",
+      "sourceUrl": "https://collegefootballplayoff.com/news/2026/11/24/rankings",
+      "retrievedAt": "2026-12-01T19:16:35.142Z",
       "verifiedUrl": "https://www.ncaa.com/rankings/football/fbs/college-football-playoff",
-      "throughDate": "2026-11-07"
+      "throughDate": "2026-11-21"
     }
   }
 }

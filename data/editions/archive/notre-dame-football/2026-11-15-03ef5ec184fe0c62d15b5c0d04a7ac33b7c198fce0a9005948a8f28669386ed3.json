@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "teamSlug": "notre-dame-football",
+  "weekOf": "2026-11-15",
+  "publishedAt": "2026-11-18T00:55:20.023Z",
+  "issue": {
+    "season": 2026,
+    "week": 12
+  },
+  "summary": "The backfield’s patience and the defense’s finish are worth carrying forward. The next coverage test asks the secondary to account for more receiving options while keeping the quarterback contained.",
+  "items": [
+    {
+      "id": "w12-walton",
+      "headline": "Jonaz Walton rushes for 141 yards against Boston College",
+      "tldr": "The useful carry starts with the block and a patient cut. Watch whether that timing holds when the next defense changes the look.",
+      "outlet": "Fighting Irish Preview",
+      "tier": "local",
+      "url": "https://fightingirishpreview.com/no-letdown-for-notre-dame-just-momentum/",
+      "publishedAt": "2026-11-15",
+      "grade": {
+        "impact": 4,
+        "echo": 3,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "w12-bc",
+      "headline": "Notre Dame defeats Boston College 41-7",
+      "tldr": "Carry the defensive finish forward without treating the next opponent as the same test. The opening assignments still matter.",
+      "outlet": "Notre Dame Athletics",
+      "tier": "official",
+      "url": "https://fightingirish.com/news/2026/11/14/irish-win-11th-straight-over-boston-college-41-7",
+      "publishedAt": "2026-11-14",
+      "grade": {
+        "impact": 4,
+        "echo": 3,
+        "freshness": 4
+      }
+    },
+    {
+      "id": "w12-faison",
+      "headline": "Jordan Faison becomes a Burlsworth Trophy finalist",
+      "tldr": "This is recognition of a former walk-on’s contribution, not the final award. The next useful catch still needs an available throwing window.",
+      "outlet": "Notre Dame Athletics",
+      "tier": "official",
+      "url": "https://fightingirish.com/news/2026/11/17/faison-named-burlsworth-trophy-finalist",
+      "publishedAt": "2026-11-17T14:28:01Z",
+      "grade": {
+        "impact": 3,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "w12-smu",
+      "headline": "Notre Dame has to defend SMU’s receiving depth",
+      "tldr": "Keep the coverage handoffs clear across the formation. A passing offense with many targets should not get a free receiver through confusion.",
+      "outlet": "SMU Athletics",
+      "tier": "official",
+      "url": "https://smumustangs.com/news/2026/11/17/football-smu-and-no-5-notre-dame-meet-in-south-bend-saturday-at-6-30-pm-ct",
+      "publishedAt": "2026-11-17",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    },
+    {
+      "id": "w12-syracuse",
+      "headline": "Notre Dame-Syracuse is set for noon Eastern on ABC",
+      "tldr": "Use the new road-finale window for planning. Keep it separate from the upcoming home night game.",
+      "outlet": "Fighting Irish Wire via Yahoo Sports",
+      "tier": "local",
+      "url": "https://sports.yahoo.com/articles/notre-dame-announces-start-time-181246367.html",
+      "publishedAt": "2026-11-16T18:12:46Z",
+      "grade": {
+        "impact": 4,
+        "echo": 1,
+        "freshness": 5
+      }
+    }
+  ],
+  "editorial": {
+    "lead": {
+      "headline": "Keep the whole offense useful",
+      "body": "The running lanes and the available receiving answer should work together. On defense, preserve the pressure and coverage discipline without assuming the next passing attack will make the same mistakes.",
+      "noteId": "watch-1"
+    },
+    "matchup": {
+      "thesis": "Make the passing game work for every yard",
+      "question": "What matters against SMU?",
+      "answer": "Keep the route handoffs clear and contain the quarterback when the first throw disappears. The offense can help by using patient carries and protected completions to sustain its own drives.",
+      "citationNoteIds": [
+        "watch-1",
+        "watch-2",
+        "watch-3",
+        "watch-4"
+      ]
+    },
+    "signals": [
+      {
+        "id": "watch-1",
+        "title": "Backfield patience",
+        "summary": "Let the lane develop.",
+        "detail": "Watch the block at the point of attack and the runner’s first cut. A useful carry does not need to become an explosive every time.",
+        "state": "watch",
+        "prompt": "What should the rushing attack preserve?",
+        "noteId": "watch-1"
+      },
+      {
+        "id": "watch-2",
+        "title": "Receiver options",
+        "summary": "Keep the second answer available.",
+        "detail": "A dependable receiver and a clear outlet can keep a series alive. Watch whether the protection gives the route time to become useful.",
+        "state": "watch",
+        "prompt": "What does the receiving group give the offense?",
+        "noteId": "watch-2"
+      },
+      {
+        "id": "watch-3",
+        "title": "Coverage communication",
+        "summary": "Defend the full distribution of targets.",
+        "detail": "Pass off the route without leaving a receiver free when the formation changes. The secondary needs a shared call before the quarterback begins extending the play.",
+        "state": "watch",
+        "prompt": "What matters against SMU?",
+        "noteId": "watch-3"
+      },
+      {
+        "id": "watch-4",
+        "title": "Defensive finish",
+        "summary": "End the play after creating pressure.",
+        "detail": "Keep the pursuit under control and finish at the catch point. A covered down should not become an easy scramble or a missed-tackle gain.",
+        "state": "watch",
+        "prompt": "What should carry forward on defense?",
+        "noteId": "watch-4"
+      }
+    ]
+  },
+  "nextGameNote": "Use the confirmed night home window for the next game. Keep the following road finale’s separate afternoon announcement in the travel plan.",
+  "notesDisclaimer": "Independent matchup analysis based on linked reporting. Watch points are interpretations, not confirmed outcomes.",
+  "notes": [
+    {
+      "id": "watch-1",
+      "title": "Backfield patience",
+      "topics": [
+        "backfield patience",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:55:19.879Z",
+      "body": "Watch the block at the point of attack and the runner’s first cut. A useful carry does not need to become an explosive every time."
+    },
+    {
+      "id": "watch-2",
+      "title": "Receiver options",
+      "topics": [
+        "receiver options",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:55:19.879Z",
+      "body": "A dependable receiver and a clear outlet can keep a series alive. Watch whether the protection gives the route time to become useful."
+    },
+    {
+      "id": "watch-3",
+      "title": "Coverage communication",
+      "topics": [
+        "coverage communication",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:55:19.879Z",
+      "body": "Pass off the route without leaving a receiver free when the formation changes. The secondary needs a shared call before the quarterback begins extending the play."
+    },
+    {
+      "id": "watch-4",
+      "title": "Defensive finish",
+      "topics": [
+        "defensive finish",
+        "matchup"
+      ],
+      "publishedAt": "2026-11-18T00:55:19.879Z",
+      "body": "Keep the pursuit under control and finish at the catch point. A covered down should not become an easy scramble or a missed-tackle gain."
+    }
+  ]
+}
