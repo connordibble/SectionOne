@@ -90,13 +90,12 @@
       "teamDisplayName": "Texas football",
       "seasonYear": 2026,
       "sourceUrl": "https://texaslonghorns.com/sports/football/schedule/2026",
-      "capturedAt": "2026-12-01T19:18:32.310Z",
+      "capturedAt": "2026-12-16T21:43:36.869Z",
       "timeZone": "America/Chicago",
       "provenance": {
         "provider": "official",
-        "sourceUrl": "https://texaslonghorns.com/sports/football/stats/2026",
-        "retrievedAt": "2026-12-01T19:18:32.310Z",
-        "officialVerifiedAt": "2026-12-01T19:18:32.310Z"
+        "sourceUrl": "https://www.ncaa.com/news/football/article/2026-12-13/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times",
+        "retrievedAt": "2026-12-16T21:43:18.000Z"
       },
       "games": [
         {
@@ -394,11 +393,36 @@
           "dateLabel": "Saturday, December 5",
           "startsAt": "2026-12-05T15:00:00-06:00",
           "date": "2026-12-05",
-          "status": "scheduled",
+          "status": "final",
           "kickoff": "3 p.m. CT",
           "venue": "Mercedes-Benz Stadium, Atlanta, GA",
           "tv": "ABC",
           "phase": "conference-championship",
+          "opponentClassification": "fbs",
+          "opponentRankAtKickoff": {
+            "pollId": "ap",
+            "rank": 1,
+            "gameDate": "2026-12-05",
+            "sourceUrl": "https://www.espn.com/college-football/game/_/gameId/401869545",
+            "checkedAt": "2026-12-16T21:43:36.869Z"
+          },
+          "result": {
+            "teamScore": 17,
+            "opponentScore": 34
+          }
+        },
+        {
+          "id": "texas-football-2026-cfp-first-round",
+          "opponent": "Boise State",
+          "site": "home",
+          "dateLabel": "Saturday, December 19",
+          "startsAt": "2026-12-19T15:30:00-05:00",
+          "date": "2026-12-19",
+          "status": "scheduled",
+          "kickoff": "2:30 p.m. CST",
+          "venue": "DKR-Texas Memorial Stadium, Austin",
+          "tv": "TNT / truTV / HBO Max",
+          "phase": "postseason",
           "opponentClassification": "fbs"
         }
       ]
@@ -1266,13 +1290,12 @@
       "teamDisplayName": "LSU football",
       "seasonYear": 2026,
       "sourceUrl": "https://lsusports.net/sports/fb/schedule/season/2026",
-      "capturedAt": "2026-12-01T19:18:32.310Z",
+      "capturedAt": "2026-12-16T21:43:18.000Z",
       "timeZone": "America/Chicago",
       "provenance": {
         "provider": "official",
-        "sourceUrl": "https://lsusports.net/sports/fb/schedule/season/2026",
-        "retrievedAt": "2026-12-01T19:18:32.310Z",
-        "officialVerifiedAt": "2026-12-01T19:18:32.310Z"
+        "sourceUrl": "https://www.ncaa.com/news/football/article/2026-12-13/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times",
+        "retrievedAt": "2026-12-16T21:43:18.000Z"
       },
       "games": [
         {
@@ -1562,6 +1585,20 @@
             "teamScore": 25,
             "opponentScore": 10
           }
+        },
+        {
+          "id": "lsu-football-2026-liberty-bowl",
+          "opponent": "Iowa State",
+          "site": "neutral",
+          "dateLabel": "Saturday, January 2",
+          "startsAt": "2027-01-02T19:30:00-05:00",
+          "date": "2027-01-02",
+          "status": "scheduled",
+          "kickoff": "6:30 p.m. CST",
+          "venue": "Simmons Bank Liberty Stadium, Memphis",
+          "tv": "ABC",
+          "phase": "postseason",
+          "opponentClassification": "fbs"
         }
       ]
     }
@@ -1653,13 +1690,12 @@
       "teamDisplayName": "Northwestern football",
       "seasonYear": 2026,
       "sourceUrl": "https://nusports.com/sports/football/schedule",
-      "capturedAt": "2026-12-01T19:18:32.310Z",
+      "capturedAt": "2026-12-16T21:43:18.000Z",
       "timeZone": "America/Chicago",
       "provenance": {
         "provider": "official",
-        "sourceUrl": "https://nusports.com/news/2026/11/28/cats-close-regular-season-with-31-17-rivalry-win-over-illinois",
-        "retrievedAt": "2026-12-01T19:18:32.310Z",
-        "officialVerifiedAt": "2026-12-01T19:18:32.310Z"
+        "sourceUrl": "https://www.ncaa.com/news/football/article/2026-12-13/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times",
+        "retrievedAt": "2026-12-16T21:43:18.000Z"
       },
       "games": [
         {
@@ -1949,6 +1985,20 @@
             "teamScore": 31,
             "opponentScore": 17
           }
+        },
+        {
+          "id": "northwestern-football-2026-pinstripe-bowl",
+          "opponent": "Virginia",
+          "site": "neutral",
+          "dateLabel": "Saturday, December 26",
+          "startsAt": "2026-12-26T12:00:00-05:00",
+          "date": "2026-12-26",
+          "status": "scheduled",
+          "kickoff": "11 a.m. CST",
+          "venue": "Yankee Stadium, Bronx",
+          "tv": "ABC",
+          "phase": "postseason",
+          "opponentClassification": "fbs"
         }
       ]
     }
@@ -2427,13 +2477,12 @@
       "teamDisplayName": "Alabama football",
       "seasonYear": 2026,
       "sourceUrl": "https://rolltide.com/sports/football/schedule",
-      "capturedAt": "2026-12-01T19:18:32.310Z",
+      "capturedAt": "2026-12-16T21:43:18.000Z",
       "timeZone": "America/Chicago",
       "provenance": {
         "provider": "official",
-        "sourceUrl": "https://rolltide.com/sports/football/schedule",
-        "retrievedAt": "2026-12-01T19:18:32.310Z",
-        "officialVerifiedAt": "2026-12-01T19:18:32.310Z"
+        "sourceUrl": "https://www.ncaa.com/news/football/article/2026-12-13/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times",
+        "retrievedAt": "2026-12-16T21:43:18.000Z"
       },
       "games": [
         {
@@ -2723,6 +2772,20 @@
             "teamScore": 23,
             "opponentScore": 30
           }
+        },
+        {
+          "id": "alabama-football-2026-gasparilla-bowl",
+          "opponent": "Cincinnati",
+          "site": "neutral",
+          "dateLabel": "Friday, December 18",
+          "startsAt": "2026-12-18T14:30:00-05:00",
+          "date": "2026-12-18",
+          "status": "scheduled",
+          "kickoff": "1:30 p.m. CST",
+          "venue": "Raymond James Stadium, Tampa",
+          "tv": "ESPN",
+          "phase": "postseason",
+          "opponentClassification": "fbs"
         }
       ]
     }
@@ -2815,13 +2878,12 @@
       "teamDisplayName": "Georgia football",
       "seasonYear": 2026,
       "sourceUrl": "https://georgiadogs.com/sports/football/schedule",
-      "capturedAt": "2026-12-01T19:18:32.310Z",
+      "capturedAt": "2026-12-16T21:43:36.869Z",
       "timeZone": "America/New_York",
       "provenance": {
         "provider": "official",
-        "sourceUrl": "https://georgiadogs.com/sports/football/stats/2026",
-        "retrievedAt": "2026-12-01T19:18:32.310Z",
-        "officialVerifiedAt": "2026-12-01T19:18:32.310Z"
+        "sourceUrl": "https://www.ncaa.com/news/football/article/2026-12-13/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times",
+        "retrievedAt": "2026-12-16T21:43:18.000Z"
       },
       "games": [
         {
@@ -3119,11 +3181,36 @@
           "dateLabel": "Saturday, December 5",
           "startsAt": "2026-12-05T16:00:00-05:00",
           "date": "2026-12-05",
-          "status": "scheduled",
+          "status": "final",
           "kickoff": "4 p.m. ET",
           "venue": "Mercedes-Benz Stadium, Atlanta, GA",
           "tv": "ABC",
           "phase": "conference-championship",
+          "opponentClassification": "fbs",
+          "opponentRankAtKickoff": {
+            "pollId": "ap",
+            "rank": 3,
+            "gameDate": "2026-12-05",
+            "sourceUrl": "https://www.espn.com/college-football/game/_/gameId/401869545",
+            "checkedAt": "2026-12-16T21:43:36.869Z"
+          },
+          "result": {
+            "teamScore": 34,
+            "opponentScore": 17
+          }
+        },
+        {
+          "id": "georgia-football-2026-peach-bowl",
+          "opponent": "BYU or Indiana",
+          "site": "neutral",
+          "dateLabel": "Friday, January 1",
+          "startsAt": "2027-01-01T16:00:00-05:00",
+          "date": "2027-01-01",
+          "status": "scheduled",
+          "kickoff": "4 p.m. EST",
+          "venue": "Mercedes-Benz Stadium, Atlanta",
+          "tv": null,
+          "phase": "postseason",
           "opponentClassification": "fbs"
         }
       ]
@@ -3215,13 +3302,12 @@
       "teamDisplayName": "Notre Dame football",
       "seasonYear": 2026,
       "sourceUrl": "https://fightingirish.com/news/2026/11/14/irish-win-11th-straight-over-boston-college-41-7",
-      "capturedAt": "2026-12-01T19:18:32.310Z",
+      "capturedAt": "2026-12-16T21:43:18.000Z",
       "timeZone": "America/New_York",
       "provenance": {
         "provider": "official",
-        "sourceUrl": "https://fightingirish.com/sports/football/schedule/season/2026-27",
-        "retrievedAt": "2026-12-01T19:18:32.310Z",
-        "officialVerifiedAt": "2026-12-01T19:18:32.310Z"
+        "sourceUrl": "https://www.ncaa.com/news/football/article/2026-12-13/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times",
+        "retrievedAt": "2026-12-16T21:43:18.000Z"
       },
       "games": [
         {
@@ -3511,6 +3597,20 @@
             "teamScore": 52,
             "opponentScore": 17
           }
+        },
+        {
+          "id": "notre-dame-football-2026-cotton-bowl",
+          "opponent": "Tennessee or Iowa",
+          "site": "neutral",
+          "dateLabel": "Friday, January 1",
+          "startsAt": "2027-01-01T12:00:00-05:00",
+          "date": "2027-01-01",
+          "status": "scheduled",
+          "kickoff": "12 p.m. EST",
+          "venue": "AT&T Stadium, Arlington",
+          "tv": null,
+          "phase": "postseason",
+          "opponentClassification": "fbs"
         }
       ]
     }
@@ -3985,13 +4085,12 @@
       "teamDisplayName": "Penn State football",
       "seasonYear": 2026,
       "sourceUrl": "https://gopsusports.com/sports/football/schedule",
-      "capturedAt": "2026-12-01T19:18:32.310Z",
+      "capturedAt": "2026-12-16T21:43:18.000Z",
       "timeZone": "America/New_York",
       "provenance": {
         "provider": "official",
-        "sourceUrl": "https://gopsusports.com/news/2026/11/28/penn-state-football-earns-27-26-comeback-win-at-maryland",
-        "retrievedAt": "2026-12-01T19:18:32.310Z",
-        "officialVerifiedAt": "2026-12-01T19:18:32.310Z"
+        "sourceUrl": "https://www.ncaa.com/news/football/article/2026-12-13/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times",
+        "retrievedAt": "2026-12-16T21:43:18.000Z"
       },
       "games": [
         {
@@ -4281,6 +4380,20 @@
             "teamScore": 27,
             "opponentScore": 26
           }
+        },
+        {
+          "id": "penn-state-football-2026-music-city-bowl",
+          "opponent": "Kentucky",
+          "site": "neutral",
+          "dateLabel": "Wednesday, December 30",
+          "startsAt": "2026-12-30T15:00:00-05:00",
+          "date": "2026-12-30",
+          "status": "scheduled",
+          "kickoff": "3 p.m. EST",
+          "venue": "Nissan Stadium, Nashville",
+          "tv": "ESPN",
+          "phase": "postseason",
+          "opponentClassification": "fbs"
         }
       ]
     }
@@ -4369,13 +4482,12 @@
       "teamDisplayName": "Miami football",
       "seasonYear": 2026,
       "sourceUrl": "https://miamihurricanes.com/sports/football/schedule",
-      "capturedAt": "2026-12-01T19:18:32.310Z",
+      "capturedAt": "2026-12-16T21:43:36.869Z",
       "timeZone": "America/New_York",
       "provenance": {
         "provider": "official",
-        "sourceUrl": "https://admin.theacc.com/schedule.aspx?schedule=4615",
-        "retrievedAt": "2026-12-01T19:18:32.310Z",
-        "officialVerifiedAt": "2026-12-01T19:18:32.310Z"
+        "sourceUrl": "https://www.ncaa.com/news/football/article/2026-12-13/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times",
+        "retrievedAt": "2026-12-16T21:43:18.000Z"
       },
       "games": [
         {
@@ -4673,11 +4785,36 @@
           "dateLabel": "Saturday, December 5",
           "startsAt": "2026-12-05T12:00:00-05:00",
           "date": "2026-12-05",
-          "status": "scheduled",
+          "status": "final",
           "kickoff": "Noon ET",
           "venue": "Bank of America Stadium, Charlotte, NC",
           "tv": "ABC",
           "phase": "conference-championship",
+          "opponentClassification": "fbs",
+          "opponentRankAtKickoff": {
+            "pollId": "ap",
+            "rank": 7,
+            "gameDate": "2026-12-05",
+            "sourceUrl": "https://www.espn.com/college-football/game/_/gameId/401858318",
+            "checkedAt": "2026-12-16T21:43:36.869Z"
+          },
+          "result": {
+            "teamScore": 31,
+            "opponentScore": 34
+          }
+        },
+        {
+          "id": "miami-football-2026-cfp-first-round",
+          "opponent": "Texas Tech",
+          "site": "home",
+          "dateLabel": "Saturday, December 19",
+          "startsAt": "2026-12-19T19:30:00-05:00",
+          "date": "2026-12-19",
+          "status": "scheduled",
+          "kickoff": "7:30 p.m. EST",
+          "venue": "Hard Rock Stadium, Miami Gardens",
+          "tv": "TNT / truTV / HBO Max",
+          "phase": "postseason",
           "opponentClassification": "fbs"
         }
       ]
@@ -4766,13 +4903,12 @@
       "teamDisplayName": "Tennessee football",
       "seasonYear": 2026,
       "sourceUrl": "https://utsports.com/sports/football/schedule",
-      "capturedAt": "2026-12-01T19:18:32.310Z",
+      "capturedAt": "2026-12-16T21:43:18.000Z",
       "timeZone": "America/New_York",
       "provenance": {
         "provider": "official",
-        "sourceUrl": "https://utsports.com/sports/football/",
-        "retrievedAt": "2026-12-01T19:18:32.310Z",
-        "officialVerifiedAt": "2026-12-01T19:18:32.310Z"
+        "sourceUrl": "https://www.ncaa.com/news/football/article/2026-12-13/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times",
+        "retrievedAt": "2026-12-16T21:43:18.000Z"
       },
       "games": [
         {
@@ -5062,6 +5198,20 @@
             "teamScore": 26,
             "opponentScore": 12
           }
+        },
+        {
+          "id": "tennessee-football-2026-cfp-first-round",
+          "opponent": "Iowa",
+          "site": "home",
+          "dateLabel": "Saturday, December 19",
+          "startsAt": "2026-12-19T12:00:00-05:00",
+          "date": "2026-12-19",
+          "status": "scheduled",
+          "kickoff": "12 p.m. EST",
+          "venue": "Neyland Stadium, Knoxville",
+          "tv": "ABC / ESPN",
+          "phase": "postseason",
+          "opponentClassification": "fbs"
         }
       ]
     }
@@ -5150,13 +5300,12 @@
       "teamDisplayName": "BYU football",
       "seasonYear": 2026,
       "sourceUrl": "https://byucougars.com/sports/football/schedule",
-      "capturedAt": "2026-12-01T19:18:32.310Z",
+      "capturedAt": "2026-12-16T21:43:18.000Z",
       "timeZone": "America/Denver",
       "provenance": {
         "provider": "official",
-        "sourceUrl": "https://byucougars.com/sports/football/schedule/season/2026",
-        "retrievedAt": "2026-12-01T19:18:32.310Z",
-        "officialVerifiedAt": "2026-12-01T19:18:32.310Z"
+        "sourceUrl": "https://www.ncaa.com/news/football/article/2026-12-13/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times",
+        "retrievedAt": "2026-12-16T21:43:18.000Z"
       },
       "games": [
         {
@@ -5446,6 +5595,20 @@
             "teamScore": 42,
             "opponentScore": 10
           }
+        },
+        {
+          "id": "byu-football-2026-cfp-first-round",
+          "opponent": "Indiana",
+          "site": "home",
+          "dateLabel": "Friday, December 18",
+          "startsAt": "2026-12-18T20:00:00-05:00",
+          "date": "2026-12-18",
+          "status": "scheduled",
+          "kickoff": "6 p.m. MST",
+          "venue": "LaVell Edwards Stadium, Provo",
+          "tv": "ESPN",
+          "phase": "postseason",
+          "opponentClassification": "fbs"
         }
       ]
     }
@@ -5533,13 +5696,12 @@
       "teamDisplayName": "Texas Tech football",
       "seasonYear": 2026,
       "sourceUrl": "https://texastech.com/sports/football/schedule",
-      "capturedAt": "2026-12-01T19:18:32.310Z",
+      "capturedAt": "2026-12-16T21:43:36.869Z",
       "timeZone": "America/Chicago",
       "provenance": {
         "provider": "official",
-        "sourceUrl": "https://texastech.com/sports/football/stats/2026",
-        "retrievedAt": "2026-12-01T19:18:32.310Z",
-        "officialVerifiedAt": "2026-12-01T19:18:32.310Z"
+        "sourceUrl": "https://www.ncaa.com/news/football/article/2026-12-13/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times",
+        "retrievedAt": "2026-12-16T21:43:18.000Z"
       },
       "games": [
         {
@@ -5837,11 +5999,36 @@
           "dateLabel": "Friday, December 4",
           "startsAt": "2026-12-04T19:00:00-06:00",
           "date": "2026-12-04",
-          "status": "scheduled",
+          "status": "final",
           "kickoff": "7 p.m. CT",
           "venue": "AT&T Stadium, Arlington, TX",
           "tv": "ABC",
           "phase": "conference-championship",
+          "opponentClassification": "fbs",
+          "opponentRankAtKickoff": {
+            "pollId": "ap",
+            "rank": 2,
+            "gameDate": "2026-12-04",
+            "sourceUrl": "https://www.espn.com/college-football/game/_/gameId/401869533",
+            "checkedAt": "2026-12-16T21:43:36.869Z"
+          },
+          "result": {
+            "teamScore": 33,
+            "opponentScore": 34
+          }
+        },
+        {
+          "id": "texas-tech-football-2026-cfp-first-round",
+          "opponent": "Miami",
+          "site": "away",
+          "dateLabel": "Saturday, December 19",
+          "startsAt": "2026-12-19T19:30:00-05:00",
+          "date": "2026-12-19",
+          "status": "scheduled",
+          "kickoff": "6:30 p.m. CST",
+          "venue": "Hard Rock Stadium, Miami Gardens",
+          "tv": "TNT / truTV / HBO Max",
+          "phase": "postseason",
           "opponentClassification": "fbs"
         }
       ]
@@ -5930,13 +6117,12 @@
       "teamDisplayName": "Indiana football",
       "seasonYear": 2026,
       "sourceUrl": "https://iuhoosiers.com/sports/football/schedule",
-      "capturedAt": "2026-12-01T19:18:32.310Z",
+      "capturedAt": "2026-12-16T21:43:36.869Z",
       "timeZone": "America/New_York",
       "provenance": {
         "provider": "official",
-        "sourceUrl": "https://iuhoosiers.com/sports/football/stats/2026",
-        "retrievedAt": "2026-12-01T19:18:32.310Z",
-        "officialVerifiedAt": "2026-12-01T19:18:32.310Z"
+        "sourceUrl": "https://www.ncaa.com/news/football/article/2026-12-13/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times",
+        "retrievedAt": "2026-12-16T21:43:18.000Z"
       },
       "games": [
         {
@@ -6234,11 +6420,36 @@
           "dateLabel": "Saturday, December 5",
           "startsAt": "2026-12-05T20:00:00-05:00",
           "date": "2026-12-05",
-          "status": "scheduled",
+          "status": "final",
           "kickoff": "8 p.m. ET",
           "venue": "Lucas Oil Stadium, Indianapolis, IN",
           "tv": "FOX",
           "phase": "conference-championship",
+          "opponentClassification": "fbs",
+          "opponentRankAtKickoff": {
+            "pollId": "ap",
+            "rank": 14,
+            "gameDate": "2026-12-05",
+            "sourceUrl": "https://www.espn.com/college-football/game/_/gameId/401869534",
+            "checkedAt": "2026-12-16T21:43:36.869Z"
+          },
+          "result": {
+            "teamScore": 31,
+            "opponentScore": 21
+          }
+        },
+        {
+          "id": "indiana-football-2026-cfp-first-round",
+          "opponent": "BYU",
+          "site": "away",
+          "dateLabel": "Friday, December 18",
+          "startsAt": "2026-12-18T20:00:00-05:00",
+          "date": "2026-12-18",
+          "status": "scheduled",
+          "kickoff": "8 p.m. EST",
+          "venue": "LaVell Edwards Stadium, Provo",
+          "tv": "ESPN",
+          "phase": "postseason",
           "opponentClassification": "fbs"
         }
       ]
@@ -6329,13 +6540,12 @@
       "teamDisplayName": "Boise State football",
       "seasonYear": 2026,
       "sourceUrl": "https://broncosports.com/sports/football/schedule",
-      "capturedAt": "2026-12-01T19:18:32.310Z",
+      "capturedAt": "2026-12-16T21:43:36.869Z",
       "timeZone": "America/Denver",
       "provenance": {
         "provider": "official",
-        "sourceUrl": "https://pac-12.com/schedule.aspx?schedule=9206",
-        "retrievedAt": "2026-12-01T19:18:32.310Z",
-        "officialVerifiedAt": "2026-12-01T19:18:32.310Z"
+        "sourceUrl": "https://www.ncaa.com/news/football/article/2026-12-13/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times",
+        "retrievedAt": "2026-12-16T21:43:18.000Z"
       },
       "games": [
         {
@@ -6633,11 +6843,36 @@
           "dateLabel": "Friday, December 4",
           "startsAt": "2026-12-04T18:00:00-07:00",
           "date": "2026-12-04",
-          "status": "scheduled",
+          "status": "final",
           "kickoff": "6 p.m. MT",
           "venue": "Albertsons Stadium, Boise, ID",
           "tv": "CBS",
           "phase": "conference-championship",
+          "opponentClassification": "fbs",
+          "opponentRankAtKickoff": {
+            "pollId": "ap",
+            "rank": null,
+            "gameDate": "2026-12-04",
+            "sourceUrl": "https://www.espn.com/college-football/game/_/gameId/401869542",
+            "checkedAt": "2026-12-16T21:43:36.869Z"
+          },
+          "result": {
+            "teamScore": 28,
+            "opponentScore": 17
+          }
+        },
+        {
+          "id": "boise-state-football-2026-cfp-first-round",
+          "opponent": "Texas",
+          "site": "away",
+          "dateLabel": "Saturday, December 19",
+          "startsAt": "2026-12-19T15:30:00-05:00",
+          "date": "2026-12-19",
+          "status": "scheduled",
+          "kickoff": "1:30 p.m. MST",
+          "venue": "DKR-Texas Memorial Stadium, Austin",
+          "tv": "TNT / truTV / HBO Max",
+          "phase": "postseason",
           "opponentClassification": "fbs"
         }
       ]
@@ -6727,13 +6962,12 @@
       "teamDisplayName": "James Madison football",
       "seasonYear": 2026,
       "sourceUrl": "https://jmusports.com/sports/football/schedule",
-      "capturedAt": "2026-12-01T19:18:32.310Z",
+      "capturedAt": "2026-12-16T21:43:18.000Z",
       "timeZone": "America/New_York",
       "provenance": {
         "provider": "official",
-        "sourceUrl": "https://jmusports.com/sports/football/stats/2026",
-        "retrievedAt": "2026-12-01T19:18:32.310Z",
-        "officialVerifiedAt": "2026-12-01T19:18:32.310Z"
+        "sourceUrl": "https://www.ncaa.com/news/football/article/2026-12-13/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times",
+        "retrievedAt": "2026-12-16T21:43:18.000Z"
       },
       "games": [
         {
@@ -7023,6 +7257,20 @@
             "teamScore": 66,
             "opponentScore": 10
           }
+        },
+        {
+          "id": "james-madison-football-2026-fenway-bowl",
+          "opponent": "Pittsburgh",
+          "site": "neutral",
+          "dateLabel": "Saturday, December 26",
+          "startsAt": "2026-12-26T14:00:00-05:00",
+          "date": "2026-12-26",
+          "status": "scheduled",
+          "kickoff": "2 p.m. EST",
+          "venue": "Fenway Park, Boston",
+          "tv": "ESPN",
+          "phase": "postseason",
+          "opponentClassification": "fbs"
         }
       ]
     }
@@ -7111,13 +7359,12 @@
       "teamDisplayName": "App State football",
       "seasonYear": 2026,
       "sourceUrl": "https://appstatesports.com/sports/football/schedule",
-      "capturedAt": "2026-12-01T19:18:32.310Z",
+      "capturedAt": "2026-12-16T21:43:18.000Z",
       "timeZone": "America/New_York",
       "provenance": {
         "provider": "official",
-        "sourceUrl": "https://appstatesports.com/sports/football/stats/2026",
-        "retrievedAt": "2026-12-01T19:18:32.310Z",
-        "officialVerifiedAt": "2026-12-01T19:18:32.310Z"
+        "sourceUrl": "https://www.ncaa.com/news/football/article/2026-12-13/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times",
+        "retrievedAt": "2026-12-16T21:43:18.000Z"
       },
       "games": [
         {
@@ -7407,6 +7654,20 @@
             "teamScore": 13,
             "opponentScore": 20
           }
+        },
+        {
+          "id": "app-state-football-2026-myrtle-beach-bowl",
+          "opponent": "Middle Tennessee",
+          "site": "neutral",
+          "dateLabel": "Monday, December 21",
+          "startsAt": "2026-12-21T11:00:00-05:00",
+          "date": "2026-12-21",
+          "status": "scheduled",
+          "kickoff": "11 a.m. EST",
+          "venue": "Brooks Stadium, Conway",
+          "tv": "ESPN",
+          "phase": "postseason",
+          "opponentClassification": "fbs"
         }
       ]
     }
@@ -7494,13 +7755,12 @@
       "teamDisplayName": "Fresno State football",
       "seasonYear": 2026,
       "sourceUrl": "https://gobulldogs.com/sports/football/schedule",
-      "capturedAt": "2026-12-01T19:18:32.310Z",
+      "capturedAt": "2026-12-16T21:43:18.000Z",
       "timeZone": "America/Los_Angeles",
       "provenance": {
         "provider": "official",
-        "sourceUrl": "https://gobulldogs.com/sports/football/schedule/1944",
-        "retrievedAt": "2026-12-01T19:18:32.310Z",
-        "officialVerifiedAt": "2026-12-01T19:18:32.310Z"
+        "sourceUrl": "https://www.ncaa.com/news/football/article/2026-12-13/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times",
+        "retrievedAt": "2026-12-16T21:43:18.000Z"
       },
       "games": [
         {
@@ -7790,6 +8050,20 @@
             "teamScore": 10,
             "opponentScore": 38
           }
+        },
+        {
+          "id": "fresno-state-football-2026-san-juan-bowl",
+          "opponent": "South Alabama",
+          "site": "neutral",
+          "dateLabel": "Wednesday, December 16",
+          "startsAt": "2026-12-16T19:30:00-05:00",
+          "date": "2026-12-16",
+          "status": "scheduled",
+          "kickoff": "4:30 p.m. PST",
+          "venue": "Hiram Bithorn Stadium, San Juan",
+          "tv": "CBSSN",
+          "phase": "postseason",
+          "opponentClassification": "fbs"
         }
       ]
     }

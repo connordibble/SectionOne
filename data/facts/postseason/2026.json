@@ -72,7 +72,239 @@
     "alternates": { "wins": 5, "losses": 7, "minimumApr": 930 }
   },
   "confirmed": {
-    "playoffField": null,
-    "bowlSelections": []
+    "playoffField": {
+      "announcedAt": "2026-12-06",
+      "sourceUrl": "https://www.ncaa.com/news/football/article/2026-12-06/college-football-playoff-bracket-schedule-rankings-seeds",
+      "seeds": [
+        {
+          "seed": 1,
+          "team": "Georgia",
+          "bid": "automatic"
+        },
+        {
+          "seed": 2,
+          "team": "Utah",
+          "bid": "automatic"
+        },
+        {
+          "seed": 3,
+          "team": "Notre Dame",
+          "bid": "automatic"
+        },
+        {
+          "seed": 4,
+          "team": "Wake Forest",
+          "bid": "automatic"
+        },
+        {
+          "seed": 5,
+          "team": "Texas",
+          "bid": "at-large"
+        },
+        {
+          "seed": 6,
+          "team": "Tennessee",
+          "bid": "at-large"
+        },
+        {
+          "seed": 7,
+          "team": "Miami",
+          "bid": "at-large"
+        },
+        {
+          "seed": 8,
+          "team": "BYU",
+          "bid": "at-large"
+        },
+        {
+          "seed": 9,
+          "team": "Indiana",
+          "bid": "automatic"
+        },
+        {
+          "seed": 10,
+          "team": "Texas Tech",
+          "bid": "at-large"
+        },
+        {
+          "seed": 11,
+          "team": "Iowa",
+          "bid": "at-large"
+        },
+        {
+          "seed": 12,
+          "team": "Boise State",
+          "bid": "automatic"
+        }
+      ]
+    },
+    "bowlSelections": [
+      {
+        "team": "Fresno State",
+        "bowl": "San Juan Bowl",
+        "date": "2026-12-16",
+        "opponent": "South Alabama",
+        "announcedAt": "2026-12-06",
+        "sourceUrl": "https://www.ncaa.com/news/football/article/2026-12-13/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+      },
+      {
+        "team": "Alabama",
+        "bowl": "Gasparilla Bowl",
+        "date": "2026-12-18",
+        "opponent": "Cincinnati",
+        "announcedAt": "2026-12-06",
+        "sourceUrl": "https://www.ncaa.com/news/football/article/2026-12-13/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+      },
+      {
+        "team": "App State",
+        "bowl": "Myrtle Beach Bowl",
+        "date": "2026-12-21",
+        "opponent": "Middle Tennessee",
+        "announcedAt": "2026-12-06",
+        "sourceUrl": "https://www.ncaa.com/news/football/article/2026-12-13/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+      },
+      {
+        "team": "Northwestern",
+        "bowl": "Pinstripe Bowl",
+        "date": "2026-12-26",
+        "opponent": "Virginia",
+        "announcedAt": "2026-12-06",
+        "sourceUrl": "https://www.ncaa.com/news/football/article/2026-12-13/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+      },
+      {
+        "team": "James Madison",
+        "bowl": "Fenway Bowl",
+        "date": "2026-12-26",
+        "opponent": "Pittsburgh",
+        "announcedAt": "2026-12-06",
+        "sourceUrl": "https://www.ncaa.com/news/football/article/2026-12-13/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+      },
+      {
+        "team": "Penn State",
+        "bowl": "Music City Bowl",
+        "date": "2026-12-30",
+        "opponent": "Kentucky",
+        "announcedAt": "2026-12-06",
+        "sourceUrl": "https://www.ncaa.com/news/football/article/2026-12-13/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+      },
+      {
+        "team": "LSU",
+        "bowl": "Liberty Bowl",
+        "date": "2027-01-02",
+        "opponent": "Iowa State",
+        "announcedAt": "2026-12-06",
+        "sourceUrl": "https://www.ncaa.com/news/football/article/2026-12-13/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+      }
+    ],
+    "teamNotes": {
+      "Kansas": {
+        "label": "Offseason",
+        "text": "Three losses by five points combined. UCF beat Kansas by one, then BYU and Oklahoma State each won by two. The Jayhawks needed two of those three to get to six wins.",
+        "sourceUrl": "https://www.ncaa.com/news/football/article/2026-12-13/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times",
+        "detail": "Lance Leipold signed 16 players on the first day of the early period. The question for spring is who can help a defense that gave up 80 points in its last two games.",
+        "detailUrl": "https://kuathletics.com/news/2026/12/2/kansas-football-introduces-2027-signing-class"
+      },
+      "Utah State": {
+        "label": "Offseason",
+        "text": "Utah State got its fifth win in the finale. The Aggies had two shots at a sixth that are hard to forget, a 16–14 loss to Washington and a 20–17 loss to Texas State.",
+        "sourceUrl": "https://www.ncaa.com/news/football/article/2026-12-13/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times",
+        "detail": "Oregon State comes to Logan in 2027 after beating the Aggies by seven this fall. It’s one of a school-record seven home games at Jim Laub Family Stadium.",
+        "detailUrl": "https://utahstateaggies.com/news/2026/12/9/2027-utah-state-football-season-ticket-renewals-available-now.aspx"
+      },
+      "Michigan": {
+        "label": "Offseason",
+        "text": "Michigan opted out of a bowl at 6–6. The Wolverines scored seven against Oregon, 18 against UCLA and nothing in Columbus.",
+        "sourceUrl": "https://www.on3.com/news/michigan-declines-bowl-invitation-amid-kyle-whittingham-firing-disappointing-6-6-season/",
+        "detail": "Jake Dickert has his first spring in Ann Arbor coming up. One job stands out. Michigan scored fewer than 20 points nine times this season.",
+        "detailUrl": "https://mgoblue.com/news/2026/12/11/a-new-chapter-in-michigan-football-jake-dickert-named-j-ira-and-nicki-harris-family-head-football-coach"
+      },
+      "Ohio State": {
+        "label": "Offseason",
+        "text": "Ohio State passed on a bowl after beating Michigan 45–0. The loss that still stings is the one in Lincoln. The Buckeyes scored 28 against Nebraska and lost by three.",
+        "sourceUrl": "https://www.fox19.com/2026/12/04/ohio-state-opts-out-bowl-game/",
+        "detail": "Ohio State announced 24 signees on Dec. 2. I’d start spring practice by looking for defensive help against the teams that gave the Buckeyes trouble. USC, Oregon and Nebraska each scored at least 30.",
+        "detailUrl": "https://ohiostatebuckeyes.com/news/2026/12/2/football-buckeyes-ink-top-signing-class-in-big-ten"
+      },
+      "Georgia": {
+        "label": "Peach Bowl",
+        "text": "Georgia has already won once in Atlanta this December. Now the Bulldogs get a bye and a Peach Bowl date with the winner in Provo.",
+        "sourceUrl": "https://www.ncaa.com/news/football/article/2026-12-13/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+      },
+      "Notre Dame": {
+        "label": "Cotton Bowl",
+        "text": "The Irish have beaten five straight opponents since the loss to BYU. Iowa and Tennessee play in Knoxville for the other spot in the Cotton Bowl.",
+        "sourceUrl": "https://www.ncaa.com/news/football/article/2026-12-13/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+      },
+      "Texas": {
+        "label": "CFP first round",
+        "text": "Texas beat LSU 22–21 and Texas A&M 16–6. Boise State scored at least 27 in all but one game. Can Texas afford to settle for three inside the 20?",
+        "sourceUrl": "https://www.ncaa.com/news/football/article/2026-12-13/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+      },
+      "Boise State": {
+        "label": "CFP first round",
+        "text": "The Broncos scored 27 in a seven-point loss to Oregon. Texas has allowed more than 27 just once, against Georgia in Atlanta.",
+        "sourceUrl": "https://www.ncaa.com/news/football/article/2026-12-13/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+      },
+      "BYU": {
+        "label": "CFP first round",
+        "text": "Indiana won 13–6 against Michigan and 20–17 against Nebraska. BYU has already won a game like that, 17–10 against TCU. A short field could be worth more than usual in Provo.",
+        "sourceUrl": "https://www.ncaa.com/news/football/article/2026-12-13/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+      },
+      "Indiana": {
+        "label": "CFP first round",
+        "text": "BYU handed Notre Dame its only loss, 28–24. Indiana’s two losses came by a combined seven points. I’d keep the offense out there on fourth-and-short in BYU territory.",
+        "sourceUrl": "https://www.ncaa.com/news/football/article/2026-12-13/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+      },
+      "Tennessee": {
+        "label": "CFP first round",
+        "text": "The winner gets Notre Dame in Arlington. Tennessee has lost twice, both by a field goal, and hasn’t given up more than 13 points in a game since South Carolina.",
+        "sourceUrl": "https://www.ncaa.com/news/football/article/2026-12-13/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+      },
+      "Miami": {
+        "label": "CFP first round",
+        "text": "Miami and Texas Tech scored 64 points between them on championship weekend. Both lost. The winner gets Utah in the Fiesta Bowl.",
+        "sourceUrl": "https://www.ncaa.com/news/football/article/2026-12-13/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+      },
+      "Texas Tech": {
+        "label": "CFP first round",
+        "text": "A win in Miami would give Tech another shot at Utah less than a month after losing the Big 12 title game 34–33.",
+        "sourceUrl": "https://www.ncaa.com/news/football/article/2026-12-13/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+      },
+      "Alabama": {
+        "label": "Gasparilla Bowl",
+        "text": "BYU held Cincinnati to 10. Texas Tech gave up 37 to the same team. Alabama’s first few third downs on defense should tell us how much time the Bearcats have to throw.",
+        "sourceUrl": "https://www.ncaa.com/news/football/article/2026-12-13/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+      },
+      "LSU": {
+        "label": "Liberty Bowl",
+        "text": "Kentucky beat LSU 35–34. Texas beat LSU 22–21. If it comes down to a two-point try against Iowa State, I’d take the shot.",
+        "sourceUrl": "https://www.ncaa.com/news/football/article/2026-12-13/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+      },
+      "Northwestern": {
+        "label": "Pinstripe Bowl",
+        "text": "The Wildcats went four weeks without a win before putting 31 on Illinois. They hadn’t scored that many since beating Rutgers 42–14.",
+        "sourceUrl": "https://www.ncaa.com/news/football/article/2026-12-13/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+      },
+      "James Madison": {
+        "label": "Fenway Bowl",
+        "text": "The Dukes scored 66 in their finale. They also lost two straight by a field goal to App State and Troy. Pitt has a better chance if it can make JMU drive the length of the field.",
+        "sourceUrl": "https://www.ncaa.com/news/football/article/2026-12-13/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+      },
+      "App State": {
+        "label": "Myrtle Beach Bowl",
+        "text": "App State went 6–2 in games decided by one score. The Mountaineers beat Marshall and UL Monroe by five points combined before South Alabama beat them by seven.",
+        "sourceUrl": "https://www.ncaa.com/news/football/article/2026-12-13/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+      },
+      "Fresno State": {
+        "label": "San Juan Bowl",
+        "text": "Fresno State beat Oregon State 38–22, then lost the rematch 38–10. Which offense made the trip to San Juan?",
+        "sourceUrl": "https://www.ncaa.com/news/football/article/2026-12-13/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+      },
+      "Penn State": {
+        "label": "Music City Bowl",
+        "text": "A point separated Penn State and Rutgers. A point separated Penn State and Maryland. If Kentucky scores late in Nashville, watch who’s already on the field for the two-point try.",
+        "sourceUrl": "https://www.ncaa.com/news/football/article/2026-12-13/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+      }
+    }
   }
 }

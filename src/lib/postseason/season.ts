@@ -54,15 +54,19 @@ export const postseasonSeasonSchema = z.object({
     alternates: z.object({ wins: z.number().int().min(0), losses: z.number().int().min(0), minimumApr: z.number().int() }),
   }),
   confirmed: z.object({
+    teamNotes: z.record(z.string(), z.object({
+      label: z.string().min(1), text: z.string().min(1), sourceUrl: https,
+      detail: z.string().min(1).optional(), detailUrl: https.optional(),
+    })).optional(),
     playoffField: z.object({
-      announcedAt: z.iso.datetime({ offset: true }), sourceUrl: https,
+      announcedAt: z.union([day, z.iso.datetime({ offset: true })]), sourceUrl: https,
       seeds: z.array(z.object({
         seed: z.number().int().min(1), team: z.string().min(1), bid: z.enum(["automatic", "at-large"]),
       })),
     }).nullable(),
     bowlSelections: z.array(z.object({
       team: z.string().min(1), bowl: z.string().min(1), date: day, opponent: z.string().min(1),
-      announcedAt: z.iso.datetime({ offset: true }), sourceUrl: https,
+      announcedAt: z.union([day, z.iso.datetime({ offset: true })]), sourceUrl: https,
     })),
   }),
 }).superRefine((season, ctx) => {

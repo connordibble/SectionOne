@@ -83,6 +83,9 @@ export function bowlLine(bowl: BowlOutlook): string {
 // The one figure the section leads with, and the sentence beside it.
 export function leadFigure(outlook: TeamPostseason): { figure: string; unit?: string; context: string } {
   const { playoff, bowl, record } = outlook;
+  if (outlook.note && !playoff.seed && !bowl.selection) {
+    return { figure: recordLabel(record), context: outlook.note.detail ?? outlook.note.text };
+  }
   if (outlook.lead === "playoff") {
     if (playoff.standing === "in-field") return { figure: `Seed ${playoff.seed!.seed}`, context: seedLine(playoff) };
     if (playoff.phase === "rankings" && playoff.committeeRank !== null) {

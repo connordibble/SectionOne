@@ -1,13 +1,13 @@
 {
   "season": 2026,
-  "week": 14,
-  "weekLabel": "Week 14",
-  "capturedAt": "2026-12-01T19:16:35.142Z",
+  "week": 15,
+  "weekLabel": "Week 15",
+  "capturedAt": "2026-12-16T21:40:49.928Z",
   "polls": [
     {
       "id": "ap",
       "name": "AP Top 25",
-      "releasedAt": "2026-11-29",
+      "releasedAt": "2026-12-06",
       "sourceUrl": "https://www.ncaa.com/rankings/football/fbs/associated-press",
       "ranks": [
         {
@@ -24,7 +24,7 @@
         },
         {
           "rank": 4,
-          "team": "Miami"
+          "team": "Wake Forest"
         },
         {
           "rank": 5,
@@ -32,23 +32,23 @@
         },
         {
           "rank": 6,
-          "team": "Tennessee"
+          "team": "Miami"
         },
         {
           "rank": 7,
-          "team": "Wake Forest"
+          "team": "Tennessee"
         },
         {
           "rank": 8,
-          "team": "Texas Tech"
+          "team": "Indiana"
         },
         {
           "rank": 9,
-          "team": "BYU"
+          "team": "Texas Tech"
         },
         {
           "rank": 10,
-          "team": "Indiana"
+          "team": "BYU"
         },
         {
           "rank": 11,
@@ -88,19 +88,19 @@
         },
         {
           "rank": 20,
-          "team": "Ohio State"
-        },
-        {
-          "rank": 21,
           "team": "Oregon"
         },
         {
+          "rank": 21,
+          "team": "Boise State"
+        },
+        {
           "rank": 22,
-          "team": "Liberty"
+          "team": "Ohio State"
         },
         {
           "rank": 23,
-          "team": "Boise State"
+          "team": "Auburn"
         },
         {
           "rank": 24,
@@ -108,17 +108,17 @@
         },
         {
           "rank": 25,
-          "team": "Auburn"
+          "team": "New Mexico"
         }
       ]
     }
   ],
   "pending": [],
   "provenance": {
-    "provider": "published-table",
-    "sourceUrl": "https://www.ncaa.com/rankings/football/fbs/associated-press",
-    "retrievedAt": "2026-12-01T19:16:35.142Z",
-    "verifiedUrl": "https://collegepollarchive.com/football/ap/seasons.cfm?pollid=1128",
-    "throughDate": "2026-11-28"
+    "provider": "espn",
+    "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/rankings",
+    "retrievedAt": "2026-12-16T21:40:49.928Z",
+    "verifiedUrl": "https://www.ncaa.com/rankings/football/fbs/associated-press",
+    "throughDate": "2026-12-05"
   }
 }

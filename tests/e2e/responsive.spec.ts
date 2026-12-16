@@ -34,6 +34,8 @@ test("wrapped article titles leave space for hover underlines", async ({ page })
   for (const width of [375, 768, 1024, 1280, 1376]) {
     await page.setViewportSize({ width, height: 900 });
     await page.goto("/teams/texas-football");
+    const previous = page.getByText(/^Previous briefing ·/);
+    if (await previous.count()) await previous.click();
     const title = page.locator('[aria-labelledby="news-heading"] h3 a').first();
     // Exercise wrapping regardless of this week's first headline length.
     await title.locator("span").first().evaluate(span => {
@@ -201,13 +203,13 @@ test("edition composition keeps one owner at responsive breakpoints", async ({ p
     await expect(page.locator("main[data-view]")).toHaveAttribute("data-view", "brief");
     const briefReport = await page.evaluate(() => {
       const lead = document.querySelector("[data-testid=kickoff-lead]") as HTMLElement;
-      const matterNumber = document.querySelector("[class*=matterNumber]") as HTMLElement;
+      const matterNumber = document.querySelector("[class*=matterNumber]");
       const rankingFigure = document.querySelector("[class*=rankingFigure]") as HTMLElement;
       const newsNumber = document.querySelector("[class*=newsNumber]") as HTMLElement;
 
       return {
         leadAlignment: getComputedStyle(lead).alignItems,
-        accentColors: [matterNumber, rankingFigure, newsNumber].map(
+        accentColors: [...(matterNumber ? [matterNumber] : []), rankingFigure, newsNumber].map(
           (element) => getComputedStyle(element).color,
         ),
       };

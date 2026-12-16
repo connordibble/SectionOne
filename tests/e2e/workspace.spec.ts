@@ -8,7 +8,7 @@ import { getPublishedEdition } from "../../src/lib/editions/current";
 const texas = getTeamConfig("texas-football")!;
 const utahState = getTeamConfig("utah-state-football")!;
 const texasNext = getNextGame(texas.slug)!;
-const utahNext = getNextGame(utahState.slug)!;
+const utahNext = getNextGame(utahState.slug);
 const texasNextAnswer = `Texas plays next ${formatSite(texasNext.site)} ${texasNext.opponent}`;
 const texasSignal = texas.editorial.signals[2];
 const texasLeadNote = getPublishedEdition(texas.slug)!.notes.find((note) => note.id === texas.editorial.lead.noteId)!;
@@ -20,8 +20,8 @@ test("loads the finished Section One workspace", async ({ page }) => {
   await expect(
     page.getByRole("heading", { name: `Texas ${formatSite(texasNext.site)} ${texasNext.opponent}`, exact: true, level: 1 }),
   ).toBeVisible();
-  await expect(page.getByText(`${texas.referenceLabel} · ${texas.conference}`, { exact: false })).toBeVisible();
-  await expect(page.getByText("Saturday edition")).toHaveCount(1);
+  await expect(page.getByText(`CFP first round · ${texas.conference}`, { exact: false })).toBeVisible();
+  await expect(page.getByText("2026", { exact: true }).first()).toHaveCount(1);
   // The wordmark is typeset, not placed. The raster it replaced carried a
   // baked cream ground, which is what stopped the masthead following the theme.
   const wordmark = page.getByRole("link", { name: "Section One home" }).first();
@@ -33,7 +33,7 @@ test("loads the finished Section One workspace", async ({ page }) => {
     "true",
   );
   await expect(page.getByRole("img", { name: /Kickoff clock:/ })).toBeVisible();
-  await expect(page.getByRole("heading", { name: "What matters Saturday" })).toBeVisible();
+  await expect(page.getByTestId("kickoff-lead").getByText("The read", { exact: true })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Tune your signal" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Next three" })).toBeVisible();
   await expect(page.getByRole("button", { name: "Ask", exact: true })).toBeVisible();
@@ -55,7 +55,7 @@ test("loads the canonical Texas route with a real kickoff figure", async ({ page
 test("every edition renders its own canonical and social preview metadata", async ({ page }) => {
   for (const edition of [
     { slug: "texas-football", team: "Texas", opponent: texasNext.opponent },
-    { slug: "utah-state-football", team: "Utah State", opponent: utahNext.opponent },
+    { slug: "utah-state-football", team: "Utah State", opponent: utahNext?.opponent },
   ]) {
     const path = `/teams/${edition.slug}`;
 
@@ -65,7 +65,7 @@ test("every edition renders its own canonical and social preview metadata", asyn
       "href",
       new RegExp(`${path}$`),
     );
-    await expect(page).toHaveTitle(new RegExp(`${edition.team} (?:vs|at) ${edition.opponent}`));
+    await expect(page).toHaveTitle(new RegExp(edition.opponent ? `${edition.team} (?:vs|at) ${edition.opponent}` : `${edition.team} football`));
     await expect(page.locator('meta[property="og:url"]')).toHaveAttribute(
       "content",
       new RegExp(`${path}$`),
@@ -273,10 +273,10 @@ test("the Utah State edition renders its own schedule, notes, and accent", async
     );
 
   await page.goto("/teams/utah-state-football");
-  await expect(page.getByText(`${utahState.referenceLabel} · ${utahState.conference}`, { exact: false })).toBeVisible();
+  await expect(page.getByText(`Offseason · ${utahState.conference}`, { exact: false })).toBeVisible();
   await expect(page.getByTestId("kickoff-lead")).toBeVisible();
-  await expect(page.getByRole("heading", { name: "What matters Saturday" })).toBeVisible();
-  await expect(page.getByTestId("kickoff-lead").getByRole("heading", { level: 1 })).toContainText(utahNext.opponent);
+  await expect(page.getByText("Looking ahead", { exact: true })).toBeVisible();
+  await expect(page.getByTestId("kickoff-lead").getByRole("heading", { level: 1 })).toHaveText(utahState.shortName);
 
   const aggieAccent = await accentOf();
   expect(aggieAccent).toMatch(/^oklch\(/);
@@ -336,22 +336,23 @@ test("the team switcher moves between editions", async ({ page }) => {
   await page.getByLabel("Team").selectOption("utah-state-football");
 
   await expect(page).toHaveURL(/\/teams\/utah-state-football$/);
-  await expect(page.getByText(`${utahState.referenceLabel} · ${utahState.conference}`, { exact: false })).toBeVisible();
+  await expect(page.getByText(`Offseason · ${utahState.conference}`, { exact: false })).toBeVisible();
 });
 
 // The promoted prompt for a two-word team name used to escalate to a paid
 // answer because the classifier reserved a single word for the team.
-test("the Utah State next-game prompt is answered from Utah State sources", async ({ page }) => {
-  await page.goto("/teams/utah-state-football");
+test("the Boise State next-game prompt is answered from Boise State sources", async ({ page }) => {
+  const boiseNext = getNextGame("boise-state-football")!;
+  await page.goto("/teams/boise-state-football");
 
-  await page.getByLabel("Ask Section One").fill("Who does Utah State play next?");
+  await page.getByLabel("Ask Section One").fill("Who does Boise State play next?");
   await page.getByRole("button", { name: "Ask", exact: true }).click();
 
   // Scoped to the answer: the venue also appears in the hero, so an unscoped
   // match would pass without the chat having answered anything.
-  const answer = page.getByText(`Utah State plays next ${formatSite(utahNext.site)} ${utahNext.opponent}`, { exact: false });
+  const answer = page.getByText(`Boise State plays next ${formatSite(boiseNext.site)} ${boiseNext.opponent}`, { exact: false });
   await expect(answer).toBeVisible();
-  await expect(answer).toContainText(utahNext.venue);
+  await expect(answer).toContainText(boiseNext.venue);
 });
 
 // For most of the country the useful poll question is not "who is No. 1" but
@@ -398,6 +399,7 @@ test("the field section leads with a ranked team's own number", async ({ page })
 
 test("this week carries a headline, a takeaway, and the outlet behind it", async ({ page }) => {
   await page.goto("/teams/utah-state-football");
+  await page.getByText(/^Previous briefing ·/).click();
   const news = page.locator('[aria-labelledby="news-heading"]');
 
   const firstStory = getWeeklyEdition(utahState.slug)!.items[0];
@@ -458,10 +460,10 @@ test("health and ingest APIs respond", async ({ request }) => {
     documentCount: number;
   };
   expect(ingestBody.teamSlug).toBe("texas-football");
-  // Twelve schedule rows, two official links, ranking sources, and the edition's
+  // Schedule rows, two official links, ranking sources, and the edition's
   // published notes and stories. Editorial refreshes can change the note count.
   const edition = getPublishedEdition(texas.slug)!;
-  expect(ingestBody.documentCount).toBe(14 + getRankingDocuments(texas).length + edition.notes.length + edition.items.length);
+  expect(ingestBody.documentCount).toBe(getTeamSchedule(texas.slug)!.games.length + 2 + getRankingDocuments(texas).length + edition.notes.length + edition.items.length);
 });
 
 test("chat API returns named sources", async ({ request }) => {

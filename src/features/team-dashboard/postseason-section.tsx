@@ -1,6 +1,6 @@
 import { ArrowRight } from "lucide-react";
 import type { TeamPostseason } from "@/lib/postseason/outlook";
-import { bowlLine, leadFigure, playoffLine } from "@/lib/postseason/copy";
+import { recordLabel, bowlLine, leadFigure, playoffLine } from "@/lib/postseason/copy";
 import { formatNewsDate } from "@/lib/news-date";
 import styles from "./team-workspace.module.css";
 
@@ -29,11 +29,11 @@ export function PostseasonSection({ outlook, onOpen }: { outlook: TeamPostseason
           {lead.unit ? <span className={styles.postseasonUnit}> {lead.unit}</span> : null}
         </p>
         <p className={styles.rankingContext}>
-          <span className={styles.postseasonLeadLabel}>{outlook.lead === "bowl" ? "Bowl race" : "Playoff race"}</span>
+          <span className={styles.postseasonLeadLabel}>{outlook.note?.label ?? (outlook.lead === "bowl" ? "Bowl race" : "Playoff race")}</span>
           {lead.context}
         </p>
       </div>
-      <p className={styles.postseasonOther}>{other}</p>
+      <p className={styles.postseasonOther}>{outlook.note && outlook.playoff.seed ? recordLabel(outlook.record) : other}</p>
       <button className={styles.scheduleLink} onClick={onOpen} type="button">
         Bracket, rankings and dates
         <ArrowRight aria-hidden="true" />

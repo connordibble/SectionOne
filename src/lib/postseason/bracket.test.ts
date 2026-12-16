@@ -4,7 +4,7 @@ import seasonFile from "../../../data/facts/postseason/2026.json";
 import { buildBracket } from "./bracket";
 import { postseasonSeasonSchema } from "./season";
 
-const season = postseasonSeasonSchema.parse(seasonFile);
+const season = postseasonSeasonSchema.parse({ ...seasonFile, confirmed: { playoffField: null, bowlSelections: [] } });
 const teams = ["Indiana", "Georgia", "Texas", "Notre Dame", "Miami", "Ohio State", "Alabama", "BYU", "Ole Miss", "Oregon", "Tulane", "Oklahoma"];
 const announced = postseasonSeasonSchema.parse({ ...seasonFile, confirmed: { ...seasonFile.confirmed, playoffField: {
   announcedAt: "2026-12-06T18:00:00.000Z", sourceUrl: "https://collegefootballplayoff.com/",

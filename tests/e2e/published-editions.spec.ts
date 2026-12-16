@@ -10,6 +10,8 @@ for (const edition of Object.values(current)) {
       await page.emulateMedia({ reducedMotion: "reduce" });
       await page.goto(`/teams/${edition.teamSlug}`);
       await expect(page.locator("main[data-theme]")).toHaveAttribute("data-theme", theme);
+      const previous = page.getByText(/^Previous briefing ·/);
+      if (await previous.count()) await previous.click();
       const news = page.locator('[aria-labelledby="news-heading"]');
       await expect(news.locator("li")).toHaveCount(edition.items.length);
       for (const item of edition.items) {

@@ -71,6 +71,8 @@ export type TeamPostseason = {
   record: SeasonRecord;
   playoff: PlayoffOutlook;
   bowl: BowlOutlook;
+  note?: NonNullable<PostseasonSeason["confirmed"]["teamNotes"]>[string];
+  event?: { label: string; date: string };
   rulesCheckedAt: string;
   rulesSources: PostseasonSeason["sources"];
   scheduleCheckedAt: string;
@@ -105,7 +107,7 @@ export function seasonRecord(schedule: TeamSchedule): SeasonRecord {
 // be FBS: a win that might not count leaves the team "unconfirmed" rather than
 // eligible, because overstating eligibility is the error a fan acts on.
 export function bowlOutlook(schedule: TeamSchedule, rules: PostseasonSeason["bowls"], selection?: BowlSelection): BowlOutlook {
-  const regularGames = schedule.games.filter((game) => game.phase !== "conference-championship");
+  const regularGames = schedule.games.filter((game) => !game.phase);
   let fbsWins = 0, fcsWins = 0, unclassifiedWins = 0;
   let fbsLeft = 0, fcsLeft = 0, unclassifiedLeft = 0, gamesLeft = 0;
   for (const game of regularGames) {
@@ -213,6 +215,8 @@ function rankIn(ranking: CommitteeRanking | undefined, names: string[]): number 
 export function teamPostseason(input: OutlookInput): TeamPostseason {
   const record = seasonRecord(input.schedule);
   const names = teamNames(input.team);
+  const note = input.season.confirmed.teamNotes?.[input.team.shortName];
+  const game = input.schedule.games.find((entry) => entry.phase === "postseason" && entry.date && entry.date >= input.today && remainingStatuses.has(entry.status));
   const selection = input.season.confirmed.bowlSelections.find((entry) => matchesAnyName(names, entry.team));
   const playoff = playoffOutlook(input, record);
   const bowl = bowlOutlook(input.schedule, input.season.bowls, playoff.standing === "in-field" ? undefined : selection);
@@ -225,6 +229,8 @@ export function teamPostseason(input: OutlookInput): TeamPostseason {
     record,
     playoff,
     bowl,
+    note,
+    event: note && game?.date ? { label: note.label, date: game.date } : undefined,
     rulesCheckedAt: input.season.checkedAt,
     rulesSources: input.season.sources,
     scheduleCheckedAt: input.schedule.provenance?.officialVerifiedAt ?? input.schedule.capturedAt,

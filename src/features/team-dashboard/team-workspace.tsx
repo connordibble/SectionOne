@@ -206,10 +206,10 @@ export function TeamWorkspace({
         <div className={styles.editionBar}>
           <div className={styles.editionBarInner}>
             <p className={styles.issueLine}>
-              {team.referenceLabel} · {team.conference}
+              {postseason?.outlook.note?.label ?? team.referenceLabel} · {team.conference}
             </p>
             <p className={styles.editionNote}>
-              <span>Saturday edition</span>
+              <span>{postseason?.outlook.note ? postseason.outlook.season : "Saturday edition"}</span>
               <span aria-hidden="true">/</span>
               <span>Independent</span>
             </p>
@@ -291,6 +291,7 @@ export function TeamWorkspace({
           ) : null}
           {activeView === "matchup" ? (
             <SignalBoard
+              archiveLabel={postseason?.outlook.note && weekly ? `Previous matchup · ${formatNewsDate(weekly.publishedAt)}` : undefined}
               onAsk={requestSignalPrompt}
               signals={signals}
               thesis={team.editorial.matchup.thesis}
@@ -312,7 +313,11 @@ export function TeamWorkspace({
           <TeamChat
             draftRequest={draftRequest}
             mode={activeView}
-            starterRead={{
+            starterRead={postseason?.outlook.note ? {
+              question: nextGame ? "Who plays next?" : "What’s next for the program?",
+              answer: nextGame ? `${team.shortName} ${siteWord(nextGame.site)} ${nextGame.opponent} · ${nextGame.dateLabel} · ${nextGame.kickoff}` : postseason.outlook.note.detail ?? postseason.outlook.note.text,
+              citations: [{ id: "postseason", provider: team.shortName, title: postseason.outlook.note.label, sourceUrl: postseason.outlook.note.detailUrl ?? postseason.outlook.note.sourceUrl }],
+            } : {
               question: team.editorial.matchup.question,
               answer: team.editorial.matchup.answer,
               citations: starterCitations,
@@ -354,11 +359,11 @@ export function TeamWorkspace({
 // Headline, then the one sentence that says why a fan should care, then who
 // reported it. The link is the point: we are asking a fan to trust a summary,
 // and the least we can do is hand them the thing it was summarised from.
-function WeeklyNewsSection({ weekly }: { weekly: WeeklyEdition }) {
+function WeeklyNewsSection({ weekly, archived }: { weekly: WeeklyEdition; archived?: boolean }) {
   return (
     <section aria-labelledby="news-heading" className={styles.newsSection}>
       <div className={styles.sectionHeadingRow}>
-        <h2 id="news-heading">This week</h2>
+        <h2 id="news-heading">{archived ? "Earlier coverage" : "This week"}</h2>
         <p className={styles.sectionAside}>Updated {formatNewsDate(weekly.publishedAt)}</p>
       </div>
 
@@ -426,6 +431,7 @@ function BriefView({
   teamName: string;
   weekly?: WeeklyEdition;
 }) {
+  const note = postseason?.note;
   const gameDay = game?.date
     ? new Intl.DateTimeFormat("en-US", { weekday: "long", timeZone: "UTC" }).format(
         new Date(`${game.date}T12:00:00Z`),
@@ -437,30 +443,44 @@ function BriefView({
       <section className={styles.briefLead} data-testid="kickoff-lead">
         <div className={styles.matchupLead}>
           <p className={styles.heroKicker}>
-            <span>The Saturday read</span>
-            <span>{issueLabel}</span>
+            <span>{note?.label ?? "The Saturday read"}</span>
+            <span>{note && postseason ? postseason.season : issueLabel}</span>
           </p>
           <h1>
-            {game ? `${teamName} ${siteWord(game.site)} ${game.opponent}` : `${teamName} kickoff`}
+            {game ? `${teamName} ${siteWord(game.site)} ${game.opponent}` : note ? teamName : `${teamName} kickoff`}
           </h1>
           {game ? (
             <p className={`${styles.gameMeta} tnum`}>
               {game.dateLabel} · {game.kickoff} · {game.tv ?? "TV to be announced"}
             </p>
           ) : (
-            <p className={styles.gameMeta}>The next kickoff has not been posted.</p>
+            <p className={styles.gameMeta}>{note && postseason ? `${postseason.record.wins}–${postseason.record.losses}` : "The next kickoff has not been posted."}</p>
           )}
           {game ? <p className={styles.venue}>{game.venue}</p> : null}
           <p className={styles.leadTakeaway}>
-            <span>The line</span>
-            <strong>{lead.headline}</strong>
+            <span>{note ? "The read" : "The line"}</span>
+            {note ? <b className={styles.seasonRead}>{note.text}</b> : <strong>{lead.headline}</strong>}
           </p>
         </div>
 
-        <GameFieldObject countdown={countdown} game={game} teamName={teamName} />
+        {note && !game && postseason ? (
+          <div className={styles.offseasonPanel}>
+            <p className={styles.sectionFolio}>Looking ahead</p>
+            <p className={styles.readBody}>{note.detail ?? "No further game is scheduled."}</p>
+            <button className={styles.scheduleLink} onClick={onOpenPostseason} type="button">
+              Bracket, rankings and dates
+            </button>
+          </div>
+        ) : <GameFieldObject countdown={countdown} game={game} teamName={teamName} />}
       </section>
 
-      <div className={styles.briefColumns}>
+      {note ? (
+        <p className={styles.seasonSources}>
+          <a href={note.sourceUrl} rel="noreferrer" target="_blank">Postseason source</a>
+          {note.detailUrl ? <> · <a href={note.detailUrl} rel="noreferrer" target="_blank">Program update</a></> : null}
+          {postseason ? <> · <a href={postseason.scheduleSourceUrl} rel="noreferrer" target="_blank">Season results</a></> : null}
+        </p>
+      ) : <div className={styles.briefColumns}>
         <section className={styles.mattersSection}>
           <div className={styles.sectionHeadingRow}>
             <p className={styles.sectionFolio}>01 / The plan</p>
@@ -487,16 +507,26 @@ function BriefView({
           <p className={styles.readBody}>{lead.body}</p>
           <p className={styles.readSource}>{leadSourceTitle}</p>
         </section>
-      </div>
+      </div>}
 
       <div className={styles.briefLower}>
         {ranking || postseason ? (
           <div className={styles.standingRail}>
             {ranking ? <RankingSection ranking={ranking} teamName={teamName} /> : null}
-            {postseason ? <PostseasonSection onOpen={onOpenPostseason} outlook={postseason} /> : null}
+            {postseason && (!note || game) ? <PostseasonSection onOpen={onOpenPostseason} outlook={postseason} /> : null}
           </div>
         ) : null}
-        {weekly ? <WeeklyNewsSection weekly={weekly} /> : null}
+        {weekly && note ? (
+          <details className={styles.previousBrief}>
+            <summary>Previous briefing · {formatNewsDate(weekly.publishedAt)}</summary>
+            <section className={styles.readSection}>
+              <h2>{lead.headline}</h2>
+              <p className={styles.readBody}>{lead.body}</p>
+              <p className={styles.readSource}>{leadSourceTitle}</p>
+            </section>
+            <WeeklyNewsSection archived weekly={weekly} />
+          </details>
+        ) : weekly ? <WeeklyNewsSection weekly={weekly} /> : null}
       </div>
     </div>
   );

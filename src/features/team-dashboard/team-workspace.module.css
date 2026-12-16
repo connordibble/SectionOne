@@ -2365,6 +2365,41 @@
   text-transform: uppercase;
 }
 
+.seasonRead {
+  font-family: var(--font-body);
+  font-size: var(--text-lg);
+  font-weight: 500;
+  line-height: 1.45;
+}
+
+.offseasonPanel {
+  display: grid;
+  align-content: center;
+  padding: var(--space-xl) var(--panel-pad);
+  background: var(--team-surface-soft);
+  color: var(--team-ink);
+}
+
+.seasonSources {
+  margin: 0;
+  padding: var(--space-sm) var(--page-gutter);
+  font-size: var(--text-sm);
+  color: var(--team-muted);
+}
+
+.seasonSources a {
+  text-decoration: underline;
+}
+
+.previousBrief {
+  min-width: 0;
+  padding-block: var(--space-xl);
+}
+
+.previousBrief summary {
+  cursor: pointer;
+}
+
 .leadTakeaway strong {
   font-family: var(--font-display);
   font-size: var(--text-xl);

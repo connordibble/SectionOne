@@ -52,7 +52,10 @@ for (const theme of ["light", "dark"] as const) {
       if (next) {
         await expect(lead).toContainText(next.opponent);
         if (next.tv) await expect(lead).toContainText(next.tv);
-        if (next.date) {
+        if (next.phase === "postseason") {
+          await expect(lead).toContainText(next.dateLabel);
+          await expect(lead).toContainText(next.kickoff);
+        } else if (next.date) {
           const weekday = new Date(`${next.date}T12:00:00Z`).toLocaleDateString("en-US", { weekday: "long", timeZone: "UTC" });
           await expect(page.getByRole("heading", { name: `What matters ${weekday}`, exact: true })).toBeVisible();
         }

@@ -4,7 +4,7 @@ import seasonFile from "../../../data/facts/postseason/2026.json";
 import { postseasonSeasonSchema } from "./season";
 import { nextPlayoffMilestone, postseasonTimeline } from "./calendar";
 
-const season = postseasonSeasonSchema.parse(seasonFile);
+const season = postseasonSeasonSchema.parse({ ...seasonFile, confirmed: { playoffField: null, bowlSelections: [] } });
 const field = postseasonSeasonSchema.parse({ ...seasonFile, confirmed: { ...seasonFile.confirmed, playoffField: {
   announcedAt: "2026-12-06T18:00:00.000Z", sourceUrl: "https://collegefootballplayoff.com/",
   seeds: Array.from({ length: 12 }, (_, index) => ({ seed: index + 1, team: `Seed ${index + 1}`, bid: "at-large" })),

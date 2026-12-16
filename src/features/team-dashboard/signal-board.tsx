@@ -12,6 +12,7 @@ export type WorkspaceSignal = TeamConfig["editorial"]["signals"][number] & {
 type SignalBoardProps = {
   onAsk: (prompt: string) => void;
   signals: WorkspaceSignal[];
+  archiveLabel?: string;
   thesis: string;
 };
 
@@ -21,7 +22,7 @@ const stateLabels: Record<WorkspaceSignal["state"], string> = {
   thin: "Still unknown",
 };
 
-export function SignalBoard({ onAsk, signals, thesis }: SignalBoardProps) {
+export function SignalBoard({ archiveLabel, onAsk, signals, thesis }: SignalBoardProps) {
   const [selectedId, setSelectedId] = useState(signals[0]?.id);
   const selected = signals.find((signal) => signal.id === selectedId) ?? signals[0];
   const selectedIndex = Math.max(
@@ -37,7 +38,7 @@ export function SignalBoard({ onAsk, signals, thesis }: SignalBoardProps) {
     <section className={styles.signalSection} data-testid="signal-board">
       <div className={styles.signalHeading}>
         <div>
-          <p className={styles.signalKicker}>02 / Field geometry</p>
+          <p className={styles.signalKicker}>{archiveLabel ?? "02 / Field geometry"}</p>
           <h1>Matchup map</h1>
           <p>Four keys arranged around the game. Pick one for the focused read.</p>
         </div>

@@ -32,10 +32,11 @@ export function postseasonView(input: OutlookInput): PostseasonView {
   const { season, committee, today, schedule } = input;
   const names = [input.team.shortName, input.team.displayName, ...input.team.aliases];
   const current = committee && committee.season === season.season ? committee : undefined;
+  const outlook = teamPostseason(input);
   return {
-    outlook: teamPostseason(input),
+    outlook,
     today,
-    nextMilestone: nextPlayoffMilestone(season, today, current),
+    nextMilestone: outlook.note ? outlook.event : nextPlayoffMilestone(season, today, current),
     committee: current ? {
       ...current,
       ranks: current.ranks.map((row) => {

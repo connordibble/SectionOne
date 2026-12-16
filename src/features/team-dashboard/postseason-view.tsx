@@ -29,7 +29,7 @@ export function PostseasonView({ view, teamName }: { view: PostseasonViewData; t
         <div>
           <p className={styles.signalKicker}>04 / The race</p>
           <h1>Postseason</h1>
-          <p>Where {teamName} stands in the playoff and bowl races, and the dates that decide them.</p>
+          <p>{view.outlook.note ? "The playoff bracket, final rankings and bowl dates." : <>Where {teamName} stands in the playoff and bowl races, and the dates that decide them.</>}</p>
         </div>
         <p className={styles.boardInstruction}>Rules checked {formatNewsDate(view.checkedAt)}</p>
       </div>
@@ -53,7 +53,7 @@ function RaceBoard({ view, teamName }: { view: PostseasonViewData; teamName: str
   return (
     <div className={styles.raceBoard} data-lead={outlook.lead}>
       <div className={styles.raceStanding}>
-        <p className={styles.raceLabel}>{outlook.lead === "bowl" ? "Bowl race" : "Playoff race"} · {teamName}</p>
+        <p className={styles.raceLabel}>{outlook.note?.label ?? (outlook.lead === "bowl" ? "Bowl race" : "Playoff race")} · {teamName}</p>
         <p className={styles.raceFigure}>
           <span className="tnum">{lead.figure}</span>
           {lead.unit ? <span className={styles.raceUnit}>{lead.unit}</span> : null}
@@ -70,7 +70,7 @@ function RaceBoard({ view, teamName }: { view: PostseasonViewData; teamName: str
           <p className={`${styles.raceClockDate} tnum`} aria-hidden="true">{formatEventDate(nextMilestone.date)}</p>
         </div>
       ) : null}
-      {outlook.bowl.state !== "unknown" ? <BowlLadder bowl={outlook.bowl} rungs={view.bowlRules.regularSeasonGames} /> : null}
+      {!outlook.note && outlook.bowl.state !== "unknown" ? <BowlLadder bowl={outlook.bowl} rungs={view.bowlRules.regularSeasonGames} /> : null}
     </div>
   );
 }
@@ -140,6 +140,7 @@ function Standing({ view, teamName }: { view: PostseasonViewData; teamName: stri
     { label: "Path", value: pathLine(playoff) },
     { label: "Bowl", value: bowlLine(bowl) },
   ].filter((row) => row.label !== (outlook.lead === "bowl" ? "Bowl" : "Playoff")
+    && !(row.label === "Bowl" && playoff.seed)
     && !(row.label === "Path" && playoff.phase === "field-set"));
   const behind = rankingStatusLine(playoff);
   const rankingHref = playoff.ranking ? safeExternalHref(playoff.ranking.sourceUrl) : undefined;

@@ -6,7 +6,7 @@ import { postseasonSeasonSchema } from "@/lib/postseason/season";
 
 // Shared builders for postseason component tests. Records are explicit: the
 // global test setup freezes schedules before any games were played.
-export const testSeason = postseasonSeasonSchema.parse(seasonFile);
+export const testSeason = postseasonSeasonSchema.parse({ ...seasonFile, confirmed: { playoffField: null, bowlSelections: [] } });
 
 export function testSchedule(wins: number, losses: number, total = 12, opponents: string[] = []): TeamSchedule {
   const outcomes = [...Array(wins).fill("W"), ...Array(losses).fill("L"), ...Array(total - wins - losses).fill(null)];

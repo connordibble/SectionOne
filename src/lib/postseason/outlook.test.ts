@@ -6,7 +6,7 @@ import type { CommitteeRanking } from "./committee";
 import { bowlOutlook, contentionLossLimit, seasonRecord, teamPostseason, type OutlookInput } from "./outlook";
 import { postseasonSeasonSchema, type PostseasonSeason } from "./season";
 
-const season = postseasonSeasonSchema.parse(seasonFile);
+const season = postseasonSeasonSchema.parse({ ...seasonFile, confirmed: { playoffField: null, bowlSelections: [] } });
 
 type GameSpec = { result?: "W" | "L" | "pending"; status?: ScheduleGame["status"]; kind?: ScheduleGame["opponentClassification"] | null };
 function schedule(specs: GameSpec[]): TeamSchedule {
@@ -115,6 +115,13 @@ describe("bowl eligibility", () => {
 });
 
 describe("playoff outlook and the bowl fallback", () => {
+  it("keeps postseason wins out of regular-season eligibility", () => {
+    const played = schedule(games(6, 6, 0));
+    played.games.push({ ...played.games[0], id: "bowl", phase: "postseason" });
+    expect(seasonRecord(played).wins).toBe(7);
+    expect(bowlOutlook(played, season.bowls)).toMatchObject({ countedWins: 6, gamesLeft: 0 });
+  });
+
   it(`before the committee ranks, leads with the playoff while ranked or within ${contentionLossLimit} losses`, () => {
     expect(teamPostseason(input()).lead).toBe("playoff");
     const twoLosses = teamPostseason(input({ schedule: schedule(games(4, 2, 6)) }));

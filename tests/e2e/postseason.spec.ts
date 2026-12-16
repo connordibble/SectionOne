@@ -6,7 +6,7 @@ test("every edition has a Postseason view, reachable by link, keyboard and the B
     await page.goto(`/teams/${slug}#postseason`);
     await expect(page.getByRole("tab", { name: "Postseason" })).toHaveAttribute("aria-selected", "true");
     await expect(page.getByRole("heading", { level: 1, name: "Postseason" })).toBeVisible();
-    await expect(page.getByTestId("postseason-view")).toContainText(/(Playoff|Bowl) race/);
+    await expect(page.getByTestId("postseason-view")).toContainText(/(Playoff|Bowl) race|CFP first round|Bowl ·|Offseason ·/);
   }
 
   await page.goto("/teams/texas-football#schedule");
@@ -21,9 +21,12 @@ test("every edition has a Postseason view, reachable by link, keyboard and the B
   await expect(page.getByRole("tab", { name: "Postseason" })).toBeFocused();
 });
 
-test("the bowl ladder and bracket are described in text, not drawn alone", async ({ page }) => {
+test("the offseason shows the final record and bracket without a game countdown", async ({ page }) => {
   await page.goto("/teams/utah-state-football#postseason");
-  await expect(page.getByRole("img", { name: /counted wins?, bowl eligible at 6, up to \d+ still possible/ })).toBeVisible();
+  const view = page.getByTestId("postseason-view");
+  await expect(view).toContainText("Offseason · Utah State");
+  await expect(view.getByText("5-7", { exact: true })).toBeVisible();
+  await expect(view.getByText("Next up")).toHaveCount(0);
   for (const round of ["First round", "Quarterfinals", "Semifinals", "National championship"]) {
     await expect(page.getByRole("heading", { level: 3, name: new RegExp(round) })).toBeVisible();
   }
